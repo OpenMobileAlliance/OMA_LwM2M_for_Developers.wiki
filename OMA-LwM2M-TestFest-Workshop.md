@@ -9,6 +9,7 @@ During that week there was a Workshop to present the concept of the [`OMA LwM2M 
 The material presented during the Workshop can be found below:
 ####Presentations####
 * [OMA LwM2M Workshop Dusseldorf Jan 15]() by **Joaquin Prado Cueva**, OMA staff
+* [OMA LwM2M Technical Summary]() by **Joaquin Prado Cueva**, OMA staff
 * [Introduction - OMA LwM2M in the IoT space](http://www.slideshare.net/OpenMobileAlliance/oma-lwm2m-workshop-friedhelm-rodermund) by **Friedhelm Rodermund**, Vodafone
 * [OMA LwM2M DevKit](http://www.slideshare.net/OpenMobileAlliance/oma-lwm2m-workshop-matthias-kovatsch-presentation) by **Matthias Kovatsch**, ETH Zurich
 * [Eclipse IoT](http://www.slideshare.net/OpenMobileAlliance/oma-lwm2m-workshop-julien-vermillard) by **Julien Vermillard**, Sierra Wireless
