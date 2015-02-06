@@ -15,8 +15,9 @@ The material presented during the Workshop can be found below:
 * [OMA Lab Kit - Demo](http://www.slideshare.net/OpenMobileAlliance/oma-lwm2m-workshop-antonio-jara) by **Antonio Jara**, HOP Ubiquitous SL
 * [IPSO Alliance Object](http://www.slideshare.net/OpenMobileAlliance/oma-lwm2m-workshop-michael-koster-ipso-alliance-objects) by **Michael Koster**, ARM
 * [OMA LwM2M Objects & Resources Editor](http://www.slideshare.net/OpenMobileAlliance/oma-lwm2m-workshop) by **Svante Alnas**, Sony Mobile
-* 
+
 ####Videos#####
 * A video for each speaker can be found in [OMA Event](http://www.omaevents.org/?page_id=1377) pages.
+
 ####Problem Reports ####
 * During the TestFest Event the participants raise a few problem reports. If you are interested in following their resolution please click here: [`Problem Reports`](https://github.com/OpenMobileAlliance/OMA-LwM2M/issues)".
