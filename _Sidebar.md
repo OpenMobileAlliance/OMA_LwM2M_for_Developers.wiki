@@ -1,4 +1,5 @@
 [[OMA LwM2M v1.0|Home]]
+[[OMA LwM2M TestFest & Workshops|OMA LwM2M TestFest Workshop]]
 * [[IoT Ecosystem|IoT Ecosystem]]
     * [[OMA LwM2M Use Cases Examples|OMA LwM2M Use Cases Examples]]
 * [[OMA Developer Tool Kit|OMA Developer Tool Kit]]
