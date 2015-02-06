@@ -4,7 +4,7 @@ OMA celebrate TestFest events with the aim to verify the consistency of OMA Tech
 
 The last LwM2M TestFest took place from 26th to 29th January 2015 in the Vodafone Innovatin Park, Dusseldorf, Germany. The Event was organized by OMA and supported by Vodafone, the Eclipse Foundation and IPSO Alliance. 
 
-During that week there was a Workshop to present the concept of the `OMA LwM2M Developer Tool Kit`.
+During that week there was a Workshop to present the concept of the [`OMA LwM2M Developer Tool Kit`](https://github.com/OpenMobileAlliance/OMA-LwM2M-Public-Review/wiki/OMA-Developer-Tool-Kit).
 
 The material presented during the Workshop can be found below:
 ####Presentations####
@@ -20,4 +20,4 @@ The material presented during the Workshop can be found below:
 * A video for each speaker can be found in [OMA Event](http://www.omaevents.org/?page_id=1377) pages.
 
 ####Problem Reports ####
-* During the TestFest Event the participants raise a few problem reports. If you are interested in following their resolution please click here: [`Problem Reports`](https://github.com/OpenMobileAlliance/OMA-LwM2M/issues)".
+* During the TestFest Event the participants raise a few problem reports. If you are interested in following their resolution please click here: [`Problem Reports`](https://github.com/OpenMobileAlliance/OMA-LwM2M-Public-Review/issues)".
