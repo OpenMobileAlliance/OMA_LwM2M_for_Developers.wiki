@@ -1,6 +1,12 @@
+
+
+[[OMA LwM2M Events|OMA LwM2M TestFest Workshop]]
+
+* [[TestFest Dusseldorf 26th to 29th Jan 2015|TestFest Dusseldorf 26th to 29th Jan 2015]]
+* [[Workshop Dusseldorf 28th Jan 2015|Workshop Dusseldorf 28th Jan 2015]]
+
 [[OMA LwM2M v1.0|Home]]
 
-[[OMA LwM2M TestFest & Workshops|OMA LwM2M TestFest Workshop]]
 * [[IoT Ecosystem|IoT Ecosystem]]
     * [[OMA LwM2M Use Cases Examples|OMA LwM2M Use Cases Examples]]
 * [[OMA Developer Tool Kit|OMA Developer Tool Kit]]
