@@ -2,7 +2,7 @@
 
 [[OMA LwM2M Events|]]
 
-* [[TestFest Dusseldorf 26th to 29th Jan 2015|TestFest Dusseldorf 26th to 29th Jan 2015]]
+* [[TestFest Dusseldorf 26-29th Jan 2015|TestFest Dusseldorf 26th to 29th Jan 2015]]
 * [[Workshop Dusseldorf 28th Jan 2015|Workshop Dusseldorf 28th Jan 2015]]
 
 [[OMA LwM2M v1.0|Home]]
