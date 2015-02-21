@@ -1,4 +1,3 @@
-# IoT Ecosystem
 
 ## Internet of Things Definition
 

@@ -1,5 +1,3 @@
-# OMA LwM2M Developer ToolKit
-
 
 These web pages aim to provide Developers a better understanding of OMA LightWeighM2M specification.
 
