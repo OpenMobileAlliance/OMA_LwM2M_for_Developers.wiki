@@ -1,4 +1,3 @@
-# OMA LwM2M Technical Specifications
 
 This page contains a reference to the latest OMA LWM2M Specifications.
 
