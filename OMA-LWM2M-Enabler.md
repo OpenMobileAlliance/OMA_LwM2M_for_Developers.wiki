@@ -1,6 +1,6 @@
 # OMA LWM2M Enabler
 
-LightWeightM2M  (LWM2M) Enabler is based on efficient, secure IETF standards:  **CoAP** and **DTLS** with **UPD** and **SMS** bindings.
+LightWeightM2M  (LWM2M) Enabler is based on an efficient, secure IETF standards:  **CoAP** and **DTLS** with **UPD** and **SMS** bindings.
 
 OMA LWM2M Enabler exchanges messages between Client and Server:
 
