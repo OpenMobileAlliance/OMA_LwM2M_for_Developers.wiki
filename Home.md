@@ -14,6 +14,7 @@ The OMA Developer ToolKit contains a list of tools to assist Developers to under
 **OMA Tools**
 
 * Technical Specifications
+  * OMA Technical Specifications available in web format, easy to search for end-users & search engines
 * Technical Summary
 * Clients/Server Tutorial
 * GitHub repositories
