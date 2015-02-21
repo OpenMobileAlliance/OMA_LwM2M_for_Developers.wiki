@@ -1,4 +1,3 @@
-# OMA LwM2M Registry in OMNA
 
 **OMA Naming Authority, (OMNA)** is controlled by OMA. The goal of **OMNA** is to foster interoperability and compatibility between implementations utilizing OMA technology through the registration and mediation of assigned names and numbers. **OMNA** is specifically concerned with names and numbers **not** already administered by other bodies (e.g.: [IANA](http://www.iana.org/)).
 
