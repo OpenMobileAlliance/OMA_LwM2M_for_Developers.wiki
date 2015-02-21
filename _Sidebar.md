@@ -11,7 +11,7 @@
   * [[OMA LwM2M Registry in OMNA|OMA LwM2M Registry in OMNA]]
   * [[OMA LwM2M Object Resource Editor|OMA LwM2M Object Resource Editor]]
 
-**Tools Developed by the Outer Ecosystem:**
+**Tools Developed by the Ecosystem:**
   * [[LwM2M Open Source Code|LwM2M Open Source Code]]
   * [[LwM2M Sandbox|LwM2M Sandbox]]
   * [[LwM2M Lab Kit|LwM2M Lab Kit]]
