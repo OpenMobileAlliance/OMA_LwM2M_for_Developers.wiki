@@ -14,12 +14,17 @@ The OMA Developer ToolKit contains a list of tools to assist Developers to under
 **OMA Tools**
 
 * Technical Specifications
-  * OMA Technical Specifications available in web format, easy to search for end-users & search engines
+  * OMA Technical Specifications available in web format, easy to search for end-users & search engines.
 * Technical Summary
+  * Allows end-user to quickly gaining an overall understanding of the Enabler.
 * Clients/Server Tutorial
+  * Client/Server emulator that allows end-users to interact with messages to be sent between Clients & Servers. The Client side is already release.
 * GitHub repositories
+  * Version control & repository and it is customized for developing technical documents. Also, it can be used as a collaboration tool to reach developers and its communities.
 * OMNA Registry
+  * OMNA is a registry for Profile Data, Schemas, DM Objects, etc. In the specific case of LwM2M it accepts Objects & Resources created in and out of OMA.
 * LwM2M Objects & Resources Editor
+  * LwM2M Object & Resource online editor that allows end-user to create data objects.
 
 **Tools provided by the ecosystem:**
 
