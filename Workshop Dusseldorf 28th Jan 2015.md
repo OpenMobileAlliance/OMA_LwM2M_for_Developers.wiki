@@ -1,7 +1,7 @@
 ###Workshop Dusseldorf, 28th January 2o15###
 
-#### OMA LwM2M Developer Tool Kit
- [`OMA LwM2M Developer Tool Kit`](https://github.com/OpenMobileAlliance/OMA-LwM2M-Public-Review/wiki/OMA-Developer-Tool-Kit).
+#### OMA LwM2M Developer ToolKit
+ [`OMA LwM2M Developer ToolKit`](https://github.com/OpenMobileAlliance/OMA-LwM2M-Public-Review/wiki/OMA-Developer-Tool-Kit).
 
 The material presented during the Workshop can be found below:
 ####Presentations####
@@ -16,5 +16,5 @@ The material presented during the Workshop can be found below:
 * [OMA LwM2M Objects & Resources Editor](http://www.slideshare.net/OpenMobileAlliance/oma-lwm2m-workshop) by **Svante Alnas**, Sony Mobile
 
 ####Videos#####
-* A video for each speaker can be found in [OMA Event](http://www.omaevents.org/?page_id=1377) pages.
+* A video for each speaker can be found in the [OMA Event](http://www.omaevents.org/?page_id=1377) pages.
 
