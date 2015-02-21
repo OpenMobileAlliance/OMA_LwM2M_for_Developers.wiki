@@ -7,7 +7,7 @@ Standard protocols are of paramount importance for creating a level-playing fiel
 
 [OMA LWM2M](http://openmobilealliance.hs-sites.com/free-m2m-whitepaper-from-oma) is an Enabler designed by OMA Device Management Group that can be used as part of the Internet of Things, (IoT), ecosystem.
 
-### OMA Developer ToolKit.
+### OMA LwM2M Developer ToolKit.
 
 The OMA Developer ToolKit contains a list of tools to assist Developers to understand and use OMA LwM2M specifications.
 
