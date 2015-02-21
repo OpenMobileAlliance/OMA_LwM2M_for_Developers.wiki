@@ -14,6 +14,6 @@ The data structure is provided by Objects & Resources
 
 **LWM2M Object & Resources**
 
-Objects are data structures that contain Client information. These Objects are created by OMA and registered in [OMNA](http://technical.openmobilealliance.org/Technical/technical-information/omna/lightweight-m2m-lwm2m-object-registry). OMA has created a tool to design these Objects, [OMA LwM2M Object & Resources Editor](https://github.com/OpenMobileAlliance/OMA-LwM2M-Public-Review/wiki/OMA-LWM2M-Enabler/_edit).
+Objects are data structures that contain Client information. These Objects are created by OMA and registered in [`OMNA`](http://technical.openmobilealliance.org/Technical/technical-information/omna/lightweight-m2m-lwm2m-object-registry). OMA has created a tool to design these Objects, [`OMA LwM2M Object & Resources Editor`](https://github.com/OpenMobileAlliance/OMA-LwM2M-Public-Review/wiki/OMA-LwM2M-Object-Resource-Editor).
 
 Pieces of information (Resources) are logically organized into Objects.
