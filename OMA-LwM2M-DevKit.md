@@ -1,4 +1,3 @@
-# OMA LwM2M DevKit
 
 The [`OMA LWM2M DevKit Add-on`](https://addons.mozilla.org/addon/oma-lwm2m-devkit/) is an add-on for the [`Mozilla Firefox`](https://www.mozilla.org/firefox/) Web browser. It adds support for the **OMA LightweightM2M** protocol by enabling manual interaction with a LWM2M Server directly from the Web browser. This way, developers and users can interactively explore and comprehend the new protocol for machine-to-machine communication.
 
