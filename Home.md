@@ -9,7 +9,7 @@ Standard protocols are of paramount importance for creating a level-playing fiel
 
 ### OMA Developer ToolKit.
 
-The OMA Developer ToolKit contains a list of tools to assist Developers to understand and use OMA specifications.
+The OMA Developer ToolKit contains a list of tools to assist Developers to understand and use OMA LwM2M specifications.
 
 **OMA Tools**
 
