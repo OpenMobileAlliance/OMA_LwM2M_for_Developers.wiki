@@ -9,6 +9,6 @@ Currently, OMA has developed only the Client side. If you have an interest in th
 
 [[images/OMA-LwM2M-DevKit.png]]
 
-![alt text](images/OMA-LwM2M-DevKit.png "OMA LwM2M DevKit Client")
+
 
 
