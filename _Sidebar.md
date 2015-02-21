@@ -2,7 +2,7 @@
 
 [[OMA LwM2M v1.0|Home]]
 
- **Tools Developed by OMA:**
+**Tools Developed by OMA:**
     * [[OMA LWM2M Enabler|OMA LWM2M Enabler]]
     * [[OMA LwM2M Technical Specifications|OMA LwM2M Technical Specifications]]
     * [[OMA LwM2M Technical Summary|OMA LwM2M Technical Summary]]
@@ -11,7 +11,7 @@
     * [[OMA LwM2M Registry in OMNA|OMA LwM2M Registry in OMNA]]
     * [[OMA LwM2M Object Resource Editor|OMA LwM2M Object Resource Editor]]
 
- **Tools Developed by the Outer Ecosystem:**
+**Tools Developed by the Outer Ecosystem:**
     * [[LwM2M Open Source Code|LwM2M Open Source Code]]
     * [[LwM2M Sandbox|LwM2M Sandbox]]
     * [[LwM2M Lab Kit|LwM2M Lab Kit]]
