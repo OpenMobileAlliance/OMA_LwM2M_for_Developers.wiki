@@ -18,9 +18,10 @@
   * [[LwM2M Demo|LwM2M Demo]]
   * [[LwM2M Commnunity|LwM2M Commnunity]]  
 
-* [[IoT Ecosystem|IoT Ecosystem]]
+**IoT Ecosystem** 
+  * [[IoT Ecosystem|IoT Ecosystem]]
     * [[OMA LwM2M Use Cases Examples|OMA LwM2M Use Cases Examples]]
-* [[OMA Developer ToolKit|OMA Developer Tool Kit]]
+  * [[OMA Developer ToolKit|OMA Developer Tool Kit]]
 
 **OMA LwM2M Event**
 
