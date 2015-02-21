@@ -1,4 +1,3 @@
-# OMA Developer Tool Kit
 
 The OMA Developer Tool Kit contains a list of tools that aim to assist Developers to understand and use OMA specifications.
 

@@ -1,4 +1,3 @@
-###Workshop Dusseldorf, 28th January 2o15###
 
 #### OMA LwM2M Developer ToolKit
  [`OMA LwM2M Developer ToolKit`](https://github.com/OpenMobileAlliance/OMA-LwM2M-Public-Review/wiki/OMA-Developer-Tool-Kit).

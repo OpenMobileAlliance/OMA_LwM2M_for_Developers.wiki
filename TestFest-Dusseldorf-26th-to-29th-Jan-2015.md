@@ -1,4 +1,3 @@
-###OMA LwM2M TestFest Events###
 
 OMA celebrates TestFest events with the aim to verify the consistency of OMA Technical Specifications.
 
