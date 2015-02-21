@@ -1,6 +1,6 @@
 **OMA LwM2M Developer ToolKit** 
 
-[[OMA LwM2M v1.0|Home]]
+[[OMA LwM2M Developer ToolKit|Home]]
 
 **Tools Developed by OMA:**
   * [[OMA LWM2M Enabler|OMA LWM2M Enabler]]
