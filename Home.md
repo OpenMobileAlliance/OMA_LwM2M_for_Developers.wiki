@@ -29,3 +29,4 @@ The OMA Developer ToolKit contains a list of tools to assist Developers to under
 
 [[images/introduction_image2.png]]
 
+_OMA Developer Tool Kit tools_
