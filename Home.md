@@ -29,8 +29,16 @@ The OMA Developer ToolKit contains a list of tools to assist Developers to under
 **Tools provided by the ecosystem:**
 
 * **Open Source Code**
+  * Pointers to Open Source initiatives based on OMA Technical Specifications, e.g. Leshan & Wakaama Eclipse projects that develop LwM2M Client & Server.
 * **Sandbox Server**
-* **Lab Kit \ Demo**
+  * Test Server used by end-users to test their Clients implementations.
+* **LabKit \ Demo**
+  * LabKit contain a list of platforms with sensors, IDE, libraries, etc
+  * Demo & libraries on how to connect a LwM2M platform (sensors: Temperature, Humidity, Microphone, Buttons, LEDs, GPIO ) via Bluetooth to a: 
+     *  Remote Server
+     *  PC
+     *  Mobile Phone
+
 * **Community**
 
 [[images/introduction_image2.png]]
