@@ -1,5 +1,3 @@
-# OMA LwM2M Open Source Code
-
 
 This page contains references to source code for `OMA LwM2M` Client/Sever implementations. 
 

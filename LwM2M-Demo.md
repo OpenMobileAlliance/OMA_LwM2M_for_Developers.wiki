@@ -1,4 +1,3 @@
-# OMA LwM2M Demo
 
 This page contains a reference to a demo as an example of how to build an implementation.
 

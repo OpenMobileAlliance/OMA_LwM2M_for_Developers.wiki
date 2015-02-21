@@ -1,4 +1,3 @@
-# OMA LwM2M Lab Kit
 
 This page contains a reference to a lab-kit that you can use to build your own applications.
 
