@@ -1,6 +1,6 @@
 # OMA LWM2M Enabler
 
-LightWeightM2M  (LWM2M) Enabler is based on efficient, secure IETF standards:  **CoAP** and **DTLS** with **UPD** and **SMS** bindings.
+LightWeightM2M  (LWM2M) Enabler is based on an efficient, secure IETF standards:  **CoAP** and **DTLS** with **UPD** and **SMS** bindings.
 
 OMA LWM2M Enabler exchanges messages between Client and Server:
 
@@ -14,6 +14,6 @@ The data structure is provided by Objects & Resources
 
 **LWM2M Object & Resources**
 
-Objects are data structures that contain Client information. These Objects are created by OMA and registered in [OMNA](http://technical.openmobilealliance.org/Technical/technical-information/omna/lightweight-m2m-lwm2m-object-registry). OMA has created a tool to design these Objects, OMA LwM2M Object & Resources Editor (eLwM2M Editor).
+Objects are data structures that contain Client information. These Objects are created by OMA and registered in [`OMNA`](https://github.com/OpenMobileAlliance/OMA-LwM2M-Public-Review/wiki/OMA-LwM2M-Registry-in-OMNA). OMA has created a tool to design these Objects, [`OMA LwM2M Object & Resources Editor`](https://github.com/OpenMobileAlliance/OMA-LwM2M-Public-Review/wiki/OMA-LwM2M-Object-Resource-Editor).
 
 Pieces of information (Resources) are logically organized into Objects.
