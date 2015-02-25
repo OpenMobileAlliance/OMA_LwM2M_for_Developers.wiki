@@ -14,7 +14,7 @@
 **Tools Developed by the Ecosystem:**
   * [[Open Source Code|LwM2M Open Source Code]]
   * [[Sandbox|LwM2M Sandbox]]
-  * [[Lab Kit|LwM2M Lab Kit]]
+  * [[LabKit|LwM2M Lab Kit]]
   * [[Demo|LwM2M Demo]]
   * [[LwM2M Commnunity|LwM2M Commnunity]]  
 
