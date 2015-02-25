@@ -20,7 +20,7 @@
 
 **IoT Ecosystem** 
   * [[IoT Protocols|IoT Ecosystem]]
-  * [[Data Models for the IoT|(http://iot-datamodels.blogspot.com/2015/02/best-practices-standards-and-tools-for.html)]
+  * [Data Models for the IoT](http://iot-datamodels.blogspot.com/2015/02/best-practices-standards-and-tools-for.html)
   * [[OMA LwM2M Use Cases|OMA LwM2M Use Cases Examples]]
 
 **OMA LwM2M Event**
