@@ -1,5 +1,5 @@
 
-The Eclipse Foundation is running an `OMA LwM2M Server`- `Leshan` in a [`Leshan` - sandbox](http://leshan.eclipse.org/#/clients). 
+The **Eclipse Foundation** has made available a **OMA LwM2M Server** called [**`Leshan` - sandbox**](http://leshan.eclipse.org/#/clients). 
 
-For further details of this sandbox, please refer to: [`sandbox` - details](http://iot.eclipse.org/).
+For further details of this sandbox, please refer to: [**`Sandbox` - in Eclipse**](http://iot.eclipse.org/).
 

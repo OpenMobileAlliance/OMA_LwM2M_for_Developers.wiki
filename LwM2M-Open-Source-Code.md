@@ -7,7 +7,7 @@ Please feel free to send us a reference to other open source code related to **O
   
 ###OMA Code###
 
-  * [`OMA LwM2M DevKit` - Firefox add-on](https://addons.mozilla.org/en-US/firefox/addon/oma-lwm2m-devkit/) is a LwM2M Client simulator developed by **OMA**.
+  * [**`OMA LwM2M DevKit` - Firefox add-on**](https://addons.mozilla.org/en-US/firefox/addon/oma-lwm2m-devkit/) is a **LwM2M Client** simulator developed by **OMA**.
        * The source code  for this Client is available in [**`OMA LwM2M DevKit` - GitHub**](https://github.com/OpenMobileAlliance/OMA-LWM2M-DevKit).
        * Please feel free to leave your comments at [**`OMA LwM2M DevKit` - Feedback**](https://github.com/OpenMobileAlliance/OMA-LWM2M-DevKit/issues). 
 
