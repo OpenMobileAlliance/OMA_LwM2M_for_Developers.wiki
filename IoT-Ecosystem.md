@@ -21,3 +21,6 @@ IoT Protocols are Light Weight in terms of:
 * Low power consumption
 * Open and suitable to a multi-platform
         Low storage capability
+
+## [Data Models for the Internet of Things](http://iot-datamodels.blogspot.com/2015/02/best-practices-standards-and-tools-for.html).
+Best Practices, Standards, and Tools for the Internet of Things - Toward an Ecosystem of Interoperable Devices and Services.
