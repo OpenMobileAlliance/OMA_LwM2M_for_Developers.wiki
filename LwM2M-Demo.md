@@ -1,5 +1,7 @@
 ### Components ###
 
+![Alt text](images/LwM2M_Lab_Kit_Components2.png "OMA LwM2M Components")
+
 Hop Ubiquitous provides a platform that permits to any user deploy a BLE OMA sensor network. Components involved in the platform are as follows:
 
 * `HOP Core Device`.
