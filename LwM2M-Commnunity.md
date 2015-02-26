@@ -2,6 +2,7 @@
   **OMA** is assisting **Eclipse Foundation** with the following survey: [IOP Developer Survey by Eclipse Foundation](https://ianskerrett.wordpress.com/2015/02/14/iot-developer-survey-what-are-developers-doing-with-iot/). 
 
 * What are developers doing with IoT?
+
 ***
 
 
