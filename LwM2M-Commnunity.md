@@ -1,3 +1,9 @@
+***
+  **OMA** is assisting **Eclipse Foundation** with the following survey: [IOP Developer Survey by Eclipse Foundation](https://ianskerrett.wordpress.com/2015/02/14/iot-developer-survey-what-are-developers-doing-with-iot/). 
+
+* What are developers doing with IoT?
+***
+
 
 The role of **OMA** in this community is to [**`collect developers feedback`**](https://github.com/OpenMobileAlliance/OMA-LwM2M-Public-Review/issues) on **OMA Specifications**, e.g.: *new features, bug fixes, trends, new tools, etc*. 
 
