@@ -16,7 +16,7 @@
   * [[Sandbox|LwM2M Sandbox]]
   * [[LabKit|LwM2M Lab Kit]]
   * [[Demo|LwM2M Demo]]
-  * [[LwM2M Commnunity|LwM2M Commnunity]]  
+  * [[LwM2M Community|LwM2M Community]]  
 
 **IoT Ecosystem** 
   * [[IoT Protocols|IoT Ecosystem]]
