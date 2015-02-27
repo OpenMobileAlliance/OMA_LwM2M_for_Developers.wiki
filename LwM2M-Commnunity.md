@@ -10,7 +10,7 @@ The role of **OMA** in this community is to [**`collect developers feedback`**](
 
 The discussion on **OMA LwM2M** related topics will take place in **StackOverflow** (*work in progress*). 
 
-There will be one or more **OMA Community Leaders** (TBD), whose role is to facilitate and follow up the discussion related to **OMA Specifications**. In topics outside of **OMA** scope, the **OMA Community Leader** *MAY* act as a facilitator but OMA representative has neither **VOICE** nor **OPINION** on any platform or implementation dependent topic. Our role is **ONLY** to improve the **OMA Technical Speficiations** by collecting: 
+There will be one or more **OMA Community Leaders** (TBD), whose role is to facilitate and follow up on the discussion related to **OMA Specifications**. In topics outside of **OMA** scope, the **OMA Community Leader** *MAY* act as a facilitator but OMA representative has neither **VOICE** nor **OPINION** on any platform or implementation dependent topic. Our role is **ONLY** to improve the **OMA Technical Specification** by collecting: 
 
 * *potential Issues*,
 * *new features*, 
@@ -26,9 +26,9 @@ If your company wants to be a driving force behind a worldwide standard, please 
 ****
 **Note**
 
-It is expected that there will be all type of technical questions, e.g.: related to mobile platforms and specific implementations. **OMA** **CANNOT** and **WILL NOT** try to answer these questions. However, we will promote other **Community Leaders** to answer them instead. 
+It is expected that there will be all type of technical questions, e.g.: related to mobile platforms and specific implementations. **OMA** **CANNOT** and **WILL NOT** try to answer these questions. However, we will urge other **Community Leaders** to answer them instead. 
 ****
-**OMA** is currently working in building this **Community**. [`Provide your feedback to Joaquin Prado`](http://openmobilealliance.org/contact-us/)
+**OMA** is currently working on building this **Community**. [`Provide your feedback to Joaquin Prado`](http://openmobilealliance.org/contact-us/)
 
 
 ![alt text](images/OMA-LwM2M-Community.png "OMA LwM2M Community")
