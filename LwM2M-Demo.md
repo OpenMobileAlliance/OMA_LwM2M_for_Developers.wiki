@@ -9,7 +9,7 @@ Hop Ubiquitous provides a platform that permits to any user deploy a BLE OMA sen
 * `OMA LwM2M Server`, and 
 * `Mformation LwM2M Server`.
 
-There are 3 different scenarios that can be deployed. The first one is **Lab 1**, where the gateway is a mobile phone. The second is  **Lab 2**, where the `gateway` is a PC application and the `OMA LwM2M Server` is allocated on the localhost. The last is **Lab 3**, where the `gateway` is a PC application and the `OMA LwM2M Server` is allocated on a remote host.
+There are 3 different scenarios that can be deployed. The first one is **Lab 1**, where the gateway is a mobile phone. The second is  **Lab 2**, where the `gateway` is a PC Application and the `OMA LwM2M Server` is allocated on the localhost. The last is **Lab 3**; the gateway is a `PC Application` that connects over IP using **LwM2M protocol** to **MFormation’ IMPACT™ gateway**. The **IMPACT ™ gateway** is connected to **Mformation’ DM server** and uses **OMA DM protocol**. Both `gateway` and `DM Server` are located in the cloud. 
 
 ![Alt text](images/HOP_Lab_Kit_Demo_v2.png "OMA LwM2M Demo")
 
