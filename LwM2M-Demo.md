@@ -13,7 +13,7 @@ There are 3 different scenarios that can be deployed. The first one is **Lab 1**
 
 ![Alt text](images/HOP_Lab_Kit_Demo_v2.png "OMA LwM2M Demo")
 
-The following section explains how to install each component.
+The following section explains how to install each component. [HOP Kit](http://shop.hopu.eu/collections/oma)
 
 ## Mobile LwM2M Server - Lab 1 ##
 **Lab 1** components are: 
