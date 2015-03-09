@@ -53,7 +53,8 @@ HOP Extended Platform:
 _Hop Core_ 
 HOP CORE:
 
-(HOP Kit)[http://shop.hopu.eu/collections/oma]
+[HOP Kit](http://shop.hopu.eu/collections/oma)
+
     * Temperature sensor
     * Humidity
     * Noise
