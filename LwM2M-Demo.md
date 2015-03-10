@@ -25,7 +25,7 @@ The following section explains how to install each component. [HOP Kit](http://s
 Getting started:
 
 1.	Install latest [`Hop Core Firmware`](https://github.com/davidfdezros/LwM2M-HOPCore).
-2.	Install the [`Mobile App`](https://github.com/davidfdezros/LwM2M-Android-App).
+2.	Install the [`Mobile App`](https://github.com/HOP-Ubiquitous/Embedded-TI-HOPCore-Public).
 3.	Install [`Leshan LWM2M server`](https://github.com/eclipse/leshan).
 4.	Executes `Leshan` and follows the execution guide.
 5.	Start Mobile App and follow execution guide.
@@ -40,7 +40,7 @@ Getting started:
 
 Getting started:
 
-1.	Install latest [`Hop Core Firmware`](https://github.com/davidfdezros/LwM2M-HOPCore).
+1.	Install latest [`Hop Core Firmware`](https://github.com/HOP-Ubiquitous/Android-OMALwM2MLabKit-Public).
 2.	Install the Gateway [`JUbiboxOMA`](https://github.com/plopezm/JUbiboxOMA).
 3.	Install [`Leshan`](https://github.com/eclipse/leshan) LwM2M server.
 4.	Executes `Leshan` and follows the execution guide.
@@ -61,7 +61,7 @@ Getting started:
 Mformation will made available their Remote LwM2M Server for adhoc testing very soon.
 Getting started:
 
-1.	Install latest [`Hop Core Firmware`](https://github.com/davidfdezros/LwM2M-HOPCore).
+1.	Install latest [`Hop Core Firmware`](https://github.com/HOP-Ubiquitous/Android-OMALwM2MLabKit-Public).
 2.	Install the Gateway [`JUbiboxOMA`](https://github.com/plopezm/JUbiboxOMA).
 3.	Connect to `Mformation LwM2M Server`.
 4.	Executes `Mformation LwM2M Server`.
