@@ -41,10 +41,10 @@ Getting started:
 Getting started:
 
 1.	Install latest [`Hop Core Firmware`](https://github.com/HOP-Ubiquitous/Android-OMALwM2MLabKit-Public).
-2.	Install the Gateway [`JUbiboxOMA`](https://github.com/plopezm/JUbiboxOMA).
+2.	Install the Gateway [`JUbiboxOMA`](https://github.com/HOP-Ubiquitous/Backend-JUbiboxOMA-Public).
 3.	Install [`Leshan`](https://github.com/eclipse/leshan) LwM2M server.
 4.	Executes `Leshan` and follows the execution guide.
-5.	Executes `JUbiboxOMA` and follows the [`execution guide`](https://github.com/plopezm/JUbiboxOMA/wiki/1.-Home) wiki.
+5.	Executes `JUbiboxOMA` and follows the [`execution guide`](https://github.com/HOP-Ubiquitous/Backend-JUbiboxOMA-Public) wiki.
   
 
 
@@ -62,7 +62,7 @@ Mformation will made available their Remote LwM2M Server for adhoc testing very 
 Getting started:
 
 1.	Install latest [`Hop Core Firmware`](https://github.com/HOP-Ubiquitous/Android-OMALwM2MLabKit-Public).
-2.	Install the Gateway [`JUbiboxOMA`](https://github.com/plopezm/JUbiboxOMA).
+2.	Install the Gateway [`JUbiboxOMA`](https://github.com/HOP-Ubiquitous/Backend-JUbiboxOMA-Public).
 3.	Connect to `Mformation LwM2M Server`.
 4.	Executes `Mformation LwM2M Server`.
 5.	Executes `JUbiboxOMA` with the remote `Mformation LwM2M Server` address.
