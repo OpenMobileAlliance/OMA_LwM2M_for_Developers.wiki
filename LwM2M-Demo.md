@@ -44,7 +44,7 @@ Getting started:
 2.	Install the Gateway [`JUbiboxOMA`](https://github.com/HOP-Ubiquitous/Backend-JUbiboxOMA-Public).
 3.	Install [`Leshan`](https://github.com/eclipse/leshan) LwM2M server.
 4.	Executes `Leshan` and follows the execution guide.
-5.	Executes `JUbiboxOMA` and follows the [`execution guide`](https://github.com/HOP-Ubiquitous/Backend-JUbiboxOMA-Public) wiki.
+5.	Executes `JUbiboxOMA` and follows the [`execution guide`](https://github.com/HOP-Ubiquitous/Backend-JUbiboxOMA-Public/wiki) wiki.
   
 
 
