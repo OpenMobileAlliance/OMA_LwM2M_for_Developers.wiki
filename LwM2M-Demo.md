@@ -24,7 +24,7 @@ The following section explains how to install each component. [HOP Kit](http://s
 
 Getting started:
 
-1.	Install latest [`Hop Core Firmware`](https://github.com/davidfdezros/LwM2M-HOPCore).
+1.	Install latest [`Hop Core Firmware`](https://github.com/HOP-Ubiquitous/Android-OMALwM2MLabKit-Public).
 2.	Install the [`Mobile App`](https://github.com/HOP-Ubiquitous/Embedded-TI-HOPCore-Public).
 3.	Install [`Leshan LWM2M server`](https://github.com/eclipse/leshan).
 4.	Executes `Leshan` and follows the execution guide.
