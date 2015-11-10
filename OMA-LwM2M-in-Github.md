@@ -1,15 +1,13 @@
 # OMA LwM2M in GitHub
+**GitHub** platform is normally used by the developers as a distributed revision control and source code management.
 
-OMA is currently developing its Technical Specifications using **GitHub**. 
-
-This platform is used by the developers as a distributed revision control and source code management.
-
-The usage of **GitHub** will remove some of the barriers experimented by the Developers when adopting OMA specifications. At the same time it can be used as a collaboration tool with developers and their communities.
-
-The process that OMA is trialling is pictured below.
+OMA is using **GitHub** in three different ways:
+    1/ To store software code, e.g. TTCN documents. **private repositories**
+    2/ Currently we are investigating how to develop its Technical Specifications using **GitHub**; **private repositories**.
+    3/ Use **GitHub Issues** function to collect problems in the OMA specifications. These problems may be reported by the developers and the public in general.
 
 
-![alt text](images/lwm2m-in-github.png "OMA Process Flow in GitHub")
+OMA expectation is that the usage of **GitHub** will remove some of the barriers experimented by the Developers when adopting OMA specifications. At the same time it can be used as a collaboration tool with developers and their communities.
 
 Link to OMA Github repository: [https://github.com/OpenMobileAlliance](https://github.com/OpenMobileAlliance)
 
