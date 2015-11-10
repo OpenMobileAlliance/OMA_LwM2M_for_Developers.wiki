@@ -7,7 +7,7 @@ OMA is using **GitHub** in three different ways:
 *  2/ **Development of Technical Specifications**
      * Currently we are investigating how to develop its Technical Specifications using **GitHub**.
      * This work is done internally in the **OMA private repositories**.
-*  3/ [**GitHub Issues**](]https://github.com/OpenMobileAlliance/OMA-LwM2M-Public-Review/issues) 
+*  3/ [**GitHub Issues**](https://github.com/OpenMobileAlliance/OMA-LwM2M-Public-Review/issues) 
      * Function to collect problems in the OMA specifications. 
      * These problems may be reported by the developers and the public in general.
 
