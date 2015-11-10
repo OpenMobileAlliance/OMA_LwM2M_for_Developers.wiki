@@ -12,7 +12,7 @@ OMA is using **GitHub** in three different ways:
      * These problems may be reported by the developers and the public in general.
 
 
-OMA expectation is that the usage of **GitHub** will remove some of the barriers experimented by the Developers when adopting OMA specifications. At the same time it can be used as a collaboration tool with developers and their communities.
+OMA believes that the usage of **GitHub** will remove some of the barriers experimented by the Developers when adopting OMA specifications. At the same time it can be used as a collaboration tool with developers and their communities.
 
 Link to OMA Github repository: [https://github.com/OpenMobileAlliance](https://github.com/OpenMobileAlliance)
 
