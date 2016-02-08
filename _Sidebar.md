@@ -1,13 +1,13 @@
 **OMA LwM2M Developer ToolKit** 
 
-[[OMA LwM2M Developer ToolKit|Home]]
+  * [[OMA LwM2M Developer ToolKit|Home]]
 
 **Product Listing**
 
-[[Jan. 2016 LWM2M TestFest]]
+  * [[Jan. 2016 LwM2M TestFest]]
 
 **Tools Developed by OMA:**
-  * [[OMA LWM2M Enabler|OMA LWM2M Enabler]]
+  * [[OMA LwM2M Enabler|OMA LWM2M Enabler]]
   * [[Technical Specifications|OMA LwM2M Technical Specifications]]
   * [[Technical Summary|OMA LwM2M Technical Summary]]
   * [[DevKit|OMA LwM2M DevKit]]
