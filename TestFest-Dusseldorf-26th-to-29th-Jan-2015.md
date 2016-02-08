@@ -1,7 +1,7 @@
 
 OMA celebrates TestFest events with the aim to verify the consistency of OMA Technical Specifications.
 
-The last LwM2M TestFest took place in the Vodafone Innovation Park, Dusseldorf, Germany,from 26th to 29th January 2015. 
+The LwM2M TestFest in 2015 took place in the Vodafone Innovation Park, Dusseldorf, Germany, from 26th to 29th January 2015. 
 The Event was organized by **OMA** and supported by **Vodafone**, **Eclipse Foundation** and **IPSO Alliance**. 
 
 ####TestFest Results 26th - 29th Jan 2015
