@@ -5,7 +5,7 @@ The last LwM2M TestFest took place in San Diego, CA, USA from 18th to 21st of Ja
 The Event was organized and supported by **OMA** at the DoubleTree by Hilton San Diego - Mission Valley.
 
 ####TestFest Results 18th - 21st January 2016
-* [`Download TestFest Results (PDF)`] - link coming shortly (in repair)
+* [`Download TestFest Results (PDF)`](https://github.com/Megan-OMA/Public-OMA-Documents/files/123687/Jan.2016.TestFest.Summary.Document.pdf)
 
 ####Problem Reports ####
 * [`Problem Reports`](https://github.com/OpenMobileAlliance/OMA-LwM2M-Public-Review/issues)
