@@ -15,7 +15,9 @@ Presentation Title: “oneM2M interworking and semantics framework”
 Presentation Title: “Close Encounters of the Seventh Kind”
 [Click here to download the slides](http://www.slideshare.net/OpenMobileAlliance/iot-seminar-jan-2016-2-nicolas-damour-close-encounters-of-the-seventh-kind)
 3. **Benjamin Cabé** IoT Evangelist, Eclipse Foundation
+
 Presentation title: “Building an Open Internet of Things, the Eclipse way”
+
 [Click here to download the slides](http://www.slideshare.net/OpenMobileAlliance/iot-seminar-jan-2016-3-benjamin-cab-building-an-open-internet-of-things-the-eclipse-way)
 4. **Friedhelm Rodermund** IoT Consultant, Vodafone
 Presentation Title: “LWM2M and LPWA”
