@@ -4,7 +4,7 @@
 
 **Product Listing**
 
-  * [[Jan. 2016 LwM2M TestFest]]
+  * [[2016 January LWM2M TestFest]]
 
 **Tools Developed by OMA:**
   * [[OMA LwM2M Enabler|OMA LWM2M Enabler]]
