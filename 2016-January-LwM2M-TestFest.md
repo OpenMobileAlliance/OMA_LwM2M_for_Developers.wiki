@@ -11,7 +11,7 @@
   <tbody>
     <tr>
       <td>Gemalto</td>
-      <td><a href="www.Gemalto.com/M2M">www.Gemalto.com/M2M</a></td>
+      <td><a href="http://www.gemalto.com/M2M">www.Gemalto.com/M2M</a></td>
     </tr>
     <tr>
       <td>SensorLogic Application Enablement Platform</td>
