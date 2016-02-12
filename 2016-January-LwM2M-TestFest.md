@@ -24,7 +24,7 @@
     </tr>
     <tr>
       <td>TestFest Results</td>
-      <td><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/128338/Gemalto_Server_Results_Post.pdf">Gemalto Client Results (PDF)</a>
+      <td><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/128334/Gemalto_Client_Results_Post.pdf">Gemalto Client Results (PDF)</a>
 <p><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/128338/Gemalto_Server_Results_Post.pdf">Gemalto Server Results (PDF)</a></td>
     </tr>
     </tbody>
