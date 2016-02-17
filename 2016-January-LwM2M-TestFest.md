@@ -29,3 +29,33 @@
     </tr>
     </tbody>
 </table>
+
+<table>
+  <thead>
+    <tr>
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/13127898/f5cc01a8-d586-11e5-8bdf-136fc6a1249e.jpg" width="50%" height="30%"></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Altiux Innovations Pvt Ltd</td>
+      <td><a href="http://www.altiux.com">www.altiux.com</a></td>
+    </tr>
+    <tr>
+      <td>Connectivity Middleware – BoxPwr</td>
+      <td><a href="http://www.altiux.com/products.html">www.altiux.com/products.html</a></td>
+    </tr>
+    <tr>
+      <td>More Product Information:</td>
+      <td>BoxPwr - Our connectivity middleware is a comprehensive framework of software stacks to develop future ready nodes and gateways to enable cutting edge IoT solutions. BoxPwr is a universal framework that can be used across standards and vendor equipment.  
+<p>BoxPwr leverages our LWM2M solution (with both client and Server Implementations) for device and application data management. Device management includes functions such as bootstrapping, device configuration, firmware update and fault management. Application data management includes reporting, configuration and control. Our LWM2M solution is highly interoperable and scalable which can be used across various M2M applications.</p> 
+
+</td>
+    </tr>
+    <tr>
+      <td>TestFest Results</td>
+      <td><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/135370/Altiux_Innovations_Client_Results_Post.pdf">Altiux Innovations Client Results (PDF)</a>
+<p><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/135371/Altiux_Innovations_Server_Results_Post.pdf">Altiux Innovations Server Results (PDF)</a></td>
+    </tr>
+    </tbody>
+</table>
