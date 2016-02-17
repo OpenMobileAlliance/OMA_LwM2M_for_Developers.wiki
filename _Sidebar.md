@@ -28,7 +28,7 @@
   * [[OMA LwM2M Use Cases|OMA LwM2M Use Cases Examples]]
 
 **OMA LwM2M Event**
-* [[2016 January TestFest Results & Issues]]
+* [[2016 January TestFest Results & Issues|2016 January TestFest Results & Issues]]
 * [[2016 January IoT Seminar Slides]]
 * [[2015 January TestFest Results & Issues|TestFest Dusseldorf 26th to 29th Jan 2015]]
 * [[2015 January LwM2M Workshop Slides|Workshop Dusseldorf 28th Jan 2015]] 
