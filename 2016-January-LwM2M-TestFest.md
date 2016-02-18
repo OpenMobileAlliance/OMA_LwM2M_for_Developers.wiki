@@ -59,3 +59,31 @@
     </tr>
     </tbody>
 </table>
+
+<table>
+  <thead>
+    <tr>
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/13154633/bb2b9fce-d62e-11e5-956c-51bba62a4041.png" width="30%" height="15%"></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>AVSystem</td>
+      <td><a href="http://www.avsystem.com/">www.avsystem.com</a></td>
+    </tr>
+    <tr>
+      <td>Coiote</td>
+      <td><a href="http://www.avsystem.com/products/coiote/">www.avsystem.com/products/coiote</a></td>
+    </tr>
+    <tr>
+      <td>More Product Information:</td>
+      <td>AVSystem has presented a Comprehensive IoT Platform for M2M Device Management, Orchestration and Monitoring - Coiote. The platform’s key features include the native support of M2M protocols such as the OMA LWM2M, MQTT and TR-069. This, together with and extended virtualization capabilities, enables the integration of diverse connected devices and simplified deployment and management of new M2M services. Easy coordination of collective device behavior is also possible thanks to dynamic grouping of devices with flexible migration rules. An extensive business intelligence module provides the possibility of pro-active alerting and Big Data analysis, permitting instant detection of any problems occuring in the IoT environment. Additionally, AVSystem has presented an LWM2M client library (C language) prepared specifically for integration with constrained devices.
+</td>
+    </tr>
+    <tr>
+      <td>TestFest Results</td>
+      <td><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/136762/AVSystem_Client_Results_Post.pdf">AVSystem Client Results (PDF)</a>
+<p><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/136763/AVSystem_Server_Results_Post.pdf">AVSystem Server Results (PDF)</a></td>
+    </tr>
+    </tbody>
+</table>
