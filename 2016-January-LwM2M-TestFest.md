@@ -107,6 +107,7 @@
     <tr>
       <td>More Product Information:</td>
       <td>InterDigital’s oneMPOWER<sup>TM</sup> is a secure and scalable horizontal platform that helps businesses launch and manage IoT applications. It features a comprehensive suite of application enabling services that span connectivity, device, data, security, and transaction management. oneMPOWER<sup>TM</sup> complies with oneM2M<sup>TM</sup>, the global standard for horizontal IoT platforms. In addition, LWM2M device management has been integrated to provide enhanced service layer capabilities.
+<p></p>
 <p>oneM2M is a trademark of the Partners Type 1 of oneM2M</p>
 </td>
     </tr>
