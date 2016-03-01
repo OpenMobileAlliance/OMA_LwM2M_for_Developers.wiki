@@ -97,7 +97,7 @@
   <tbody>
     <tr>
       <td>InterDigital, Inc.</td>
-      <td><a href="www.interdigital.com/iot">www.interdigital.com/iot</a></td>
+      <td><a href="http://www.interdigital.com/iot">www.interdigital.com/iot</a></td>
     </tr>
     <tr>
       <td>oneMPOWER<sup>TM</sup></td>
