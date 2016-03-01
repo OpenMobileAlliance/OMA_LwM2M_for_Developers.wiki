@@ -87,3 +87,28 @@
     </tr>
     </tbody>
 </table>
+
+<table>
+  <thead>
+    <tr>
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/13444410/f6cd54b0-dfba-11e5-8256-c67a16fc5a60.jpg"></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>InterDigital, Inc.</td>
+      <td><a href="www.interdigital.com/iot">www.interdigital.com/iot</a></td>
+    </tr>
+    <tr>
+      <td>oneMPOWERTM</td>
+      <td><img src="https://cloud.githubusercontent.com/assets/10964397/13444412/fa70bca6-dfba-11e5-82cc-4eb44d48e600.jpg" width="50%" height="30%">
+<p>oneM2MTM standard-based platform with LWM2M server and client solutions</p></td>
+    </tr>
+    <tr>
+      <td>More Product Information:</td>
+      <td>InterDigital’s oneMPOWERTM is a secure and scalable horizontal platform that helps businesses launch and manage IoT applications. It features a comprehensive suite of application enabling services that span connectivity, device, data, security, and transaction management. oneMPOWERTM complies with oneM2MTM, the global standard for horizontal IoT platforms. In addition, LWM2M device management has been integrated to provide enhanced service layer capabilities.
+<p>oneM2M is a trademark of the Partners Type 1 of oneM2M</p>
+</td>
+    </tr>
+    </tbody>
+</table>
