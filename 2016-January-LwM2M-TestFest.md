@@ -101,7 +101,7 @@
     </tr>
     <tr>
       <td>oneMPOWER<sup>TM</sup></td>
-      <td><img src="https://cloud.githubusercontent.com/assets/10964397/13444412/fa70bca6-dfba-11e5-82cc-4eb44d48e600.jpg" width="70%" height="30%">
+      <td><img src="https://cloud.githubusercontent.com/assets/10964397/13469413/24b1386e-e05c-11e5-849c-0a5198d61d2f.jpg">
 <p>oneM2M<sup>TM</sup> standard-based platform with LWM2M server and client solutions</p></td>
     </tr>
     <tr>
