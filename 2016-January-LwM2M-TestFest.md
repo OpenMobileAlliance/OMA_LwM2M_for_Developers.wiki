@@ -33,7 +33,7 @@
 <table>
   <thead>
     <tr>
-      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/13127898/f5cc01a8-d586-11e5-8bdf-136fc6a1249e.jpg" width="50%" height="25%"></td>
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/13469523/92bef260-e05c-11e5-9741-030fe04df0c2.jpg"></td>
     </tr>
   </thead>
   <tbody>
@@ -101,7 +101,7 @@
     </tr>
     <tr>
       <td>oneMPOWER<sup>TM</sup></td>
-      <td><img src="https://cloud.githubusercontent.com/assets/10964397/13469413/24b1386e-e05c-11e5-849c-0a5198d61d2f.jpg">
+      <td><img src="https://cloud.githubusercontent.com/assets/10964397/13469461/56ab8bbc-e05c-11e5-9ea2-d3d102e05a36.jpg">
 <p>oneM2M<sup>TM</sup> standard-based platform with LWM2M server and client solutions</p></td>
     </tr>
     <tr>
