@@ -41,7 +41,7 @@ You can contribute and enhance these projects or construct your own applications
       <td>9:45-10:30</td>
       <td>Hands-on LightweightM2M</td>
       <td><a href=https://github.com/Megan-OMA/Public-OMA-Documents/files/168192/Hands-on.Lightweight.M2M.pdf"><em>Presentation</em></a>
-<p><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/168192/Hands-on.Lightweight.M2M.pdf"><em>Presentation - Hands-on Yun</em></a></p>
+<p><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/168228/Hands-on_.Yun.pdf"><em>Presentation - Hands-on Yun</em></a></p>
 <p><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/168198/Hands-on_.MangOH.pdf"><em>Presentation - Hands-on MangOH</em></a></p></td>
     </tr>
     <tr>
