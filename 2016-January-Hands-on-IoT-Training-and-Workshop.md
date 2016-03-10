@@ -35,17 +35,19 @@ You can contribute and enhance these projects or construct your own applications
     <tr>
       <td>9:30-9:45</td>
       <td>Agenda & Introductions</td>
-      <td><em>Presentation</em></td>
+      <td><a href=https://github.com/Megan-OMA/Public-OMA-Documents/files/168183/OMA_LwM2M_Workshop_San_Diego_Jan16.pdf"><em>Presentation</em></a></td>
     </tr>
     <tr>
       <td>9:45-10:30</td>
       <td>Hands-on LightweightM2M</td>
-      <td><em>Presentation</em></td>
+      <td><a href=https://github.com/Megan-OMA/Public-OMA-Documents/files/168192/Hands-on.Lightweight.M2M.pdf"><em>Presentation</em></a>
+<p><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/168192/Hands-on.Lightweight.M2M.pdf"><em>Presentation - Hands-on Yun</em></a></p>
+<p><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/168198/Hands-on_.MangOH.pdf"><em>Presentation - Hands-on MangOH</em></a></p></td>
     </tr>
     <tr>
       <td>10:30-12:00</td>
       <td>Arduino Yun</td>
-      <td><em>Presentation</em></td>
+      <td><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/168205/Arduino.pdf"><em>Presentation</em></a></td>
     </tr>
     <tr>
       <td>12:00-12:30</td>
@@ -55,7 +57,8 @@ You can contribute and enhance these projects or construct your own applications
     <tr>
       <td>12:30-14:00</td>
       <td>Sierra Wireless MangOH</td>
-      <td><em>Presentation</em></td>
+      <td><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/168203/Intro.MangOH.pdf"><em>Presentation</em></a>
+<p><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/168202/Eclipse.Leshan.pdf"><em>Presentation - Eclipse Leshan</em></a></p></td>
     </tr>
     <tr>
       <td>14:00-14:45</td>
