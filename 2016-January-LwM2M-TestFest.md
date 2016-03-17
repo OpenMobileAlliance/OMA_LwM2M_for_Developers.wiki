@@ -113,3 +113,28 @@
     </tr>
     </tbody>
 </table>
+
+<table>
+  <thead>
+    <tr>
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/13856815/37b24e6a-ec34-11e5-9500-f7c37c0331a3.png"></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Lochbridge</td>
+      <td><a href="www.lochbridge.com">www.lochbridge.com</a></td>
+    </tr>
+    <tr>
+      <td>Lochbridge IOT Device Management Platform</sup></td>
+      <td><a href="www.lochbridge.com/iot/">www.lochbridge.com/iot/</a></td>
+    </tr>
+    <tr>
+      <td>More Product Information:</td>
+      <td>The Device Management Platform plays a pivotal role within the Lochbridge end-to-end IoT suite. Our solutions span the entire ecosystem from device management to enterprise integration to analytics at-scale. In addition, these solutions support key IoT use cases across industries including automotive, health care and manufacturing, among others.
+<p>
+<p>One key feature of the Device Management Platform is its impressive flexibility, providing secure software update management and remote diagnostics across a plethora of IoT devices. In addition to its flexibility, the platform provides the scalability and reliability to handle billions of IoT transactions. On a technical note, the OSGi based platform implements OMA DM 2.0 and LwM2M 1.0 specification for device management with the Core Gateway handling all major IoT protocols including MQTT, REST, CoAP, DTLS and AMQP with a plug-and-play architecture. Through our participation in the OMA TestFest, we also proved the industry-standard compliance and interoperable nature of our solution.</p>
+</td>
+    </tr>
+    </tbody>
+</table>
