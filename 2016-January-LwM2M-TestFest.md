@@ -123,11 +123,11 @@
   <tbody>
     <tr>
       <td>Lochbridge</td>
-      <td><a href="www.lochbridge.com">www.lochbridge.com</a></td>
+      <td><a href="http://lochbridge.com/">www.lochbridge.com</a></td>
     </tr>
     <tr>
       <td>Lochbridge IOT Device Management Platform</sup></td>
-      <td><a href="www.lochbridge.com/iot/">www.lochbridge.com/iot/</a></td>
+      <td><a href="http://lochbridge.com/iot/">www.lochbridge.com/iot/</a></td>
     </tr>
     <tr>
       <td>More Product Information:</td>
