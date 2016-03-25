@@ -63,7 +63,7 @@
 <table>
   <thead>
     <tr>
-      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/13160410/25933904-d64c-11e5-87fc-0a1f01288dbe.png"></td>
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/14046791/db2340ae-f260-11e5-8024-1b6296c3c932.jpg"></td>
     </tr>
   </thead>
   <tbody>
