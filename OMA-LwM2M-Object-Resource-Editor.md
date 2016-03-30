@@ -4,7 +4,7 @@ The aim of the `Objects and Resources Editor` is to create **LwM2M** `Objects` &
 
 The Editor tool is hosted by OMA temporarily at:
 
-*  [`Temporal Hosting`](http://dev01.alnas.com/OMA/). 
+*  [`LWM2M MO Editor tool`](http://devtoolkit.openmobilealliance.org/OEditor/Legal?back=LWMOEdit). 
 
 Also, the tool will allow the submission of new Objects and Resources to [`OMNA LwM2M Registry`](http://technical.openmobilealliance.org/Technical/technical-information/omna/lightweight-m2m-lwm2m-object-registry). 
 
