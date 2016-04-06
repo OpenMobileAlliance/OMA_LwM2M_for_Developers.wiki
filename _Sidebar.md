@@ -2,7 +2,7 @@
 
   * [[OMA LwM2M Developer ToolKit|Home]]
 
-**Product Listing**
+**Product Listings**
 
   * [[2016 January LwM2M TestFest]]
 
@@ -27,7 +27,7 @@
   * [Data Models for the IoT](http://iot-datamodels.blogspot.com/2015/02/best-practices-standards-and-tools-for.html)
   * [[OMA LwM2M Use Cases|OMA LwM2M Use Cases Examples]]
 
-**OMA LwM2M Event**
+**OMA LwM2M Events**
 * [[2016 January TestFest Results & Issues|2016 January TestFest Results]]
 * [[2016 January IoT Seminar Slides]]
 * [[2016 January Hands on IoT Training and Workshop]]
