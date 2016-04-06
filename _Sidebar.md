@@ -28,7 +28,7 @@
   * [[OMA LwM2M Use Cases|OMA LwM2M Use Cases Examples]]
 
 **OMA LwM2M Events**
-* [[2016 May IoT Platform Training|2016 May IoT Platform Training & Workshop]]
+* [[2016 May IoT Platform Training & Workshop|2016 May IoT Platform Training]]
 * [[2016 January TestFest Results & Issues|2016 January TestFest Results]]
 * [[2016 January IoT Seminar Slides]]
 * [[2016 January Hands on IoT Training and Workshop]]
