@@ -12,7 +12,7 @@ The OMA Developer ToolKit contains a list of tools to assist Developers to under
 **OMA Tools**
 
 * **Technical Specifications**
-      * OMA Technical Specifications.
+      * Technical Specifications for LightweightM2M v1.0
 * **Technical Summary**
   * Allows end-user to quickly gaining an overall understanding of the Enabler.
 * **Clients Emulator**
