@@ -18,7 +18,7 @@ The OMA Developer ToolKit some create by OMA and other tools created by the LwM2
   * It allows end-users to interact with messages sent between the Client and the Server.
 * **[[OMA LwM2M Issues in GitHub|OMA LwM2M Issues in GitHub]]**
   * The Issues tab in this repository it is used for submitting bugs against OMA LightweightM2M (LwM2M) specifications.
-* **[[Objects & Resources Register|Objects & Resources Register]]**
+* **[[Objects & Resources Register|OMA LwM2M Register in OMNA]]**
   * It is used to register your LwM2M Objects & Resources. OMNA will provide an unique identifier for your objects and resources.
 * **[[Object & Resource Editor|OMA LwM2M Object Resource Editor]]**
   * It is an online editor for creating and handling data objects/resources.
