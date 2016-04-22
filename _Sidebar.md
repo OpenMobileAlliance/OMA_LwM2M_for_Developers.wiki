@@ -9,10 +9,10 @@
 **Tools Developed by OMA:**
   * [[Enabler|OMA LWM2M Enabler]]
   * [[Technical Summary|OMA LwM2M Technical Summary]]
-  * [[DevKit, Client Emulator|OMA LwM2M DevKit]]
-  * [[OMA LwM2M Issues in GitHub|OMA LwM2M Issues in GitHub]]
-  * [[Objects & Resources Register|Objects & Resources Register]]
-  * [[Object & Resource Editor|OMA LwM2M Object Resource Editor]]
+  * [[DevKit, Simulator|OMA LwM2M DevKit]]
+  * [[Bugs|OMA LwM2M Issues in GitHub]]
+  * [[Register|Objects & Resources Register]]
+  * [[Editor|OMA LwM2M Object Resource Editor]]
 
 **Tools Developed by the Ecosystem:**
   * [[Open Source Code|LwM2M Open Source Code]]
