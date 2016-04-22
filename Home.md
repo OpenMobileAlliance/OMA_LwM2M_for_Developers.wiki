@@ -1,16 +1,15 @@
 
-These web pages aim to provide Developers a better understanding of OMA LightWeighM2M specification.
+This wiki is created by OMA to support the developers OMA LightWeighM2M specifications, (LwM2M), a device management protocol to remotely manipulate constrained devices in the Internet of Things, IoT.
 
-Standard protocols are of paramount importance for creating a level-playing field on top of which Developers can build their own applications.
-
-[OMA LWM2M](http://openmobilealliance.hs-sites.com/free-m2m-whitepaper-from-oma) is an Enabler designed by OMA Device Management Group that can be used as part of the Internet of Things, (IoT), ecosystem.
+Standard protocols are of paramount importance for creating a level-playing field on top of which developers can build their own applications.
 
 ### OMA LwM2M Developer ToolKit.
 
-The OMA Developer ToolKit contains a list of tools to assist Developers to understand and use OMA LwM2M specifications.
+The OMA Developer ToolKit contains a list of tools to assist Developers to understand how to use OMA LwM2M protocol.
 
 **OMA Tools**
-* **[OMA LightweightM2M Whitepaper](http://openmobilealliance.hs-sites.com/free-m2m-whitepaper-from-oma)**
+* **OMA LightweightM2M Whitepaper**
+      * It provides an [introduction](http://openmobilealliance.hs-sites.com/free-m2m-whitepaper-from-oma)** to LwM2M protocol.
 * **Technical Specifications**
       * Technical Specifications for LightweightM2M v1.0
 * **Technical Summary**
