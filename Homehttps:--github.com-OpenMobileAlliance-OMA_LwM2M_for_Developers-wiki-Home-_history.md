@@ -10,10 +10,8 @@ The OMA Developer ToolKit contains a list of tools to assist Developers to under
 
 **OMA Tools**
 * **[[OMA LwM2M Enabler|OMA LWM2M Enabler]]**
-* **OMA LightweightM2M Whitepaper**
-      * It provides an [introduction](http://openmobilealliance.hs-sites.com/free-m2m-whitepaper-from-oma)** to LwM2M protocol.
-* **Technical Specifications**
-      * Technical Specifications for LightweightM2M v1.0
+  * OMA LightweightM2M Whitepaper  
+  * Technical Specifications for LightweightM2M v1.0
 * **Technical Summary**
   * Allows end-user to quickly gain a technical overall understanding of the LightweightM2M.
 * **Clients Emulator**
