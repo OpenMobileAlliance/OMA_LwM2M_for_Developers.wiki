@@ -7,7 +7,7 @@
   * [[2016 January LwM2M TestFest]]
 
 **Tools Developed by OMA:**
-  * [[OMA LwM2M Enabler|OMA LWM2M Enabler]]
+  * [[Enabler|OMA LWM2M Enabler]]
   * [[Technical Summary|OMA LwM2M Technical Summary]]
   * [[DevKit, Client Emulator|OMA LwM2M DevKit]]
   * [[OMA LwM2M Issues in GitHub|OMA LwM2M Issues in GitHub]]
