@@ -8,7 +8,6 @@
 
 **Tools Developed by OMA:**
   * [[OMA LwM2M Enabler|OMA LWM2M Enabler]]
-  * [[Technical Specifications|OMA LwM2M Technical Specifications]]
   * [[Technical Summary|OMA LwM2M Technical Summary]]
   * [[DevKit|OMA LwM2M DevKit]]
   * [[OMA LwM2M in GitHub|OMA LwM2M in GitHub]]
