@@ -12,15 +12,15 @@ The OMA Developer ToolKit contains a list of tools to assist Developers to under
 * **[[OMA LwM2M Enabler|OMA LWM2M Enabler]]**
   * OMA LightweightM2M Whitepaper  
   * Technical Specifications for LightweightM2M v1.0
-* **Technical Summary**
+* **[[Technical Summary|OMA LwM2M Technical Summary]]**
   * Allows end-user to quickly gain a technical overall understanding of the LightweightM2M.
-* **Clients Emulator**
+* **[[DevKit|OMA LwM2M DevKit]] Client Emulator**
   * It allows end-users to interact with messages sent between the Client and the Server.
-* **LwM2M Issues via GitHub**
+* **[[OMA LwM2M Issues in GitHub|OMA LwM2M Issues in GitHub]]**
   * The Issues tab in this repository it is used for submitting bugs against OMA LightweightM2M (LwM2M) specifications.
-* **OMNA Registry**
+* **[[Objects & Resources Register|Objects & Resources Register]]**
   * It is used to register your LwM2M Objects & Resources. OMNA will provide an unique identifier for your objects and resources.
-* **LwM2M Objects & Resources Editor**
+* **[[Object & Resource Editor|OMA LwM2M Object Resource Editor]]**
   * It is an online editor for creating and handling data objects/resources.
 
 **Tools provided by the ecosystem:**
