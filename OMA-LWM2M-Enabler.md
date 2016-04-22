@@ -32,4 +32,5 @@ This page contains a reference to the latest OMA LWM2M Specifications.
         * Object 5 – LWM2M Firmware
         * Object 6 – LWM2M Location
         * Object 7 – LWM2M Connectivity Statistics
-OMA LWM2M v1.0 Enabler documents in [PDF format](http://technical.openmobilealliance.org/Technical/technical-information/release-program/current-releases/oma-lightweightm2m-v1-0).
+
+* To download all the documents in a zip pack please click in **ERP**. 
