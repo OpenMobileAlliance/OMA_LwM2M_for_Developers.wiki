@@ -81,5 +81,5 @@ LEDs, GPIO) via Bluetooth to a:
 * **Community**
 OMA, and non-OMA members, individual contributors can belong to the LwM2M Community.
 
-[[images/OMA-LwM2M-Community.png "OMA LwM2M Community"]]
+![LwM2M Community](images/OMA-LwM2M-Community.png "OMA LwM2M Community")
 
