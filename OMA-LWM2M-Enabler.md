@@ -9,13 +9,15 @@ OMA LWM2M Enabler exchanges messages between Client and Server:
 **LWM2M Server**
 * The Server performs remote operations on the Client Objects.
 
-The data structure is provided by Objects & Resources
+* **OMA LightweightM2M Whitepaper**
+      * It provides an [introduction](http://openmobilealliance.hs-sites.com/free-m2m-whitepaper-from-oma)** to LwM2M protocol.
 
 **LWM2M Object & Resources**
+The data structure is provided by Objects & Resources. 
+Pieces of information (Resources) are logically organized into Objects.
 
 Objects are data structures that contain Client information. These Objects are created by OMA and registered in [`OMNA`](https://github.com/OpenMobileAlliance/OMA-LwM2M-Public-Review/wiki/OMA-LwM2M-Registry-in-OMNA). OMA has created a tool to design these Objects, [`OMA LwM2M Object & Resources Editor`](https://github.com/OpenMobileAlliance/OMA-LwM2M-Public-Review/wiki/OMA-LwM2M-Object-Resource-Editor).
 
-Pieces of information (Resources) are logically organized into Objects.
 
 This page contains a reference to the latest OMA LWM2M Specifications.
 
