@@ -9,7 +9,7 @@ Standard protocols are of paramount importance for creating a level-playing fiel
 The OMA Developer ToolKit contains a list of tools to assist Developers to understand how to use OMA LwM2M protocol.
 
 **OMA Tools**
-* *** [[OMA LwM2M Enabler|OMA LWM2M Enabler]]**
+* **[[OMA LwM2M Enabler|OMA LWM2M Enabler]]**
 * **OMA LightweightM2M Whitepaper**
       * It provides an [introduction](http://openmobilealliance.hs-sites.com/free-m2m-whitepaper-from-oma)** to LwM2M protocol.
 * **Technical Specifications**
