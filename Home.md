@@ -6,15 +6,15 @@ Standard protocols are of paramount importance for creating a level-playing fiel
 
 ### OMA LwM2M Developer ToolKit.
 
-The OMA Developer ToolKit contains a list of tools to assist Developers to understand how to use OMA LwM2M protocol.
+The OMA Developer ToolKit some create by OMA and other tools created by the LwM2M Community.
 
-**OMA Tools**
+**Tools created by OMA**
 * **[[OMA LwM2M Enabler|OMA LWM2M Enabler]]**
   * OMA LightweightM2M Whitepaper  
   * Technical Specifications for LightweightM2M v1.0
 * **[[Technical Summary|OMA LwM2M Technical Summary]]**
   * Allows end-user to quickly gain a technical overall understanding of the LightweightM2M.
-* **[[DevKit|OMA LwM2M DevKit]] Client Emulator**
+* **[[DevKit|OMA LwM2M DevKit Client Emulator]]**
   * It allows end-users to interact with messages sent between the Client and the Server.
 * **[[OMA LwM2M Issues in GitHub|OMA LwM2M Issues in GitHub]]**
   * The Issues tab in this repository it is used for submitting bugs against OMA LightweightM2M (LwM2M) specifications.
@@ -23,7 +23,7 @@ The OMA Developer ToolKit contains a list of tools to assist Developers to under
 * **[[Object & Resource Editor|OMA LwM2M Object Resource Editor]]**
   * It is an online editor for creating and handling data objects/resources.
 
-**Tools provided by the ecosystem:**
+**Tools created by the LwM2M Community:**
 
 * **Open Source Code**
   * Pointers to Open Source initiatives based on OMA Technical Specifications, e.g. Leshan & Wakaama Eclipse projects that develop LwM2M Client & Server.
