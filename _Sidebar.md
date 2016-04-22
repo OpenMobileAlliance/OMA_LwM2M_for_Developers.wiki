@@ -9,7 +9,7 @@
 **Tools Developed by OMA:**
   * [[OMA LwM2M Enabler|OMA LWM2M Enabler]]
   * [[Technical Summary|OMA LwM2M Technical Summary]]
-  * [[DevKit|OMA LwM2M DevKit]]
+  * [[DevKit, Client Emulator|OMA LwM2M DevKit]]
   * [[OMA LwM2M Issues in GitHub|OMA LwM2M Issues in GitHub]]
   * [[Objects & Resources Register|Objects & Resources Register]]
   * [[Object & Resource Editor|OMA LwM2M Object Resource Editor]]
