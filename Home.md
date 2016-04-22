@@ -14,7 +14,7 @@ The OMA Developer ToolKit some create by OMA and other tools created by the LwM2
   * Technical Specifications for LightweightM2M v1.0
 * **[[Technical Summary|OMA LwM2M Technical Summary]]**
   * Allows end-user to quickly gain a technical overall understanding of the LightweightM2M.
-* **[[DevKit|OMA LwM2M DevKit Client Emulator]]**
+* **[[DevKit, Client Emulator|OMA LwM2M DevKit]]**
   * It allows end-users to interact with messages sent between the Client and the Server.
 * **[[OMA LwM2M Issues in GitHub|OMA LwM2M Issues in GitHub]]**
   * The Issues tab in this repository it is used for submitting bugs against OMA LightweightM2M (LwM2M) specifications.
