@@ -1,7 +1,7 @@
 ### OMA LwM2M Developer ToolKit.
 
 This wiki was created by OMA to support the development of OMA LightWeighM2M implementations, (LwM2M).
-LwM2M is a device management protocol that allows the remote manipulation of constrained devices in the Internet of Things, IoT. LwM2M uses Constrained Applications Protocol (CoAP) as a tranport mechanism.
+LwM2M is a device management protocol that allows the remote manipulation of constrained devices in the Internet of Things, IoT. LwM2M uses Constrained Applications Protocol (CoAP) as a transport mechanism.
 
 Standard protocols are of paramount importance for creating a level-playing field on top of which developers can build their own applications.
 
@@ -24,14 +24,14 @@ The ToolKit is a repository of developers' tools, some of these tools are create
   * The [Issues](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/issues) tab in this repository is used by the industry to submit bugs against OMA LwM2M specifications.
 
 * **Objects & Resources Register**
-  * OMA owns a register called OMNA, which is used to register LwM2M Objects & Resources created by OMA, other Standards Developement Organizations (SDO), or private companies and individuals. OMNA provides unique identifier for these 
+  * OMA owns a register called OMNA, which is used to [**register LwM2M Objects & Resources**](http://technical.openmobilealliance.org/Technical/technical-information/omna/lightweight-m2m-lwm2m-object-registry) created by OMA, other 
 
-Objects and resources.
+Standards Developement Organizations (SDO), or private companies and individuals. OMNA provides unique identifier for these Objects and resources.
 
 * **Object & Resource Editor**
-  * OMA has developed an online Object/Resource editor for LwM2M. The editor allows: create, update, import and export objects. Objects are data structured of the sensors connected to the LwM2M Client. These objects and its values are 
+  * OMA has developed an online [LwM2M Editor](). The editor allows: create, update, import and export objects/resources. Objects and Resources is the data model used by LwM2M to represent sensors connected to the LwM2M Client. These 
 
-exposed remotely to the LwM2M Server in the Cloud.
+objects/resources are exposed remotely to the LwM2M Server in the Cloud for its manipulation.
 
 ####Tools created by the LwM2M Community:
 The LwM2M Community is formed by companies, OMA members or non-OMA members that have an interest in LwM2M and is prepared to contribute and support the adoption of the LWM2M protocol. The current initiatives are:
