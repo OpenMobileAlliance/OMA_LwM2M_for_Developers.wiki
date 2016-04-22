@@ -79,7 +79,9 @@ LEDs, GPIO) via Bluetooth to a:
      *  Mobile Phone
 
 * **Community**
-OMA, and non-OMA members, individual contributors can belong to the LwM2M Community.
+  * OMA, and non-OMA members, individual contributors can belong to the LwM2M Community.
+
+![alt text](images/OMA-LwM2M-Community.png "OMA LwM2M Community")
 
 ![alt text](images/OMA-LwM2M-Community.png "OMA LwM2M Community")
 
