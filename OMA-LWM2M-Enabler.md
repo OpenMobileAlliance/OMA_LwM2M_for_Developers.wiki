@@ -33,4 +33,4 @@ This page contains a reference to the latest OMA LWM2M Specifications.
         * Object 6 – LWM2M Location
         * Object 7 – LWM2M Connectivity Statistics
 
-* To download all the documents in a zip pack please click in **ERP**. 
+* To download all the documents in a zip pack please click in the Enabler Package **ERP** doc. 
