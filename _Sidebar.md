@@ -1,6 +1,6 @@
 **OMA LwM2M Developer ToolKit** 
 
-  * [[OMA LwM2M Developer ToolKit|Home]]
+  * [[Home|Home]]
 
 **Product Listings**
 
