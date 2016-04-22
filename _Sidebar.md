@@ -11,7 +11,7 @@
   * [[Technical Summary|OMA LwM2M Technical Summary]]
   * [[DevKit, Simulator|OMA LwM2M DevKit]]
   * [[Bugs|OMA LwM2M Issues in GitHub]]
-  * [[Register|Objects & Resources Register]]
+  * [[Registry|OMA LwM2M Registry in OMNA]]
   * [[Editor|OMA LwM2M Object Resource Editor]]
 
 **Tools Developed by the Ecosystem:**
