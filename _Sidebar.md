@@ -26,6 +26,6 @@
 * [[Edinburgh Workshop, May 16|2016 May IoT Platform Training (Workshop)]]
 * [[San Diego TestFest, Jan 16|2016 January TestFest Results]]
 * [[San Diego IoT Seminar, Jan 16|2016 January IoT Seminar Slides]]
-* [[San Diego Worshop, Jan 16|2016 January Hands on IoT Training and Workshop]]
+* [[San Diego Workshop, Jan 16|2016 January Hands on IoT Training and Workshop]]
 * [[Dusseldorf TestFest, Jan 15|TestFest Dusseldorf 26th to 29th Jan 2015]]
 * [[Dusseldorf Workshop, Jan 15|Workshop Dusseldorf 28th Jan 2015]] 
