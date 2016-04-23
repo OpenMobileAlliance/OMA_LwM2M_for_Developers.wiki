@@ -21,9 +21,7 @@ The ToolKit defines a set of developers' tools. Some of these tools are created 
   * It allows end-users to interact with messages sent between the Client and the Server, [DevKit](https://github.com/OpenMobileAlliance/OMA-LWM2M-DevKit).
 
 * **OMA LwM2M Issues in GitHub**
-  * The [Issues](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/issues) tab in this repository is used by the industry to submit bugs against OMA LwM2M 
-
-specifications.
+  * The [Issues](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/issues) tab in this repository is used by the industry to submit bugs against OMA LwM2M specifications.
 
 * **Objects & Resources Register**
   * OMA owns a register called OMNA, which is used to [register LwM2M Objects & Resources](http://technical.openmobilealliance.org/Technical/technical-information/omna/lightweight-m2m-lwm2m-object-registry) created by OMA, other Standards Developement Organizations (SDO), or private companies and individuals. OMNA provides an unique identifier for each of these Objects and Resources.
