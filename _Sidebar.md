@@ -7,29 +7,25 @@
   * [[2016 January LwM2M TestFest]]
 
 **Tools Developed by OMA:**
-  * [[Enabler|OMA LWM2M Enabler]]
-  * [[Technical Summary|OMA LwM2M Technical Summary]]
-  * [[DevKit, Simulator|OMA LwM2M DevKit]]
-  * [[Bugs|OMA LwM2M Issues in GitHub]]
-  * [[Registry|OMA LwM2M Registry in OMNA]]
-  * [[Editor|OMA LwM2M Object Resource Editor]]
+  * [Whitepaper](http://openmobilealliance.hs-sites.com/free-m2m-whitepaper-from-oma)
+  * [Specifications](http://technical.openmobilealliance.org/Technical/technical-information/release-program/current-releases/oma-lightweightm2m-v1-0)
+  * [OMA LwM2M Technical Summary](http://dev_devtoolkit.openmobilealliance.org/IoT/LWM2M10)
+  * [DevKit](https://github.com/OpenMobileAlliance/OMA-LWM2M-DevKit)
+  * [Bugs](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/issues)
+  * [register LwM2M Objects & Resources](http://technical.openmobilealliance.org/Technical/technical-information/omna/lightweight-m2m-lwm2m-object-registry)
+  * [LwM2M Editor](http://dev_devtoolkit.openmobilealliance.org/OEditor/default.aspx)
 
-**Tools Developed by the Ecosystem:**
+**Tools Developed by the Community:**
   * [[Open Source Code|LwM2M Open Source Code]]
   * [[Sandbox|LwM2M Sandbox]]
   * [[LabKit|LwM2M Lab Kit]]
   * [[Demo|LwM2M Demo]]
   * [[LwM2M Community|LwM2M Community]]  
 
-**IoT Ecosystem** 
-  * [[IoT Protocols|IoT Ecosystem]]
-  * [Data Models for the IoT](http://iot-datamodels.blogspot.com/2015/02/best-practices-standards-and-tools-for.html)
-  * [[OMA LwM2M Use Cases|OMA LwM2M Use Cases Examples]]
-
 **OMA LwM2M Events**
-* [[2016 May IoT Platform Training|2016 May IoT Platform Training (Workshop)]]
-* [[2016 January TestFest Results & Issues|2016 January TestFest Results]]
-* [[2016 January IoT Seminar Slides]]
-* [[2016 January Hands on IoT Training and Workshop]]
-* [[2015 January TestFest Results & Issues|TestFest Dusseldorf 26th to 29th Jan 2015]]
-* [[2015 January LwM2M Workshop Slides|Workshop Dusseldorf 28th Jan 2015]] 
+* [[Edinburgh Workshop|2016 May IoT Platform Training (Workshop)]]
+* [[San Diego TestFest|2016 January TestFest Results]]
+* [[San Diego IoT Seminar]]
+* [[San Diego Worshop|2016 January Hands on IoT Training and Workshop]]
+* [[Dusseldorf TestFest|TestFest Dusseldorf 26th to 29th Jan 2015]]
+* [[Dusseldorf Workshop|Workshop Dusseldorf 28th Jan 2015]] 
