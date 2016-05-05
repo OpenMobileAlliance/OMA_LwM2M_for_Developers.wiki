@@ -9,7 +9,7 @@
 **Tools Developed by OMA:**
   * [Whitepaper](http://openmobilealliance.hs-sites.com/free-m2m-whitepaper-from-oma)
   * [Specifications](http://technical.openmobilealliance.org/Technical/technical-information/release-program/current-releases/oma-lightweightm2m-v1-0)
-  * [Technical Summary](http://dev_devtoolkit.openmobilealliance.org/IoT/LWM2M10)
+  * [Technical Summary](http://devtoolkit.openmobilealliance.org/IoT/LWM2M10)
   * [DevKit](https://github.com/OpenMobileAlliance/OMA-LWM2M-DevKit)
   * [Bugs](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/issues)
   * [Register](http://technical.openmobilealliance.org/Technical/technical-information/omna/lightweight-m2m-lwm2m-object-registry)
