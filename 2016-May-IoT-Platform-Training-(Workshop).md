@@ -24,7 +24,7 @@ The Flagship FRDM-K64F has been designed by NXP in collaboration with mbed for p
   * We will show step by step how to install the LwM2M Client in an Arduino Yun board and then open a connection to the Leshan Server to manipulate some basic sensors
 * 10:30-10:45 Demo of the LwM2M [Editor Tool and DevKit](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/wiki)
   * We will also demo how to use the LwM2M Editor Tool to create Objects & Resources and how to register them with OMA
-* 10:45-11:00 Break / Hand out FRMDM-K64F Boards
+* 10:45-11:00 Break / Hand out FRDM-K64F Boards
 * 11:00-15:00 NXP FRMDM-K64F Platform with [ARM mbed](https://developer.mbed.org/platforms/FRDM-K64F/) demo
   * A causal lunch will be provided and attendees will be able to eat lunch as they like any time between 11:30 and 13:00
 
