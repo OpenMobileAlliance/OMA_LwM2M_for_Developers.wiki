@@ -16,16 +16,48 @@ The Freedom-K64F is an ultra-low-cost development platform for Kinetis K64, K63,
 ### Overview
 The Flagship FRDM-K64F has been designed by NXP in collaboration with mbed for prototyping all sorts of devices, especially those requiring optimized size and price points. The board is well sized for connected applications, thanks to its power efficient Kinetis K64F MCU featuring an ARM® Cortex®-M4 core running up to 120MHz and embedding 1024KB Flash, 256KB RAM and lots of peripherals (16-bit ADCs, DAC, Timers) and interfaces (Ethernet, USB Device Crystal-less and Serial). The Kinetis K64 MCU family remains fully software, hardware and development tool compatibility with Kinetis MCU and Freedom board families. It is packaged as a development board including extension headers compatible with Arduino R3 shields and includes a built-in USB Debug and Flash Programmer.
 
-### Workshop Agenda
-* 9:00-9:15 Check-in
-* 9:15-9:30 Opening Remarks and Brief Overview of [LwM2M](https://wiki.openmobilealliance.org/display/TOOL/Introduction+to+LightweighM2M)
-* 9:30-10:30 Demo of the Arduino Yun by [HOP Ubiquitous](http://www.hopu.eu/)
-  * We will demo OMA LwM2M protocol using an Arduino-Yun board
-  * We will show step by step how to install the LwM2M Client in an Arduino Yun board and then open a connection to the Leshan Server to manipulate some basic sensors
-* 10:30-10:45 Demo of the LwM2M [Editor Tool and DevKit](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/wiki)
-  * We will also demo how to use the LwM2M Editor Tool to create Objects & Resources and how to register them with OMA
-* 10:45-11:00 Break / Hand out FRDM-K64F Boards
-* 11:00-15:00 NXP FRDM-K64F Platform with [ARM mbed](https://developer.mbed.org/platforms/FRDM-K64F/) demo
-  * A causal lunch will be provided and attendees will be able to eat lunch as they like any time between 11:30 and 13:00
+####Agenda:####
+<table>
+<tbody>
+    <tr>
+      <td>9:00-9:15</td>
+      <td>Check-In</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>9:15-9:30</td>
+      <td>Opening Remarks and Brief Overview of <a href="https://wiki.openmobilealliance.org/display/TOOL/Introduction+to+LightweightM2M"><em>LWM2M</em></a>
+</td>
+      <td><a href=""><em>Presentation</em></a></td>
+    </tr>
+    <tr>
+      <td>9:30-10:30</td>
+      <td>Demo of the Arduino Yun by <a href="http://www.hopu.eu/"><em>HOP Ubiquitous</em></a>
+<p>
+* We will demo OMA LwM2M protocol using an Arduino-Yun board
+<p>* We will show step by step how to install the LwM2M Client in an Arduino Yun board and then open a connection to the Leshan Server to manipulate some basic sensors</p></td>
+      <td><a href=""><em>Presentation</em></a>
+    </tr>
+    <tr>
+      <td>10:30-10:45</td>
+      <td>Demo of the LwM2M <a href="https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/wiki"><em>Editor Tool and DevKit</em></a>
+<p>
+* We will also demo how to use the LwM2M Editor Tool to create Objects & Resources and how to register them with OMA</td>
+      <td><a href=""><em>Presentation</em></a></td>
+    </tr>
+    <tr>
+      <td>* 10:45-11:00</td>
+      <td>Break / Hand out FRDM-K64F Boards</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>11:00-15:00</td>
+      <td>NXP FRDM-K64F Platform with <a href="https://developer.mbed.org/platforms/FRDM-K64F/"><em>ARM mbed</em></a> demo
+<p>
+* A causal lunch will be provided and attendees will be able to eat lunch as they like any time between 11:30 and 13:00</td>
+      <td><a href=""><em>Presentation</em></a>
+    </tr>
+      </tbody>
+</table>
 
-Get more information on this Workshop and RSVP to attend _[here](http://www.meetup.com/Edinburgh-Free-IoT-Platform-Training-and-Workshop/events/228732133/)_
+Get more information on this Workshop _[here](http://www.meetup.com/Edinburgh-Free-IoT-Platform-Training-and-Workshop/events/228732133/)_
