@@ -30,7 +30,8 @@ The Flagship FRDM-K64F has been designed by NXP in collaboration with mbed for p
 </td>
       <td><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/252001/Welcome_LwM2M_Workshop_Edinburgh_May16.pptx"><em>Introduction/Agenda</em></a>
 <p>
-<a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/251995/2.LWM2M.Introduction.pptx"><em>Presentation</em></a></td>
+<a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/251995/2.LWM2M.Introduction.pptx"><em>Download LWM2M Presentation</em></a>
+<p><a href="http://www.slideshare.net/OpenMobileAlliance/lwm2m-introduction-edinburgh-2016-workshop-with-arm"><em>View on SlideShare</em></a></td>
     </tr>
     <tr>
       <td>9:30-10:30</td>
@@ -38,14 +39,16 @@ The Flagship FRDM-K64F has been designed by NXP in collaboration with mbed for p
 <p>
 * We will demo OMA LwM2M protocol using an Arduino-Yun board
 <p>* We will show step by step how to install the LwM2M Client in an Arduino Yun board and then open a connection to the Leshan Server to manipulate some basic sensors</p></td>
-      <td><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/251996/3.OMA.LwM2M.in.Arduino.Yun.pptx"><em>Presentation</em></a>
+      <td><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/251996/3.OMA.LwM2M.in.Arduino.Yun.pptx"><em>Download Presentation</em></a>
+<p><a href="http://www.slideshare.net/OpenMobileAlliance/oma-lwm2m-in-arduino-yun-edinburgh-2016-workshop-with-arm"><em>View on SlideShare</em></a></td>
     </tr>
     <tr>
       <td>10:30-10:45</td>
       <td>Demo of the LwM2M <a href="https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/wiki"><em>Editor Tool and DevKit</em></a>
 <p>
 * We will also demo how to use the LwM2M Editor Tool to create Objects & Resources and how to register them with OMA</td>
-      <td><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/251998/4.OMA_Developer_ToolKit_May16.pptx"><em>Presentation</em></a></td>
+      <td><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/251998/4.OMA_Developer_ToolKit_May16.pptx"><em>Download Presentation</em></a>
+<p><a href="http://www.slideshare.net/OpenMobileAlliance/lwm2m-editor-tool-and-devkit-edinburgh-2016-workshop-with-arm"><em>View on SlideShare</em></a></td>
     </tr>
     <tr>
       <td>* 10:45-11:00</td>
@@ -57,7 +60,9 @@ The Flagship FRDM-K64F has been designed by NXP in collaboration with mbed for p
       <td>NXP FRDM-K64F Platform with <a href="https://developer.mbed.org/platforms/FRDM-K64F/"><em>ARM mbed</em></a> demo
 <p>
 * A causal lunch will be provided and attendees will be able to eat lunch as they like any time between 11:30 and 13:00</td>
-      <td><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/251999/mbed.Tutorial.pptx"><em>Presentation</em></a>
+      <td><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/251999/mbed.Tutorial.pptx"><em>Download Presentation</em></a>
+<p>
+<a href="http://www.slideshare.net/OpenMobileAlliance/nxp-frdmk64f-platform-with-arm-mbed-demo-edinburgh-2016-workshop"><em>View on SlideShare</em></a></p>
 <p>
 <a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/252011/FRDMK64FUG.pdf"><em>FRDMK64FUG.pdf datasheet</em></a></p>
 <p>
