@@ -39,7 +39,7 @@ The ToolKit defines a set of developers' tools. Some of these tools are created 
 The LwM2M Community is formed by OMA or non-OMA members that have an interest in LwM2M and are prepared to contribute to support the adoption of the LWM2M protocol. The current initiatives are:
 
 * **Eclipse Foundation Open Source Code**
-  * [Leshan Project](http://projects.eclipse.org/projects/iot.leshan) that contains java source code for LwM2M Client/Server.
+  * [Leshan Project](https://github.com/eclipse/leshan) that contains java source code for LwM2M Client/Server.
   * [Wakaama Project](https://github.com/eclipse/wakaama) that contains C source code for LwM2M Client/Server.
 
 * **Eclipse Sandbox - Leshan Server**
