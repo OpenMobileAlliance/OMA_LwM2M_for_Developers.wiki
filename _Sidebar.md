@@ -2,10 +2,6 @@
 
   * [[OMA Developer ToolKit|Home]]
 
-**Product Listings**
-
-  * [[2016 January LwM2M TestFest]]
-
 **Tools Developed by OMA:**
   * [Whitepaper](http://openmobilealliance.hs-sites.com/free-m2m-whitepaper-from-oma)
   * [Specifications](http://technical.openmobilealliance.org/Technical/technical-information/release-program/current-releases/oma-lightweightm2m-v1-0)
