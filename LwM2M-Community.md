@@ -1,14 +1,6 @@
-***
-  **OMA** is assisting **Eclipse Foundation** with the following survey: [IOP Developer Survey by Eclipse Foundation](https://www.surveymonkey.com/s/IoTDev1). 
-
-* What are developers doing in IoT domain?
-
-***
-
-
 The role of **OMA** in this community is to [**`collect developers feedback`**](https://github.com/OpenMobileAlliance/OMA-LwM2M-Public-Review/issues) on **OMA Specifications**, e.g.: *new features, bug fixes, trends, new tools, etc*. 
 
-The discussion on **OMA LwM2M** related topics will take place in **StackOverflow** (*work in progress*). 
+The discussion on **OMA LwM2M** related topics is currently taking place in [LwM2M Bugs/Issues](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/issues). 
 
 There will be one or more **OMA Community Leaders** (TBD), whose role is to facilitate and follow up on the discussion related to **OMA Specifications**. In topics outside of **OMA** scope, the **OMA Community Leader** *MAY* act as a facilitator but OMA representative has neither **VOICE** nor **OPINION** on any platform or implementation dependent topic. Our role is **ONLY** to improve the **OMA Technical Specification** by collecting: 
 
