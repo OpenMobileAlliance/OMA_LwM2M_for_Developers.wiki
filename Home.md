@@ -33,7 +33,7 @@ The ToolKit defines a set of developers' tools. Some of these tools are created 
   * OMA organizes [TestFests](http://technical.openmobilealliance.org/Technical/testfest-overview) to test LwM2M Client/Server implementations as well as [Hands-on Workshops](http://technical.openmobilealliance.org/Technical/testfest-overview) to demo the installation of a LwM2M Client in specific hardware boards. 
 
 * **Product Listing**
-  * [Product Listing](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/wiki/2016-January-LwM2M-TestFest) is a list of companies and products that participated in previous OMA TestFest Events.
+  * [[Product Listing | Product Listing]] is a list of companies and products that participated in previous OMA TestFest Events.
 
 ####Tools created by the LwM2M Community:
 The LwM2M Community is formed by OMA or non-OMA members that have an interest in LwM2M and are prepared to contribute to support the adoption of the LWM2M protocol. The current initiatives are:
