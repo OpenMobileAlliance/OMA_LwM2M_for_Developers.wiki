@@ -7,7 +7,7 @@ If your company wants to be a driving force behind a worldwide IoT standard, ple
 ****
 **Note**
 
-Please note that OMA will not be able to provide related to mobile platforms and specific implementations. **OMA** **CANNOT** and **WILL NOT** try to answer these questions. However, we will urge other **Community Leaders** to answer them instead. 
+Please note that OMA will not be able to provide answers on mobile phone platforms or specific implementations problems.
 
 
 
