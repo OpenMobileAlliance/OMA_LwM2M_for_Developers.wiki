@@ -15,7 +15,7 @@ The ToolKit defines a set of developers' tools. Some of these tools are created 
   * [OMA LWM2M v1.0 Specifications](http://technical.openmobilealliance.org/Technical/technical-information/release-program/current-releases/oma-lightweightm2m-v1-0), list of technical documents describing the LwM2M protocol.
 
 * **LwM2M Technical Summary**
-  * [OMA LwM2M Technical Summary](http://dev_devtoolkit.openmobilealliance.org/IoT/LWM2M10/Interactive_LWM2M_Technical_Tutorial.pdf) allows end-users to quickly gain a technical overview of LwM2M. 
+  * [OMA LwM2M Technical Summary](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/blob/master/images/admin/Technical_Summary_lwm2m.pdf) allows end-users to quickly gain a technical overview of LwM2M. 
 
 * **Client Simulator, DevKit**
   * It allows end-users to interact with messages sent between the Client and the Server, [DevKit](https://github.com/OpenMobileAlliance/OMA-LWM2M-DevKit).
