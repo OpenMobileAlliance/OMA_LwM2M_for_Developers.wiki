@@ -15,7 +15,7 @@
 
 **LwM2M Tools Developed by the Community:**
   * [[Open Source Code|LwM2M Open Source Code]]
-  * [[Sandbox|LwM2M Sandbox]]
+  * [Sandbox](http://leshan.eclipse.org/#/clients)
   * [[LabKit|LwM2M Lab Kit]]
   * [[Demo|LwM2M Demo]]
   * [[LwM2M Community|LwM2M Community]]  
