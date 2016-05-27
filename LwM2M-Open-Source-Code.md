@@ -17,6 +17,5 @@ This page contains references to source code for **OMA LwM2M Client/Sever** impl
   * [**`Wakaama` Project**, C](http://projects.eclipse.org/projects/iot.wakaama)
   * [**`Wakaama` developer discussions**](https://dev.eclipse.org/mailman/listinfo/wakaama-dev)
   * [**`Wakaama` Code**](https://github.com/eclipse/wakaama)
-
   * An example of how to run a **Wakaama** on the **MBED platform**: [**`Wakaama-MBED` - GitHub**](https://github.com/jvermillard/Wakaama-mbed) can be found here.
  
