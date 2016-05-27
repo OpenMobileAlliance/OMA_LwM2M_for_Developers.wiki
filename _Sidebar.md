@@ -11,7 +11,7 @@
   * [Specifications](http://technical.openmobilealliance.org/Technical/technical-information/release-program/current-releases/oma-lightweightm2m-v1-0)
   * [Technical Summary](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/blob/master/images/admin/Technical_Summary_lwm2m.pdf)
   * [DevKit](https://github.com/OpenMobileAlliance/OMA-LWM2M-DevKit)
-  * [Bugs](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/issues)
+  * [[Bugs|Issues in GitHub]]
   * [Register](http://technical.openmobilealliance.org/Technical/technical-information/omna/lightweight-m2m-lwm2m-object-registry)
   * [LwM2M Editor](http://dev_devtoolkit.openmobilealliance.org/OEditor/default.aspx)
 
