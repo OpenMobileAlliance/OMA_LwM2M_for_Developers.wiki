@@ -8,8 +8,8 @@
 
 3. The development of OMA specifications is based on voluntary work provided by the member companies. This means that companies work according their own interest. If you see that your problem report is not resolved be aware that you may need to stress the importance of your findings. 
 
-Issues Reported via GitHub
-:-------------------------------------------------------------------------------------------------------------------
-[LwM2M Reported Issues](https://github.com/OpenMobileAlliance)
+Issues Reported via GitHub |
+:------------------------------------------------------------- |
+[LwM2M Reported Issues](https://github.com/OpenMobileAlliance)|
 
 
