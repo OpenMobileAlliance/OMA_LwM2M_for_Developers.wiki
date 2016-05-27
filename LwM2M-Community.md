@@ -4,13 +4,10 @@ The discussion on **OMA LwM2M** related topics is currently taking place in [LwM
 
 If your company wants to be a driving force behind a worldwide IoT standard, please consider to joining **OMA**, [**`How to Join OMA`**.](http://openmobilealliance.org/membership/how-to-join/)
 
-**OMA** is currently working in building this **Community**. [`Please, provide your feedback to Joaquin Prado`](http://openmobilealliance.org/contact-us/)
-
 ****
 **Note**
 
-It is expected that there will be all type of technical questions, e.g.: related to mobile platforms and specific implementations. **OMA** **CANNOT** and **WILL NOT** try to answer these questions. However, we will urge other **Community Leaders** to answer them instead. 
-****
+Please note that OMA will not be able to provide related to mobile platforms and specific implementations. **OMA** **CANNOT** and **WILL NOT** try to answer these questions. However, we will urge other **Community Leaders** to answer them instead. 
 
 
 
