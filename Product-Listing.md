@@ -4,7 +4,7 @@
 <table>
   <thead>
     <tr>
-      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/13014547/3e384b80-d169-11e5-9c14-9e6eebb86c56.jpg" width="50%" height="30%"></td>
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/13014547/3e384b80-d169-11e5-9c14-9e6eebb86c56.jpg" width="75%" height="30%"></td>
     </tr>
   </thead>
   <tbody>
