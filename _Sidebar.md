@@ -14,6 +14,8 @@
   * [[Bugs/Issues|Issues in GitHub]]
   * [Register](http://technical.openmobilealliance.org/Technical/technical-information/omna/lightweight-m2m-lwm2m-object-registry)
   * [LwM2M Editor](http://devtoolkit.openmobilealliance.org/OEditor/default.aspx)
+  * [TestFests/Workshops](http://technical.openmobilealliance.org/Technical/testfest-overview)
+  * [[Product Listing | Product Listing]]
 
 **Tools Developed by the Community:**
   * [[Open Source Code|LwM2M Open Source Code]]
