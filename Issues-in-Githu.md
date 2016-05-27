@@ -1,1 +1,0 @@
-**Rules for Submitting a Bug or Issue**
