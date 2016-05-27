@@ -7,11 +7,15 @@ This page contains references to source code for **OMA LwM2M Client/Sever** impl
   * [**`OMA LwM2M DevKit` -GitHub**](https://github.com/OpenMobileAlliance/OMA-LWM2M-DevKit).
  
 ###[Eclipse Code](http://www.eclipse.org/)###
-
+####Leshan - Java####
   * [**`Leshan` Project**, Java](http://projects.eclipse.org/projects/iot.leshan)
   * [**`Leshan` developer discussions**](https://dev.eclipse.org/mailman/listinfo/leshan-dev).
   * [**`Leshan` sandbox**](http://leshan.eclipse.org/#/clients)
   * [**`Leshan` GitHub**](https://github.com/eclipse/leshan)
+
+####Wakaama - C####
+  * [**`Wakaama` developer discussions**](https://dev.eclipse.org/mailman/listinfo/wakaama-dev).
   * [**`Wakaama` Project - in GitHub**](https://github.com/eclipse/wakaama)
+
   * An example of how to run a **Wakaama** on the **MBED platform**: [**`Wakaama-MBED` - GitHub**](https://github.com/jvermillard/Wakaama-mbed) can be found here.
  
