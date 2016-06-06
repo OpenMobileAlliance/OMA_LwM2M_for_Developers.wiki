@@ -57,4 +57,12 @@ The LwM2M Community is formed by OMA or non-OMA members that have an interest in
 
 [[images/OMA-LwM2M-Community.png]]
 
+####OMA LwM2M Events
 
+* [[Edinburgh Workshop, May 16|2016 May IoT Platform Training (Workshop)]]
+* [[San Diego TestFest, Jan 16|2016 January TestFest Results]]
+* [[San Diego IoT Seminar, Jan 16|2016 January IoT Seminar Slides]]
+* [[San Diego Workshop, Jan 16|2016 January Hands on IoT Training and Workshop]]
+* [[Dusseldorf TestFest, Jan 15|TestFest Dusseldorf 26th to 29th Jan 2015]]
+* [[Dusseldorf Workshop, Jan 15|Workshop Dusseldorf 28th Jan 2015]] 
+* [OMA SlideShare Account](http://www.slideshare.net/OpenMobileAlliance/presentations)
