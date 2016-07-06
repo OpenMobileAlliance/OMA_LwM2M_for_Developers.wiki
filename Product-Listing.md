@@ -4,7 +4,20 @@
 <table>
   <thead>
     <tr>
-      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/13014547/3e384b80-d169-11e5-9c14-9e6eebb86c56.jpg" width="75%" height="30%"></td>
+      <td><td rowspan="2"><a href="https://github.com/FlowM2M/AwaLWM2M">Awa LightweightM2M by Imagination</td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Open Source</td>
+      <td>Awa LightweightM2M is an implementation of the OMA Lightweight M2M protocol that provides a secure and standards compliant device management solution to simplify the development of M2M applications by providing an intuitive API that enables customization without the need for an intimate knowledge of M2M protocols.</a></td>
+    </tr>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/13014547/3e384b80-d169-11e5-9c14-9e6eebb86c56.jpg" width="60%" height="30%"></td>
     </tr>
   </thead>
   <tbody>
