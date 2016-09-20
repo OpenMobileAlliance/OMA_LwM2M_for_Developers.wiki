@@ -18,6 +18,7 @@
   * [Sandbox](http://leshan.eclipse.org/#/clients)
   * [[LabKit|LwM2M Lab Kit]]
   * [[Demo|LwM2M Demo]]
+  * [[Vorto|Vorto]]
   * [[LwM2M Community|LwM2M Community]]  
 
 **OMA LwM2M Events**
