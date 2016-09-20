@@ -4,6 +4,7 @@
 [Vorto](http://www.eclipse.org/vorto) is an open source tool that allows you to create and manage technology agnostic, abstract device descriptions, so called information models. Information models describe the attributes and the capabilities of real world devices. These information models can be managed and shared within the [Vorto Repository](http://vorto.eclipse.org). In addition Vorto provides a code generator extension point to plug-in various platform specific code generators into the Vorto infrastructure. [Many example code generators](http://vorto.eclipse.org/#/generators) exist showing the various possibilities how an information model can be translated into specific source code.
 
 ![Vorto Components](VortoEclipseOverview.png) 
+![alt text](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/blob/master/images/VortoEclipseOverview.png)
 
 # Vorto Toolset
 
