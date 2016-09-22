@@ -27,8 +27,8 @@ The ToolKit defines a set of developers' tools. Some of these tools are created 
 * **OMA LwM2M Issues in GitHub**
   * The [[Bugs/Issues|Issues in GitHub]] tab in this repository is used by the industry to submit bugs against OMA LwM2M specifications.
 
-* **Objects & Resources Register**
-  * OMA owns a register called OMNA, which is used to [register LwM2M Objects & Resources](http://technical.openmobilealliance.org/Technical/technical-information/omna/lightweight-m2m-lwm2m-object-registry) created by OMA, other Standards Developement Organizations (SDO), or private companies and individuals. OMNA provides an unique identifier for each of these Objects and Resources.
+* **Data Model**
+  * OMA owns a register called OMNA, which is used to [register LwM2M Objects & Resources](http://technical.openmobilealliance.org/Technical/technical-information/omna/lightweight-m2m-lwm2m-object-registry) created by OMA, other Standards Developement Organizations (SDO), e.g. IPSO Alliance or private companies and individuals. OMNA provides an unique identifier for each of these Objects and Resources.
 
 * **Object & Resource Editor**
   * OMA has developed an online [LwM2M Editor](http://devtoolkit.openmobilealliance.org/OEditor/default.aspx). The editor allows: create, update, import and export Objects/Resources. LwM2m data model is structured in Objects and Resources. This model is used to represent sensors connected to the LwM2M Client. This information is exposed to the LwM2M Server installed in the Cloud, which can remotely manipulate the sensors connected to the LwM2M Client.
