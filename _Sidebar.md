@@ -8,7 +8,7 @@
   * [Technical Summary](#tools-created-by-oma)
   * [DevKit](https://github.com/OpenMobileAlliance/OMA-LWM2M-DevKit)
   * [[Bugs/Issues|Issues in GitHub]]
-  * [Register](http://technical.openmobilealliance.org/Technical/technical-information/omna/lightweight-m2m-lwm2m-object-registry)
+  * [Data Model](http://technical.openmobilealliance.org/Technical/technical-information/omna/lightweight-m2m-lwm2m-object-registry)
   * [LwM2M Editor](http://devtoolkit.openmobilealliance.org/OEditor/default.aspx)
   * [TestFests/Workshops](http://technical.openmobilealliance.org/Technical/testfest-overview)
   * [[Product Listing | Product Listing]]
