@@ -55,6 +55,12 @@ The LwM2M Community is formed by OMA or non-OMA members that have an interest in
 * **LwM2 Demos**
   * [[Demo|LwM2M Demo]] pages are guidelines that describe step by step how to connect install a LwM2M Client in a hardware board and connect some sensors.
 
+* **Selftest**
+  * [Selftest](http://selftest.iot.nokia.com) Nokia Device Certification Program based in OMA LightweighM2M.
+
+* **Vorto**
+ 
+
 * **Community**
   * OMA, non-OMA members or individual contributors can belong to the LwM2M Community.
   **OMA** is currently building this **Community**. [`Provide your feedback to Joaquin Prado`](http://openmobilealliance.org/contact-us/)
