@@ -18,6 +18,7 @@
   * [Sandbox](http://leshan.eclipse.org/#/clients)
   * [[LabKit|LwM2M Lab Kit]]
   * [[Demo|LwM2M Demo]]
+  * [Selftest](selftest.iot.nokia.com)
   * [[Vorto|Vorto]]
   * [[LwM2M Community|LwM2M Community]]  
 
