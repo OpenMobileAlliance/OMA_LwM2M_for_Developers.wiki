@@ -5,7 +5,7 @@ The last LwM2M TestFest took place in Singapore from 24th through 26th of Octobe
 The Event was organized and supported by **OMA** at the Grand Copthorne Waterfront Hotel.
 
 ####TestFest Results 24th - 26th October 2016
-* [`Download TestFest Results (PDF)`](https://github.com/Megan-OMA/Public-OMA-Documents/files/137105/Jan.2016.TestFest.Summary.Document.pdf)
+* [OMA-TestFest-Results-Summary-Singapore.pdf](https://github.com/Megan-OMA/Public-OMA-Documents/files/569795/OMA-TestFest-Results-Summary-Singapore.pdf)
 
 ####Problem Reports ####
 * [`Problem Reports`](https://github.com/OpenMobileAlliance/OMA-LwM2M-Public-Review/issues)
