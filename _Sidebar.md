@@ -23,6 +23,7 @@
   * [[LwM2M Community|LwM2M Community]]  
 
 **OMA LwM2M Events**
+* [[Singapore TestFest, Oct 16|2016 October TestFest Results]]
 * [[Edinburgh Workshop, May 16|2016 May IoT Platform Training (Workshop)]]
 * [[San Diego TestFest, Jan 16|2016 January TestFest Results]]
 * [[San Diego IoT Seminar, Jan 16|2016 January IoT Seminar Slides]]
