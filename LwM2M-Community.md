@@ -9,6 +9,6 @@ If your company wants to be a driving force behind a worldwide IoT standard, ple
 
 Please note that OMA will not be able to provide answers on mobile phone platforms or specific implementations problems.
 
-
+![OMA LwM2M Community](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/blob/master/images/lwm2m_community.png)
 
 ![alt text](images/OMA-LwM2M-Community.png "OMA LwM2M Community")
