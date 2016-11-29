@@ -29,6 +29,35 @@
     </tbody>
 </table>
 
+<table>
+  <thead>
+    <tr>
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/20733021/5373426c-b646-11e6-9225-ffeee9470585.jpg"></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>IOTEROP</td>
+      <td><a href="http://www.ioterop.com">www.ioterop.com</a></td>
+    </tr>
+    <tr>
+      <td>IOWA Commercial LWM2M Stack</td>
+      <td><a href="http://ioterop.com/products/43-2/">ioterop.com/products/43-2/</a></td>
+    </tr>
+    <tr>
+      <td>More Product Information:</td>
+      <td>IoTerop provides a commercial OMA Lightweight M2M stack including built-in security and IPSO Smart Objects data model, codename IOWA. IOWA is a World Wide Reference and state-of-the-art LWM2M implementation, kept up-to-date with standard evolutions, adaptable to any operating system and designed for resource constrained devices. 
+</td>
+    </tr>
+    <tr>
+      <td>TestFest Results</td>
+      <td><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/620493/IOTEROP-Server-Results-Post.pdf">IOTEROP Server Results (PDF)</a>
+<p><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/620494/IOTEROP-Client-Results-Post.pdf">IOTEROP Client Results (PDF)</a></p>
+</td>
+    </tr>
+    </tbody>
+</table>
+
 ###LwM2M TestFest Event in San Diego, CA, USA###
 ####January 18 to 21, 2016####
 
