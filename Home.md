@@ -65,7 +65,7 @@ The LwM2M Community is formed by OMA or non-OMA members that have an interest in
   * OMA, non-OMA members or individual contributors can belong to the LwM2M Community.
   **OMA** is currently building this **Community**. [`Provide your feedback to Joaquin Prado`](http://openmobilealliance.org/contact-us/)
 
-[[images/OMA-LwM2M-Community.png]]
+[[https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/blob/master/images/lwm2m_community.png]]
 
 ####OMA LwM2M Events
 
