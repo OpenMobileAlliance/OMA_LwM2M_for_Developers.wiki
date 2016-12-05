@@ -1,3 +1,8 @@
+### [Raspberry Pi 3](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/)
+OMA LwM2M Client Running in a Raspberry Pi 3 
+
+
+
 ### [FRDM-K64F](https://developer.mbed.org/platforms/FRDM-K64F/)
 See [FRDM-K64F presentation from May 2016 Workshop](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/wiki/2016-May-IoT-Platform-Training-%28Workshop%29)
 
