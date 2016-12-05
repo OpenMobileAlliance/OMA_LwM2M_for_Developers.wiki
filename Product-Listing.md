@@ -58,6 +58,67 @@
     </tbody>
 </table>
 
+<table>
+  <thead>
+    <tr>
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/20898420/250b29fa-badb-11e6-9339-2336adfeec5c.jpg"></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>MDS Technology Co., Ltd</td>
+      <td><a href="http://www.mdstec.com/">www.mdstec.com</a></td>
+    </tr>
+    <tr>
+      <td>NEO-IDM</td>
+      <td><a href="http://www.embedsolution.com/main/solutions/sol10_1.asp">www.embedsolution.com/main/solutions/sol10_1.asp</a></td>
+    </tr>
+    <tr>
+      <td>More Product Information:</td>
+      <td>- Optimal platform for IoT Device platform, IoT Gateway platform and IoT Server Platform<p>
+<p>- Specialized for M2M Applications 
+<p>- Standalone/ On Premise/ Cloud server solutions 
+<p>- Total E2E Solution for B2C/B2B Service 
+</p></td>
+    </tr>
+    <tr>
+      <td>TestFest Results</td>
+      <td><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/632040/MDS-Client-Results-Post.pdf">MDS Client Results (PDF)</a>
+</td>
+    </tr>
+    </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <td><td rowspan="2"><img src=""></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>AVSystem</td>
+      <td><a href="http://www.avsystem.com/">www.avsystem.com</a></td>
+    </tr>
+    <tr>
+      <td>Coiote</td>
+      <td><a href="http://www.avsystem.com/products/coiote/">www.avsystem.com/products/coiote</a></td>
+    </tr>
+    <tr>
+      <td>More Product Information:</td>
+      <td>AVSystem has presented a comprehensive IoT Platform for M2M Device Management, Orchestration and Monitoring - Coiote. The platform’s key features include native support of M2M protocols such as the OMA LWM2M, MQTT and TR-069. This, together with extended virtualization capabilities, enables the integration of a variety of connected devices and simplified deployment and management of new M2M services. Easy coordination of collective device behavior is enabled thanks to dynamic grouping of devices with flexible migration rules and workflow execution. For integration with any external system, the Coiote provides an event bus compatible with ESB service architecture.  An extensive business intelligence module provides the possibility of pro-active alerting and Big Data analysis, permitting instant detection of any problems occurring in the IoT environment.<p>
+Additionally, AVSystem has presented a LWM2M client library (C language) prepared specifically for integration with constrained devices. The library has proprietary CoAP implementation and is compatible with LWM2M 1.0 release candidate.
+</td>
+    </tr>
+    <tr>
+      <td>TestFest Results</td>
+      <td><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/632055/AVSystem-Client-Results-Post.pdf">AVSystem Client Results (PDF)</a><p>
+<a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/632057/AVSystem-Server-Results-Post.pdf">AVSystem Server Results (PDF)</a>
+</td>
+    </tr>
+    </tbody>
+</table>
+
 ###LwM2M TestFest Event in San Diego, CA, USA###
 ####January 18 to 21, 2016####
 
