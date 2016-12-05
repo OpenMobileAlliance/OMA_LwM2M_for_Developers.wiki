@@ -1,6 +1,59 @@
 ### [Raspberry Pi 3](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/)
-OMA LwM2M Client Running in a Raspberry Pi 3 
+**OMA LwM2M Client Running in a Raspberry Pi 3**
 
+![](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/blob/master/images/raspberryPi-Leshan.png) <br/>
+
+**Components**
+
+```1.``` [OMA LwM2M Object/Resource Editor](http://devtoolkit.openmobilealliance.org/OEditor/Legal?back=default.aspx)
+
+```2.``` [IoTerop LwM2M Client](http://ioterop.com/)
+
+```3.``` [Gateway Microsoft SDK](https://github.com/Azure/azure-iot-gateway-sdk)
+
+```4.``` [Grove Digital Relay ](https://www.amazon.com/SEEED-STUDIOS-Grove-Relay-Module/dp/B008UV8E9K/ref=sr_1_1?ie=UTF8&qid=1466210710&sr=8-1&keywords=relay+GROVE)
+
+```5.``` [Grove Temperature Sensor](https://www.amazon.com/SeeedStudio-Grove-Sensor-Source-BOOOLE/dp/B00VY9UZQU/ref=sr_1_1?ie=UTF8&qid=1467385185&sr=8-1&keywords=TEMP+SENSORS+GROVE)
+
+```6.``` [Raspberry-PI-3](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/)
+
+```7.``` [Leshan LwM2M Server](http://leshan.eclipse.org/#/clients)
+
+```8.``` [Microsoft Azure IoT Hub](https://azure.microsoft.com/en-us/suites/iot-suite/)
+
+```9.``` Local Leshan LwM2M Server
+
+```10.``` [Binary (LwM2M Client + Sensors)]()
+
+**LABKit**
+* Implement LwM2M Client in a Raspberry Pi 3. ```6``` 
+* The Raspberry Pi board is connected to two sensors: relay ```4``` & temperature ```5```.
+* The value of these sensors are controlled and observed by the:
+  * Option A
+    * [LwM2M Leshan Server](http://leshan.eclipse.org/#/clients)
+  * Option B
+    * [Microsoft Azure IoT Hub](https://azure.microsoft.com/en-us/suites/iot-suite/)
+      ```Note: this option is still under development ```
+
+**Grove Sensors** ```4```, ```5```
+
+ * The Grove sensors are very easy to use and well documented in terms of the interfacing with different platforms. Each sensor is given a unique ID; as defined by [IPSO Alliance](http://www.ipso-alliance.org/). 
+ * The [IOTEROP](http://ioterop.com/) team has implemented all the [IPSO Alliance objects](https://github.com/IPSO-Alliance/pub) on their SDK and registered in the database of sensors. 
+
+**Binary** ```10```
+
+ * The binary contains (LwM2M Client + Relay sensor + Temperature sensor) code, is available [here]()
+
+**Leshan LwM2M Server** ```7```
+
+ * The LwM2M Server is provided by the [Eclipse Foundation](http://www.eclipse.org/), [Leshan LwM2M Server](http://leshan.eclipse.org/#/clients).
+
+ * The code for these two sensors was integrated in the proprietary LwM2M SDK provided by [IOTEROP](http://ioterop.com/).
+
+**LwM2M Objects/Resource Editor** ```1```
+
+ * OMA has developed a LwM2M Editor for creating LwM2M Objects & Resources.
+ * These objects are resources can be registered [OMNA LwM2M Registry]()
 
 
 ### [FRDM-K64F](https://developer.mbed.org/platforms/FRDM-K64F/)
