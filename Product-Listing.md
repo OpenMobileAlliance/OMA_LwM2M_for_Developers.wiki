@@ -102,7 +102,8 @@
     </tr>
     <tr>
       <td>Coiote</td>
-      <td><a href="http://www.avsystem.com/products/coiote/">www.avsystem.com/products/coiote</a></td>
+      <td><a href="http://www.avsystem.com/products/coiote/">www.avsystem.com/products/coiote</a>
+<p><a href="https://www.avsystem.com/products/liblwm2m/">www.avsystem.com/products/liblwm2m</a></td>
     </tr>
     <tr>
       <td>More Product Information:</td>
