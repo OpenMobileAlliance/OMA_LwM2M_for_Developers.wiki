@@ -92,7 +92,7 @@
 <table>
   <thead>
     <tr>
-      <td><td rowspan="2"><img src=""></td>
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/20930801/ae10d594-bb83-11e6-969d-34dbe69887fe.jpg"></td>
     </tr>
   </thead>
   <tbody>
@@ -196,7 +196,7 @@ Additionally, AVSystem has presented a LWM2M client library (C language) prepare
 <table>
   <thead>
     <tr>
-      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/14046791/db2340ae-f260-11e5-8024-1b6296c3c932.jpg"></td>
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/20930801/ae10d594-bb83-11e6-969d-34dbe69887fe.jpg"></td>
     </tr>
   </thead>
   <tbody>
