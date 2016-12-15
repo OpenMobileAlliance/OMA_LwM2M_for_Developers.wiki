@@ -120,6 +120,28 @@ Additionally, AVSystem has presented a LWM2M client library (C language) prepare
     </tbody>
 </table>
 
+<table>
+  <thead>
+    <tr>
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/21239189/a44917a4-c2ba-11e6-837c-8fdf455c9c48.png"></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Altair Semiconductor</td>
+      <td><a href="http://www.altair-semi.com/">altair-semi.com</a></td>
+    </tr>
+    <tr>
+      <td>Company Information:</td>
+      <td>Altair Semiconductor is a leading provider of single-mode LTE chipsets. Altair’s portfolio covers the complete spectrum of cellular 4G market needs, from supercharged video-centric applications all the way to ultra-low power, low cost IoT and M2M. Altair has shipped millions of LTE chipsets to date, commercially deployed on the world’s most advanced LTE networks including Verizon Wireless, AT&T, Softbank and KT (Korea Telecom). The company’s customer roster includes some of the world’s leading OEMs and ODMs, such as Hewlett-Packard, ASUS, D-Link and WNC, as well as the majority of Asian ODMs developing LTE products for global markets.
+<p>
+<p>For more information, visit [http://www.altair-semi.com](http://www.altair-semi.com).</p><p>
+Follow Altair on Twitter: [@AltairSemi](https://twitter.com/AltairSemi) 
+</td>
+    </tr>
+    </tbody>
+</table>
+
 ###LwM2M TestFest Event in San Diego, CA, USA###
 ####January 18 to 21, 2016####
 
