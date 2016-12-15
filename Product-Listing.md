@@ -135,8 +135,8 @@ Additionally, AVSystem has presented a LWM2M client library (C language) prepare
       <td>Company Information:</td>
       <td>Altair Semiconductor is a leading provider of single-mode LTE chipsets. Altair’s portfolio covers the complete spectrum of cellular 4G market needs, from supercharged video-centric applications all the way to ultra-low power, low cost IoT and M2M. Altair has shipped millions of LTE chipsets to date, commercially deployed on the world’s most advanced LTE networks including Verizon Wireless, AT&T, Softbank and KT (Korea Telecom). The company’s customer roster includes some of the world’s leading OEMs and ODMs, such as Hewlett-Packard, ASUS, D-Link and WNC, as well as the majority of Asian ODMs developing LTE products for global markets.
 <p>
-<p>For more information, visit [http://www.altair-semi.com](http://www.altair-semi.com).</p><p>
-Follow Altair on Twitter: [@AltairSemi](https://twitter.com/AltairSemi) 
+<p>For more information, visit <a href="http://www.altair-semi.com">http://www.altair-semi.com</a></p><p>
+Follow Altair on Twitter: <a href="https://twitter.com/AltairSemi">@AltairSemi</a>
 </td>
     </tr>
     </tbody>
