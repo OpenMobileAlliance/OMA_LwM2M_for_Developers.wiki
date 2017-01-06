@@ -11,3 +11,6 @@ The Event was organized and supported by **OMA** at the DoubleTree by Hilton San
 
 ####Problem Reports ####
 * [`Problem Reports`](https://github.com/OpenMobileAlliance/OMA-LwM2M-Public-Review/issues)
+
+####Product Listings
+* [`San Diego TestFest Product Listing Page`](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/wiki/San-Diego-TestFest-Product-Listing)
