@@ -10,4 +10,4 @@ The Event was organized by **OMA** and supported by **Vodafone**, **Eclipse Foun
 * [`TestFest Results`](http://dev_devtoolkit.openmobilealliance.org/IoT/Dusseldorf2015/TestFest%20Summary%20Document.pdf)
 
 ####Problem Reports ####
-* [`Problem Reports`](https://github.com/OpenMobileAlliance/OMA-LwM2M-Public-Review/issues)".
+* [`Problem Reports`](https://github.com/OpenMobileAlliance/OMA-LwM2M-Public-Review/issues)
