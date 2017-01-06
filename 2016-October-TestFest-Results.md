@@ -1,6 +1,8 @@
 
 OMA celebrates TestFest events with the aim to verify the consistency of OMA Technical Specifications. _Learn more about OMA TestFest events [here](http://openmobilealliance.org/oma_events/testfests/)_
 
+![OMA LwM2M Logo](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/blob/master/images/OMA-129%20Lightweight%20M2M%20Logo_RGB_short%20small.jpg)
+
 The last LwM2M TestFest took place in Singapore from 24th through 26th of October 2016. 
 The Event was organized and supported by **OMA** at the Grand Copthorne Waterfront Hotel.
 
