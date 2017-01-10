@@ -1,4 +1,4 @@
-
+![OMA LwM2M Logo](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/blob/master/images/OMA-129%20Lightweight%20M2M%20Logo_RGB_short%20small.jpg)
 
 The aim of the `Objects and Resources Editor` is to create **LwM2M** `Objects` & `Resources` and then export them into other formats without having to re-create them again.
 
