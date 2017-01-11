@@ -3,7 +3,7 @@
 This wiki was created by OMA to support the development of OMA LightWeightM2M implementations, (LwM2M).
 LwM2M is a device management protocol that allows the remote manipulation of constrained devices in the Internet of Things, IoT. LwM2M uses CoAP, Constrained Application Protocol as a transport mechanism.
 
-![OMA LwM2M Logo](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/blob/master/images/OMA-129%20Lightweight%20M2M%20Logo_RGB_short%20small.jpg)
+![OMA LwM2M Logo](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/blob/master/images/OMA-129%20Lightweight%20M2M%20Logo_RGB_short%20small.jpg)``
 
 Standardized protocols are of paramount importance for creating a level-playing field on top of which developers can build their own applications.
 
