@@ -20,5 +20,5 @@ This page contains references to source code for **OMA LwM2M Client/Sever** impl
 
 ###[AVSystem Anjay](https://www.avsystem.com/products/anjay/)###
 ####Anjay – C####
-  * [**Anjay LwM2M Library Code**](https://anjay.io)
-  * [**Anjay Documentation**](https://AVSystem.github.io/Anjay-doc)
+  * [**`Anjay` LwM2M Library Code**](https://anjay.io)
+  * [**`Anjay` Documentation**](https://AVSystem.github.io/Anjay-doc)
