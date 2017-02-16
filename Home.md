@@ -44,6 +44,10 @@ The ToolKit defines a set of developers' tools. Some of these tools are created 
 ####Tools created by the LwM2M Community:
 The LwM2M Community is formed by OMA or non-OMA members that have an interest in LwM2M and are prepared to contribute to support the adoption of the LWM2M protocol. The current initiatives are:
 
+* **AVSystem Anjay**
+  * [Anjay LwM2M Library Code,](https://anjay.io/) a C library that aims to be the reference implementation of the OMA LwM2M device management protocol
+  * [Anjay Documentation,](https://avsystem.github.io/Anjay-doc) welcome to Anjay LwM2M library documentation
+
 * **Eclipse Foundation Open Source Code**
   * [Leshan Project](https://github.com/eclipse/leshan) that contains java source code for LwM2M Client/Server.
   * [Wakaama Project](https://github.com/eclipse/wakaama) that contains C source code for LwM2M Client/Server.
@@ -54,7 +58,7 @@ The LwM2M Community is formed by OMA or non-OMA members that have an interest in
 * **LwM2M LabKit**
   * [[LabKit|LwM2M Lab Kit]] contains a list of platforms with sensors, IDE, libraries, that can be used with LwM2M.
 
-* **LwM2 Demos**
+* **LwM2M Demos**
   * [[Demo|LwM2M Demo]] pages are guidelines that describe step by step how to connect install a LwM2M Client in a hardware board and connect some sensors.
 
 * **LwM2M Test Server**
