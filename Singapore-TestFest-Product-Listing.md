@@ -63,25 +63,22 @@
 <table>
   <thead>
     <tr>
-      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/20898420/250b29fa-badb-11e6-9339-2336adfeec5c.jpg"></td>
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/23037649/0058b1be-f43c-11e6-8b62-879a5f20dee9.jpg"></td>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>MDS Technology Co., Ltd</td>
-      <td><a href="http://www.mdstec.com/">www.mdstec.com</a></td>
+      <td><a href="http://eng.mdstec.com/index.asp">http://eng.mdstec.com/index.asp</a></td>
     </tr>
     <tr>
-      <td>NEO-IDM</td>
-      <td><a href="http://www.embedsolution.com/main/solutions/sol10_1.asp">www.embedsolution.com/main/solutions/sol10_1.asp</a></td>
+      <td>NeoIDM</td>
+      <td><a href="http://eng.mdstec.com/sub/index.asp?idx=020401">http://eng.mdstec.com/sub/index.asp?idx=020401</a></td>
     </tr>
     <tr>
       <td>More Product Information:</td>
-      <td>- Optimal platform for IoT Device platform, IoT Gateway platform and IoT Server Platform<p>
-<p>- Specialized for M2M Applications 
-<p>- Standalone/ On Premise/ Cloud server solutions 
-<p>- Total E2E Solution for B2C/B2B Service 
-</p></td>
+      <td>NeoIDM is an IoT platform for managing IoT devices based on the international standard L2M2M. It can be applied in various IoT scenario development as it is designed to easily simulate heterogeneous equipment, low-end sensors and gateways.
+</td>
     </tr>
     <tr>
       <td>TestFest Results</td>
