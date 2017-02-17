@@ -77,7 +77,9 @@
     </tr>
     <tr>
       <td>More Product Information:</td>
-      <td>NeoIDM is an IoT platform for managing IoT devices based on the international standard L2M2M. It can be applied in various IoT scenario development as it is designed to easily simulate heterogeneous equipment, low-end sensors and gateways.
+      <td>NeoIDM is an IoT platform for managing IoT devices based on the international standard Lw2M2M. It can be applied in various IoT scenario development as it is designed to easily simulate heterogeneous equipment, low-end sensors and gateways.
+<p></p>
+<p>MDS Technology provides IoT consulting and integration service to enable data collection and device control for heterogeneous devices. By providing NeoIDM Framework interworking with Azure IoT Suite, LwM2M based devices are easily connected to the Azure Cloud Services and provides scalability and device management functions like FOTA.</p>
 </td>
     </tr>
     <tr>
