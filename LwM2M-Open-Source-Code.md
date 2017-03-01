@@ -1,5 +1,5 @@
 
-This page contains references to source code for **OMA LwM2M Client/Sever** implementations. 
+This page contains references to source code for **OMA LwM2M Client/Server** implementations. 
 
 
 ###OMA Code###
