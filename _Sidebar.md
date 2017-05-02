@@ -2,6 +2,8 @@
 
   * [[OMA Developer ToolKit|Home]]
 
+  * [![Join the chat at https://gitter.im/OpenMobileAlliance/OMA_LwM2M_for_Developers](https://badges.gitter.im/OpenMobileAlliance/OMA_LwM2M_for_Developers.svg)](https://gitter.im/OpenMobileAlliance/OMA_LwM2M_for_Developers?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+
 **LwM2M Tools Developed by OMA:**
   * [LwM2M Whitepaper](http://openmobilealliance.hs-sites.com/free-m2m-whitepaper-from-oma)
   * [LwM2M Specifications](http://technical.openmobilealliance.org/Technical/technical-information/release-program/current-releases/oma-lightweightm2m-v1-0)
