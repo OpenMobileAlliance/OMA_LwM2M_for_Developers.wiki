@@ -10,7 +10,7 @@ Standardized protocols are of paramount importance for creating a level-playing 
 
 The ToolKit defines a set of developers' tools. Some of these tools are created by OMA and others are created by the LwM2M Community.
 
-####Tools created by OMA
+#### Tools created by OMA
 
 * **OMA LWM2M Protocol**
   * [OMA LightweightM2M Whitepaper](http://openmobilealliance.hs-sites.com/free-m2m-whitepaper-from-oma) is an introduction to OMA LightweightM2M protocol.  
@@ -41,7 +41,7 @@ The ToolKit defines a set of developers' tools. Some of these tools are created 
 * **Product Listing**
   * [[Product Listing | Product Listing]] is a list of companies and products that participated in previous OMA TestFest Events.
 
-####Tools created by the LwM2M Community:
+#### Tools created by the LwM2M Community:
 The LwM2M Community is formed by OMA or non-OMA members that have an interest in LwM2M and are prepared to contribute to support the adoption of the LWM2M protocol. The current initiatives are:
 
 * **AVSystem Anjay**
@@ -73,7 +73,7 @@ The LwM2M Community is formed by OMA or non-OMA members that have an interest in
 
 [[https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/blob/master/images/lwm2m_community.png]]
 
-####OMA LwM2M Events
+#### OMA LwM2M Events
 
 * [[Edinburgh Workshop, May 16|2016 May IoT Platform Training (Workshop)]]
 * [[San Diego TestFest, Jan 16|2016 January TestFest Results]]
