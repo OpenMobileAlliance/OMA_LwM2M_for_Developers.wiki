@@ -2,6 +2,8 @@
 
 ![OMA LwM2M Logo](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/blob/master/images/OMA-129%20Lightweight%20M2M%20Logo_RGB_short%20small.jpg)
 
+* Pittsburgh TestFest Product Listing - May 2017 _(coming soon)_
+
 * [Singapore TestFest Product Listing - October 2016](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/wiki/Singapore-TestFest-Product-Listing)
 
 * [San Diego TestFest Product Listing - January 2016](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/wiki/San-Diego-TestFest-Product-Listing)
