@@ -1,4 +1,5 @@
-###LwM2M TestFest Event in Singapore###
+### LwM2M TestFest Event in Singapore
+
 ![OMA LwM2M Logo](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/blob/master/images/OMA-129%20Lightweight%20M2M%20Logo_RGB_short%20small.jpg)
 ###October 24 to 26, 2016####
 
@@ -43,7 +44,7 @@
     </tr>
     <tr>
       <td>IOWA Commercial LWM2M Stack</td>
-      <td><a href="http://ioterop.com/products/43-2/">ioterop.com/products/43-2/</a></td>
+      <td><a href="http://ioterop.com/products/">ioterop.com/products/43-2/</a></td>
     </tr>
     <tr>
       <td>More Product Information:</td>
