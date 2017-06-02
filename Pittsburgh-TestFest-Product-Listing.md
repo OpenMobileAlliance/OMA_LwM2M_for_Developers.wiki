@@ -153,3 +153,83 @@
     </tr>
     </tbody>
 </table>
+
+<table>
+  <thead>
+    <tr>
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/26734565/60785196-4773-11e7-9929-0c4c228f8214.png"></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Huawei Technologies Co., Ltd.</td>
+      <td><a href="http://www.huawei.com/en/">http://www.huawei.com/</a></td>
+    </tr>
+    <tr>
+      <td>OceanConnect IoT Platform</td>
+      <td><a href="http://developer.huawei.com/ict/en/site-oceanconnect">http://developer.huawei.com/ict/en/site-oceanconnect</a></td>
+    </tr>
+    <tr>
+      <td>More Product Information:</td>
+      <td>As an unified and open cloud platform for carriers, enterprise, and industries, Huawei OceanConnect IoT platform provides the open three-layers architecture, including a connection management platform, ICT-integrated device management platform, and a flexible application enablement platform. With open APIs and unique Agents, the IoT connection management platform quickly integrates various network applications and accesses different types of sensors, devices, and gateways for carriers, enterprises, and industrial customers.
+</td>
+    </tr>
+    <tr>
+      <td>TestFest Results</td>
+      <td><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/1048247/Huawei-Results-Post.pdf">Huawei Server Results (PDF)</a>
+</td>
+    </tr>
+    </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/26734788/26a14288-4774-11e7-868a-e9caf3d02c30.jpg"></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>InterDigital</td>
+      <td><a href="http://www.interdigital.com/">www.interdigital.com</a></td>
+    </tr>
+    <tr>
+      <td>InterDigital’s IoT Platform (featuring LWM2M server and client)</td>
+      <td><a href="http://www.interdigital.com/iot">www.interdigital.com/iot</a></td>
+    </tr>
+    <tr>
+      <td>More Product Information:</td>
+      <td>InterDigital’s IoT platform is a secure and scalable platform rooted in oneM2MTM standard. It supports LWM2M based device management (server and client) as both the integral part of the platform and as a standalone solution. It is applicable to both more powerful as well as constrained IoT devices. InterDigital’s device management comes with a web-based user interface which allows for administrative and device management functions. The administrative components include: enterprise and user management, policy engine, and auditing functions. Device management components include: discovery/provisioning, monitoring (e.g. operational status, battery level, connectivity status), and software/firmware updates. 
+<p>oneM2M is a trademark of the Partners Type 1 of oneM2M
+</td>
+    </tr>
+    </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/20733021/5373426c-b646-11e6-9225-ffeee9470585.jpg"></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>IOTEROP</td>
+      <td><a href="http://www.ioterop.com">www.ioterop.com</a></td>
+    </tr>
+    <tr>
+      <td>IOWA Commercial LWM2M Stack</td>
+      <td><a href="http://ioterop.com/products/">ioterop.com/products/43-2/</a></td>
+    </tr>
+    <tr>
+      <td>More Product Information:</td>
+      <td>IoTerop provides a commercial OMA Lightweight M2M stack including built-in security and IPSO Smart Objects data model, codename IOWA. IOWA is a World Wide Reference and state-of-the-art LWM2M implementation, kept up-to-date with standard evolutions, adaptable to any operating system and designed for resource constrained devices. 
+</td>
+    </tr>
+    <tr>
+      <td>TestFest Results</td>
+      <td><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/1048285/IoTerop-Results-Post.pdf">IOTEROP Client Results (PDF)</a></p>
+</td>
+    </tr>
+    </tbody>
+</table>
