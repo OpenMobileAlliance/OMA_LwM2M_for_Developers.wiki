@@ -233,3 +233,90 @@
     </tr>
     </tbody>
 </table>
+
+<table>
+  <thead>
+    <tr>
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/26735127/6907f652-4775-11e7-81fa-4392957b2c85.jpg"></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>MDS Technology Co., Ltd.</td>
+      <td><a href="http://eng.mdstec.com/index.asp">http://eng.mdstec.com/index.asp</a></td>
+    </tr>
+    <tr>
+      <td>NeoIDM</td>
+      <td><a href="http://eng.mdstec.com/sub/index.asp?idx=020401">http://eng.mdstec.com/sub/index.asp?idx=020401</a></td>
+    </tr>
+    <tr>
+      <td>More Product Information:</td>
+      <td>NeoIDM is an IoT platform for managing IoT devices based on the international standard Lw2M2M. It can be applied in various IoT scenario development as it is designed to easily simulate heterogeneous equipment, low-end sensors and gateways.
+<p>MDS Technology provides IoT consulting and integration service to enable data collection and device control for heterogeneous devices. By providing NeoIDM Framework interworking with Azure IoT Suite, LwM2M based devices are easily connected to the Azure Cloud Services and provides scalability and device management functions like FOTA.
+</td>
+    </tr>
+    <tr>
+      <td>TestFest Results</td>
+      <td><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/1048309/MDS-Results-Post.pdf">MDS Technology Server Results (PDF)</a></p>
+</td>
+    </tr>
+    </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/26735368/9462a72e-4776-11e7-963b-5b7ca62453ba.png"></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Smith Micro Software</td>
+      <td><a href="http://www.smithmicro.com/">www.smithmicro.com</a></td>
+    </tr>
+    <tr>
+      <td>QuickLink IoT Services Platform</td>
+      <td><a href="http://www.smithmicro.com/iot-oem/products/quicklink-iot-services-platform/overview">http://www.smithmicro.com/iot-oem/products/quicklink-iot-services-platform/overview</a></td>
+    </tr>
+    <tr>
+      <td>More Product Information:</td>
+      <td>Based on the Open Mobile Alliance’s LightweightM2M (LwM2M) and OMA-DM device management standards, the QuickLink® IoT Services Platform delivers an extensible, efficient and full-featured solution that addresses the main challenges associated with IoT device management. QuickLink IoT is a standards-based, client-server solution that provides fault and diagnostics management, device provisioning, device configuration, carrier-certified compliance with DM standards, and robust firmware and software updates.
+</td>
+    </tr>
+    <tr>
+      <td>TestFest Results</td>
+      <td><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/1048327/SmithMicro-Client-Results-Post.pdf">Smith Micro Client Results (PDF)</a></p>
+<p><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/1048328/SmithMicro-Server-Results-Post.pdf">Smith Micro Server Results (PDF)</a>
+</td>
+    </tr>
+    </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/26735539/2d74779e-4777-11e7-851e-8b8223028889.png"></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Telit</td>
+      <td><a href="http://www.telit.com/">http://www.telit.com/</a></td>
+    </tr>
+    <tr>
+      <td>Telit IoT Platform and IoT Modules</td>
+      <td><a href="http://www.telit.com/">http://www.telit.com/</a></td>
+    </tr>
+    <tr>
+      <td>More Product Information:</td>
+      <td>The Telit IoT Platform allows you to connect, integrate and manage internet “things” with visibility, control, inter-operability and intelligent insight across the entire IoT value-chain. The IoT Portal uniquely delivers a single-vendor, single-portal management solution. Advanced services, resources and tools enable the application, administration, security, and management resources for data, device, connectivity and data plans.  Leveraging industry standards like TIA’s TR50 and OMA’s LWM2M, the platform enables easy integration with Telit Modules and other devices without the need for customization.
+</td>
+    </tr>
+    <tr>
+      <td>TestFest Results</td>
+      <td><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/1048341/Telit-Client-Results-Post.pdf">Telit Client Results (PDF)</a></p>
+<p><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/1048343/Telit-Server-Results-Post.pdf">Telit Server Results (PDF)</a>
+</td>
+    </tr>
+    </tbody>
+</table>
