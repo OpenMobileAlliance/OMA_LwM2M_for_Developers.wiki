@@ -114,12 +114,41 @@
     </tr>
     <tr>
       <td>More Product Information:</td>
-      <td>Ericsson Dynamic Digital Interaction(DDI) is a virtualized, horizontal, cross industry and open platform serving various Ericsson Industry & Society verticals for IoT business solutions. The Connected Device Manager (CDM) is a component of DDI, CDM is a device management system that features remote management of and service enablement on end-user devices. CDM implements real-time device detection, connectivity configuration, diagnostics, and software management throughout the lifecycle of any connected device. LWM2M protocol has been integrated with CDM to provide bootstrap, registration, firmware management and configuration management. 
+      <td>Ericsson Dynamic Digital Interaction is an application enablement platform which is designed to accelerate and simplify the development of IoT solutions for Industry & Society verticals, providing common horizontal solution components that can be re-used across industries and market segments. The Dynamic Digital Interaction platform includes a set of common components which can be used to create I&S based solutions that help customers to address the challenges that are common when creating solutions in the IoT domain.
+<p>The Connected Device Manager (CDM) is a component of DDI, it features remote device management of and service enablement on devices. CDM implements real-time device detection, connectivity configuration, diagnostics, and software management throughout the lifecycle of any connected device. CDM supports TR-069, OMA-DM, and LwM2M. CDM provides bootstrap, device registration, firmware management, configuration management, remote operation management and information reporting functionalities based on LwM2M 1.0 version.
 </td>
     </tr>
     <tr>
       <td>TestFest Results</td>
       <td><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/1046393/Ericsson-Server-Results-Post.pdf">Ericsson Server Results (PDF)</a>
+</td>
+    </tr>
+    </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/26734368/93754762-4772-11e7-8ce6-0c24ba4377ab.jpg"></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>GEMALTO</td>
+      <td><a href="http://www.gemalto.com/">http://www.gemalto.com/</a></td>
+    </tr>
+    <tr>
+      <td>LwM2M IoT module</td>
+      <td><a href="http://www.gemalto.com/m2m/">http://www.gemalto.com/m2m/</a></td>
+    </tr>
+    <tr>
+      <td>More Product Information:</td>
+      <td>IoT Module enabling interoperable post-issuance customization and monitoring capabilities thanks to its state-of-the-art Lightweight M2M implementation
+</td>
+    </tr>
+    <tr>
+      <td>TestFest Results</td>
+      <td><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/1048220/Gemalto-Results-Post.pdf">Gemalto Client Results (PDF)</a>
 </td>
     </tr>
     </tbody>
