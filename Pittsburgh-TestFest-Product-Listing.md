@@ -203,6 +203,11 @@
 <p>oneM2M is a trademark of the Partners Type 1 of oneM2M
 </td>
     </tr>
+    <tr>
+      <td>TestFest Results</td>
+      <td><a href="">Interdigital Server Results (PDF)</a>
+</td>
+    </tr>
     </tbody>
 </table>
 
