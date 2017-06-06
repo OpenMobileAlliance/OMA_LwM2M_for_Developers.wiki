@@ -205,8 +205,8 @@
     </tr>
     <tr>
       <td>TestFest Results</td>
-      <td><a href="">Interdigital Server Results (PDF)</a>
-          <p><a href="">Interdigital Client Results (PDF)</a>
+      <td><a href="https://github.com/OpenMobileAlliance/OMA-Public-Documents/files/1053552/InterDigital-Server-Aggregated-Results.pdf">Interdigital Server Results (PDF)</a>
+          <p><a href="https://github.com/OpenMobileAlliance/OMA-Public-Documents/files/1053549/InterDigital-Client-Aggregated-Results.pdf">Interdigital Client Results (PDF)</a>
       </td>
     </tr>
     </tbody>
