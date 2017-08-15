@@ -13,7 +13,7 @@ The ToolKit defines a set of developers' tools. Some of these tools are created 
 #### Tools created by OMA
 
 * **OMA LWM2M Protocol**
-  * [OMA LightweightM2M Whitepaper](http://openmobilealliance.hs-sites.com/free-m2m-whitepaper-from-oma) is an introduction to OMA LightweightM2M protocol.  
+  * [OMA LightweightM2M Whitepaper](http://cdn2.hubspot.net/hub/183757/file-610591431-pdf/docs/OMA_Whitepaper_Lightweight_M2M_3-14%5b5%5d.pdf) is an introduction to OMA LightweightM2M protocol.  
   * [OMA LWM2M v1.0 Specifications](http://technical.openmobilealliance.org/Technical/technical-information/release-program/current-releases/oma-lightweightm2m-v1-0), list of technical documents describing the LwM2M protocol.
 
 * **LwM2M Technical Summary**
