@@ -18,7 +18,7 @@ The ToolKit defines a set of developers' tools. Some of these tools are created 
 
 * **LwM2M Technical Summary**
   * OMA LwM2M Technical Summary allows end-users to quickly gain a technical overview of LwM2M. 
-    * [PNG](http://oldwptechnical.openmobilealliance.org/document/LightweightM2M_V1_0/lwm2m_Technical_Summary.png)
+    * [PNG](http://www.openmobilealliance.org/wp/Images/Technical_Summary_lwm2m.png)
       * 3 MB, zoom in to see details e.g. by clicking on diagram (if display issues try clearing browser cache)
     * [Interactive PDF](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/blob/master/images/admin/Technical_Summary_lwm2m.pdf) 
       * 2.4 MB, save PDF file (e.g. to local disk) and open with PDF viewer that supports interactive PDF files e.g. latest Adobe Acrobat Reader. Uses Flash file format.
