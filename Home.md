@@ -14,11 +14,11 @@ The ToolKit defines a set of developers' tools. Some of these tools are created 
 
 * **OMA LWM2M Protocol**
   * [OMA LightweightM2M Whitepaper](http://cdn2.hubspot.net/hub/183757/file-610591431-pdf/docs/OMA_Whitepaper_Lightweight_M2M_3-14%5b5%5d.pdf) is an introduction to OMA LightweightM2M protocol.  
-  * [OMA LWM2M v1.0 Specifications](http://technical.openmobilealliance.org/Technical/technical-information/release-program/current-releases/oma-lightweightm2m-v1-0), list of technical documents describing the LwM2M protocol.
+  * [OMA LwM2M v1.0 Specifications](http://www.openmobilealliance.org/release/LightweightM2M/), list of technical documents describing the LwM2M protocol.
 
 * **LwM2M Technical Summary**
   * OMA LwM2M Technical Summary allows end-users to quickly gain a technical overview of LwM2M. 
-    * [PNG](http://technical.openmobilealliance.org/document/LightweightM2M_V1_0/lwm2m_Technical_Summary.png)
+    * [PNG](http://oldwptechnical.openmobilealliance.org/document/LightweightM2M_V1_0/lwm2m_Technical_Summary.png)
       * 3 MB, zoom in to see details e.g. by clicking on diagram (if display issues try clearing browser cache)
     * [Interactive PDF](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/blob/master/images/admin/Technical_Summary_lwm2m.pdf) 
       * 2.4 MB, save PDF file (e.g. to local disk) and open with PDF viewer that supports interactive PDF files e.g. latest Adobe Acrobat Reader. Uses Flash file format.
@@ -30,13 +30,13 @@ The ToolKit defines a set of developers' tools. Some of these tools are created 
   * The [[Bugs/Issues|Issues in GitHub]] tab in this repository is used by the industry to submit bugs against OMA LwM2M specifications.
 
 * **Data Model**
-  * OMA owns a register called OMNA, which is used to [register LwM2M Objects & Resources](http://technical.openmobilealliance.org/Technical/technical-information/omna/lightweight-m2m-lwm2m-object-registry) created by OMA, other Standards Developement Organizations (SDO), e.g. IPSO Alliance or private companies and individuals. OMNA provides an unique identifier for each of these Objects and Resources.
+  * OMA owns a register called OMNA, which is used to [register LwM2M Objects & Resources](http://www.openmobilealliance.org/wp/OMNA/LwM2M/LwM2MRegistry.html) created by OMA, other Standards Development Organizations (SDO), e.g. IPSO Alliance or private companies and individuals. OMNA provides an unique identifier for each of these Objects and Resources.
 
 * **Object & Resource Editor**
   * OMA has developed an online [LwM2M Editor](http://devtoolkit.openmobilealliance.org/OEditor/default.aspx). The editor allows: create, update, import and export Objects/Resources. LwM2m data model is structured in Objects and Resources. This model is used to represent sensors connected to the LwM2M Client. This information is exposed to the LwM2M Server installed in the Cloud, which can remotely manipulate the sensors connected to the LwM2M Client.
 
 * **OMA LwM2M TestFets & Workshops Events**
-  * OMA organizes [TestFests](http://technical.openmobilealliance.org/Technical/testfest-overview) to test LwM2M Client/Server implementations as well as [Hands-on Workshops](http://technical.openmobilealliance.org/Technical/testfest-overview) to demo the installation of a LwM2M Client in specific hardware boards. 
+  * OMA organizes [TestFests](http://www.openmobilealliance.org/wp/testfest.html) to test LwM2M Client/Server implementations as well as [Hands-on Workshops](http://www.openmobilealliance.org/wp/testfest.html) to demo the installation of a LwM2M Client in specific hardware boards. 
 
 * **Product Listing**
   * [[Product Listing | Product Listing]] is a list of companies and products that participated in previous OMA TestFest Events.
@@ -75,6 +75,8 @@ The LwM2M Community is formed by OMA or non-OMA members that have an interest in
 
 #### OMA LwM2M Events
 
+* [[Warsaw TestFest, Oct 17|TestFest Warsaw 30 Oct to 02 Nov 2017 ]]
+* [[Pittsburgh TestFest, May 17|TestFest Pittsburgh 17th to 19th May 2017]]
 * [[Edinburgh Workshop, May 16|2016 May IoT Platform Training (Workshop)]]
 * [[San Diego TestFest, Jan 16|2016 January TestFest Results]]
 * [[San Diego IoT Seminar, Jan 16|2016 January IoT Seminar Slides]]
