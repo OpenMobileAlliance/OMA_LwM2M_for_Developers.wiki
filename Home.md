@@ -65,7 +65,7 @@ The LwM2M Community is formed by OMA or non-OMA members that have an interest in
   * [LwM2M Test Server](http://selftest.iot.nokia.com) Nokia Device Certification Program based in OMA LightweighM2M.
 
 * **Vorto**
- 
+  * The [OMA LwM2M Object and Resource Registry](http://www.openmobilealliance.org/wp/OMNA/LwM2M/LwM2MRegistry.html) and the [OMA online LwM2M Editor](http://devtoolkit.openmobilealliance.org/OEditor/default.aspx) include links to open objects as Function Block Models as described by the [Eclipse Vorto](http://www.eclipse.org/vorto/index.html) project.
 
 * **Community**
   * OMA, non-OMA members or individual contributors can belong to the LwM2M Community.
