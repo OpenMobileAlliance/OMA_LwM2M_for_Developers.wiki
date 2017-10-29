@@ -2,7 +2,7 @@
 
   * [[OMA Developer ToolKit|Home]]
 
-  * [![Join the chat at https://gitter.im/OpenMobileAlliance/OMA_LwM2M_for_Developers](https://badges.gitter.im/OpenMobileAlliance/OMA_LwM2M_for_Developers.svg)](https://gitter.im/OpenMobileAlliance/OMA_LwM2M_for_Developers?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+  * [Chat on Slack](https://lwm2m.slack.com/)
 
 **LwM2M Tools Developed by OMA:**
   * [LwM2M Whitepaper](http://cdn2.hubspot.net/hub/183757/file-610591431-pdf/docs/OMA_Whitepaper_Lightweight_M2M_3-14%5b5%5d.pdf)
