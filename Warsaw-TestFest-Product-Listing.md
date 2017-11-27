@@ -117,3 +117,32 @@ Additionally, AVSystem has presented a LWM2M client library (C language) prepare
     </tbody>
 </table>
 
+<table>
+  <thead>
+    <tr>
+<td><td rowspan="2"><img src=https://user-images.githubusercontent.com/8318213/33278633-0f210d30-d394-11e7-80da-a46ec373e45f.JPG
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/20732802/33196d58-b645-11e6-84d2-8331a3273915.png"></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Ericsson</td>
+      <td><a href="https://etri.re.kr/eng/main/main.etri</a></td>
+    </tr>
+    <tr>
+      <td>Dynamic Digital Interaction</td>
+      <td><a href="https://etri.re.kr/eng/main/main.etri">https://etri.re.kr/eng/main/main.etri</a></td>
+    </tr>
+    <tr>
+      <td>More Product Information:</td>
+      <td>For product details, email bytelee@etri.re.kr
+</td>
+    </tr>
+    <tr>
+      <td>TestFest Results</td>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1506706/Ericsson_Server_Posted_Results.pdf">Ericsson Server Results (PDF)</a>
+</td>
+    </tr>
+    </tbody>
+</table>
+
