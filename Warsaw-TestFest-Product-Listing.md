@@ -125,7 +125,7 @@ Additionally, AVSystem has presented a LWM2M client library (C language) prepare
   </thead>
   <tbody>
     <tr>
-      <td>Ericsson</td>
+      <td>ETRI</td>
       <td><a href="https://etri.re.kr/eng/main/main.etri</a></td>
     </tr>
     <tr>
@@ -134,7 +134,7 @@ Additionally, AVSystem has presented a LWM2M client library (C language) prepare
     </tr>
     <tr>
       <td>More Product Information:</td>
-      <td>For product details, email bytelee@etri.re.kr
+      <td>ETRI LwM2M - For product details, email bytelee@etri.re.kr
 </td>
     </tr>
     <tr>
