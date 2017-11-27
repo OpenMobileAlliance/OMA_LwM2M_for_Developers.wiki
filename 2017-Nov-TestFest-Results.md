@@ -5,7 +5,6 @@ The last LwM2M TestFest took place in Warsaw, USA from 30th Oct through 3rd Nov 
 ![OMA LwM2M Logo](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/blob/master/images/OMA-129%20Lightweight%20M2M%20Logo_RGB_short%20small.jpg)   
 ![Avsystems](https://cloud.githubusercontent.com/assets/10964397/26706185/3ed6e53a-46f0-11e7-9845-1b1934ec08b3.jpg)
 
-[Download TestFest Results (PDF)]()
 
 [Problem Reports](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/issues)
 
