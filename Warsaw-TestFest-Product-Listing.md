@@ -1,5 +1,5 @@
 ### LwM2M TestFest Event in Warsaw, Poland hosted by AVSystem
-### May 17 to 19, 2017
+### Oct 30 to No 02, 2017
 
 ![OMA LwM2M Logo](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/blob/master/images/OMA-129%20Lightweight%20M2M%20Logo_RGB_short%20small.jpg)
 
