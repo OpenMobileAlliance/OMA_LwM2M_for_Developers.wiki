@@ -59,7 +59,12 @@ Follow Altair on Twitter: <a href="https://twitter.com/AltairSemi">@AltairSemi</
     </tr>
     </tbody>
 <table>
- <tbody>
+  <thead>
+    <tr>
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/20930801/ae10d594-bb83-11e6-969d-34dbe69887fe.jpg"></td>
+    </tr>
+  </thead>
+  <tbody>
     <tr>
       <td>AVSystem</td>
       <td><a href="http://www.avsystem.com/">www.avsystem.com</a></td>
