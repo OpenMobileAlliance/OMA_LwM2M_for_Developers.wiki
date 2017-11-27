@@ -121,7 +121,6 @@ Additionally, AVSystem has presented a LWM2M client library (C language) prepare
   <thead>
     <tr>
 <td><td rowspan="2"><img src=https://user-images.githubusercontent.com/8318213/33278633-0f210d30-d394-11e7-80da-a46ec373e45f.JPG
-      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/20732802/33196d58-b645-11e6-84d2-8331a3273915.png"></td>
     </tr>
   </thead>
   <tbody>
