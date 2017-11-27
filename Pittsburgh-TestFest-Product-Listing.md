@@ -27,8 +27,7 @@
     </tr>
     <tr>
       <td>TestFest Results</td>
-      <td><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/1046338/ARM-Client-Results-Post.pdf">ARM Client Results (PDF)</a>
-<p><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/1046340/ARM-Server-Results-Post.pdf">ARM Server Results (PDF)</a>
+<p><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1505630/ARM-Warsaw-Results-Posted.pdf">ARM Server Results (PDF)</a>
 </td>
     </tr>
     </tbody>
