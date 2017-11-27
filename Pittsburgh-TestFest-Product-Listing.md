@@ -24,12 +24,13 @@
       <td>More Product Information:</td>
       <td>The ARM® mbed™ Cloud lets you connect Internet of Things (IoT) devices to the cloud without having to build infrastructure, while providing security, simplicity and capacity required by developers to prove IoT applications at scale. The service makes IoT device messaging, provisioning and updates available to enterprise software, web applications and cloud stacks through easily-integrated REST APIs.
 </td>
-    </tr>
     <tr>
       <td>TestFest Results</td>
-<p><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1505630/ARM-Warsaw-Results-Posted.pdf">ARM Server Results (PDF)</a>
+      <td><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/1046338/ARM-Client-Results-Post.pdf">ARM Client Results (PDF)</a>
+<p><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/1046340/ARM-Server-Results-Post.pdf">ARM Server Results (PDF)</a>
 </td>
     </tr>
+
     </tbody>
 </table>
 
