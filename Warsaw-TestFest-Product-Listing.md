@@ -8,6 +8,33 @@
 <table>
   <thead>
     <tr>
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/21239189/a44917a4-c2ba-11e6-837c-8fdf455c9c48.png"></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Altair Semiconductor</td>
+      <td><a href="http://www.altair-semi.com/">altair-semi.com</a></td>
+    </tr>
+    <tr>
+      <td>Company Information:</td>
+      <td>Altair Semiconductor, recently acquired by Sony Group, is a leading provider of single-mode LTE chipsets. Altair's portfolio covers the complete spectrum of cellular 4G market needs, from supercharged video-centric applications all the way to ultra-low power, low cost IoT and M2M. Altair has shipped millions of LTE chipsets to date, commercially deployed on the world's most advanced LTE networks. For more information, please visit http://www.altair-semi.com. Follow Altair on Twitter: @AltairSemi
+<p>
+<p>For more information, visit <a href="http://www.altair-semi.com">http://www.altair-semi.com</a></p><p>
+Follow Altair on Twitter: <a href="https://twitter.com/AltairSemi">@AltairSemi</a>
+</td>
+    </tr>
+    <tr>
+      <td>TestFest Results</td>
+      <td><a href= "https://github.com/seanmcilroy29/Public-OMA-Documents/files/1506372/Altair_Semiconductor-Results_Posted.pdf">Altair Semiconductor Client Results (PDF)</a>
+</td>
+    </tr>
+    </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
       <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/26705874/e7dbf074-46ed-11e7-8197-91e1145f0101.png"></td>
     </tr>
   </thead>
@@ -27,7 +54,7 @@
     </tr>
     <tr>
       <td>TestFest Results</td>
-      <td><a href= "https://github.com/seanmcilroy29/Public-OMA-Documents/files/1505630/ARM-Warsaw-Results-Posted.pdf">ARM Client Results (PDF)</a>
+      <td><a href= "https://github.com/seanmcilroy29/Public-OMA-Documents/files/1505630/ARM-Warsaw-Results-Posted.pdf">ARM Server Results (PDF)</a>
 </td>
     </tr>
     </tbody>
