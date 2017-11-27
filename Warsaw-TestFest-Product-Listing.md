@@ -58,7 +58,7 @@ Follow Altair on Twitter: <a href="https://twitter.com/AltairSemi">@AltairSemi</
 </td>
     </tr>
     </tbody>
-
+<table>
  <tbody>
     <tr>
       <td>AVSystem</td>
