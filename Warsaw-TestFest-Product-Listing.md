@@ -58,5 +58,29 @@ Follow Altair on Twitter: <a href="https://twitter.com/AltairSemi">@AltairSemi</
 </td>
     </tr>
     </tbody>
+
+ <tbody>
+    <tr>
+      <td>AVSystem</td>
+      <td><a href="http://www.avsystem.com/">www.avsystem.com</a></td>
+    </tr>
+    <tr>
+      <td>Coiote</td>
+      <td><a href="http://www.avsystem.com/products/coiote/">www.avsystem.com/products/coiote</a>
+<p><a href="https://www.avsystem.com/products/liblwm2m/">www.avsystem.com/products/liblwm2m</a></td>
+    </tr>
+    <tr>
+      <td>More Product Information:</td>
+      <td>AVSystem has presented a comprehensive IoT Platform for M2M Device Management, Orchestration and Monitoring - Coiote. The platform’s key features include native support of M2M protocols such as the OMA LWM2M, MQTT and TR-069. This, together with extended virtualization capabilities, enables the integration of a variety of connected devices and simplified deployment and management of new M2M services. Easy coordination of collective device behavior is enabled thanks to dynamic grouping of devices with flexible migration rules and workflow execution. For integration with any external system, the Coiote provides an event bus compatible with ESB service architecture.  An extensive business intelligence module provides the possibility of pro-active alerting and Big Data analysis, permitting instant detection of any problems occurring in the IoT environment.<p>
+Additionally, AVSystem has presented a LWM2M client library (C language) prepared specifically for integration with constrained devices. The library has proprietary CoAP implementation and is compatible with LWM2M 1.0 release candidate.
+</td>
+    </tr>
+    <tr>
+      <td>TestFest Results</td>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1506566/AVSystems._Client_Posted_Results.pdf">AVSystem Client Results (PDF)</a><p>
+<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1506568/AVSystem-Server-Posted-Results.pdf">AVSystem Server Results (PDF)</a>
+</td>
+    </tr>
+    </tbody>
 </table>
 
