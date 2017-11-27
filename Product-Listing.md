@@ -1,6 +1,6 @@
 ### The Product Listing page showcases products using OMA's LwM2M protocol from various companies who have participated in LwM2M TestFest events. Click the TestFest event below to read more about each company's product and how it's utilizing LwM2M.
 
-![OMA LwM2M Logo](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/blob/master/images/OMA129%20Lightweight%20M2M%20Logo_RGB_short%20small.jpg)
+![OMA LwM2M Logo](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/blob/master/images/OMA-129%20Lightweight%20M2M%20Logo_RGB_short%20small.jpg)
 
 * [Warsaw TestFest Product Listing - Nov 2017](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/wiki/Warsaw-TestFest-Product-Listing)
 
