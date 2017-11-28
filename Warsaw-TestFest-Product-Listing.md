@@ -92,6 +92,35 @@ Additionally, AVSystem has presented a LWM2M client library (C language) prepare
 <table>
   <thead>
     <tr>
+      <td><td rowspan="2"><img src="https://user-images.githubusercontent.com/8318213/33325871-654fe0ca-d44b-11e7-8a81-58b491e26e76.JPG"></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Cumulocity</td>
+      <td><a href="https://www.cumulocity.com/">https://www.cumulocity.com/</a></td>
+    </tr>
+    <tr>
+      <td>Developing IOT Solutions</td>
+      <td><a http://cumulocity.com/features/">http://cumulocity.com/features/</a>
+     </td>
+    </tr>
+    <tr>
+      <td>More Product Information:</td>
+      <td>Cumulocity is the leading independent Device and Application Management Internet of Things (IoT) Platform since 2010. Our Internet of Things Platform connects and manages your machines effortlessly, so you can focus on your business’s value-adding activities. Our IoT Platform allows you to prove your end-to-end business concept quickly with a handful of things and rapidly scale your deployment to over 20 global data centres as you connect with telco-grade reliability.
+</td>
+    </tr>
+    <tr>
+      <td>TestFest Results</td>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1510344/Warsaw_2017_Nov-Cumulocity-Server-Posted-Results.pdf">Cumulocity Server Results (PDF)</a><p>
+</td>
+    </tr>
+    </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
       <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/20732802/33196d58-b645-11e6-84d2-8331a3273915.png"></td>
     </tr>
   </thead>
