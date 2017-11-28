@@ -102,7 +102,7 @@ Additionally, AVSystem has presented a LWM2M client library (C language) prepare
     </tr>
     <tr>
       <td>Developing IOT Solutions</td>
-      <td><a http://cumulocity.com/features/">http://cumulocity.com/features/</a>
+      <td><a href="http://cumulocity.com/features/">http://cumulocity.com/features/</a>
      </td>
     </tr>
     <tr>
