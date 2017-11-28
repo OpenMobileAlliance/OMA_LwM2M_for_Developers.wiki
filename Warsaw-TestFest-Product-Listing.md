@@ -196,8 +196,8 @@ Additionally, AVSystem has presented a LWM2M client library (C language) prepare
     </tr>
     <tr>
       <td>TestFest Results</td>
-      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509411/INTEROP-Client-Posted-Results.pdf">IOTEROP Client Results (PDF)</a><p>
-<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509420/IoTerop-Server-Posted-Results.pdf">IOTEROP Server Results (PDF)</a></p>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509950/Warsaw-2017-Nov_INTEROP-Client-Posted-Results.pdf">IOTEROP Client Results (PDF)</a><p>
+<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509952/Warsaw-2017-Nov_IoTerop-Server-Posted-Results.pdf">IOTEROP Server Results (PDF)</a></p>
 </td>
     </tr>
     </tbody>
@@ -228,8 +228,8 @@ KONA S is now desiring to become "Global NO.1 Hidden Champion" of DM, Smart Home
     </tr>
     <tr>
       <td>TestFest Results</td>
-      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509472/KONAS-Client-Posted_Results.pdf">Konas Client Results (PDF)</a><p>
-<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509483/Konas_Server_Posted_Results.pdf">Konas Server Results (PDF)</a></p>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509956/Warsaw-2017-Nov_KONAS-Client-Posted_Results.pdf">Konas Client Results (PDF)</a><p>
+<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509957/Warsaw-2017-Nov_Konas_Server_Posted_Results.pdf">Konas Server Results (PDF)</a></p>
 </td>
     </tr>
 
@@ -258,8 +258,8 @@ KONA S is now desiring to become "Global NO.1 Hidden Champion" of DM, Smart Home
     </tr>
     <tr>
       <td>TestFest Results</td>
-      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509617/Smith_Micro_Client_Posted_Results.pdf">Smith Micro Client Results (PDF)</a></p>
-<p><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509630/Smith_Micro_Server-Posted_Results.pdf">Smith Micro Server Results (PDF)</a>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509963/Warsaw-2017-Nov_Smith_Micro_Client_Posted_Results.pdf">Smith Micro Client Results (PDF)</a></p>
+<p><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509965/Warsaw-2017-Nov_Smith_Micro_Server-Posted_Results.pdf">Smith Micro Server Results (PDF)</a>
 </td>
     </tr>
     </tbody>
@@ -287,8 +287,8 @@ KONA S is now desiring to become "Global NO.1 Hidden Champion" of DM, Smart Home
     </tr>
     <tr>
       <td>TestFest Results</td>
-      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509643/Telit.-Client_Posted_Results.pdf">Telit Client Results (PDF)</a></p>
-<p><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509656/Telit-Server-Posted_Results.pdf">Telit Server Results (PDF)</a>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509979/Warsaw-2017-Nov_Telit-Client_Posted_Results.pdf">Telit Client Results (PDF)</a></p>
+<p><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509976/Warsaw-2017-Nov_Telit-Server-Posted_Results.pdf">Telit Server Results (PDF)</a>
 </td>
     </tr>
     </tbody>
