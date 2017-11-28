@@ -203,3 +203,34 @@ Additionally, AVSystem has presented a LWM2M client library (C language) prepare
     </tbody>
 </table>
 
+<table>
+  <thead>
+    <tr>
+      <td><td rowspan="2"><img src="https://user-images.githubusercontent.com/8318213/33316062-8bf949e4-d42a-11e7-8c02-f697c29efdf3.JPG"></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Konas</td>
+      <td><a href="https://www.konas.co.kr/</a></td>
+    </tr>
+    <tr>
+      <td>Konas DM</td>
+      <td><a https://www.konas.co.kr/smart_dm/about</a></td>
+    </tr>
+    <tr>
+      <td>More Product Information:</td>
+      <td>KONA S is dedicated to develop a specialized DM(Device Management) solution for customers in needs.
+KONA DM has been integrating internationally standardized solutions to most smartphones manufactured by Samsung for more than 10 years. With a strong background in developing device management and a wide range of experiences,
+KONA S is now desiring to become "Global NO.1 Hidden Champion" of DM, Smart Home, and IoT Solutions
+</td>
+    </tr>
+    <tr>
+      <td>TestFest Results</td>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509472/KONAS-Client-Posted_Results.pdf">Konas Client Results (PDF)</a><p>
+<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509483/Konas_Server_Posted_Results.pdf">Konas Server Results (PDF)</a></p>
+</td>
+    </tr>
+    </tbody>
+</table>
+
