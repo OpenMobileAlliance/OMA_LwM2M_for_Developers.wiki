@@ -177,6 +177,35 @@ Additionally, AVSystem has presented a LWM2M client library (C language) prepare
 <table>
   <thead>
     <tr>
+      <td><td rowspan="2"><img src="https://user-images.githubusercontent.com/8318213/33322200-641506c8-d440-11e7-807c-252e93c92697.JPG"></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Friendly Technology</td>
+      <td><a href="http://www.friendly-tech.com">http://www.friendly-tech.com</a></td>
+    </tr>
+    <tr>
+      <td>Friendly's One-IoT™ Management Platform</td>
+      <td><a href="https://www.friendly-tech.com/products/internet-of-things-management-server">https://www.friendly-tech.com/products/internet-of-things-management-server</a></td>
+    </tr>
+    <tr>
+      <td>More Product Information</td>
+      <td>Friendly's One-IoT™ Management Platform enables remote management of any type of IoT device, including constrained devices via standard protocols, such as: LWM2M, OMA-DM, MQTT,TR-069 and other proprietary protocols.
+</td>
+    </tr>
+    <tr>
+      <td>TestFest Results</td>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509944/Warsaw-2017-Nov_Gemalto_Client_Posted_Results.pdf">Gemalto Client Results (PDF)</a><p>
+<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509940/Warsaw-2017-Nov_Gamalto-Server-Results-Posted.pdf">Gemalto Server Results (PDF)</a>
+</td>
+    </tr>
+    </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
       <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/20733021/5373426c-b646-11e6-9225-ffeee9470585.jpg"></td>
     </tr>
   </thead>
