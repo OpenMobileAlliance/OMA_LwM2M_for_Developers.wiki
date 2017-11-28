@@ -8,4 +8,4 @@ The last LwM2M TestFest took place in Warsaw, USA from 30th Oct through 3rd Nov 
 
 [Problem Reports](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/issues)
 
-[Warsaw TestFest Product Listing Page](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/wiki/Product-Listing)
+[Warsaw TestFest Product Listing Page](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/wiki/Warsaw-TestFest-Product-Listing)
