@@ -1,5 +1,5 @@
 ### LwM2M TestFest Event in Warsaw, Poland hosted by AVSystem
-### Oct 30 to No 02, 2017
+### Oct 30 to Nov 02, 2017
 
 ![OMA LwM2M Logo](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/blob/master/images/OMA-129%20Lightweight%20M2M%20Logo_RGB_short%20small.jpg)
 
@@ -196,7 +196,7 @@ Additionally, AVSystem has presented a LWM2M client library (C language) prepare
     </tr>
     <tr>
       <td>TestFest Results</td>
-      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509411/INTEROP-Client-Posted-Results.pdf">IOTEROP Client Results (PDF)</a></p>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509411/INTEROP-Client-Posted-Results.pdf">IOTEROP Client Results (PDF)</a><p>
 <a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509420/IoTerop-Server-Posted-Results.pdf">IOTEROP Server Results (PDF)</a></p>
 </td>
     </tr>
