@@ -26,7 +26,7 @@ Follow Altair on Twitter: <a href="https://twitter.com/AltairSemi">@AltairSemi</
     </tr>
     <tr>
       <td>TestFest Results</td>
-      <td><a href= "https://github.com/seanmcilroy29/Public-OMA-Documents/files/1506372/Altair_Semiconductor-Results_Posted.pdf">Altair Semiconductor Client Results (PDF)</a>
+      <td><a href= "https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509894/Warsaw-2017-Nov_Altair_Semiconductor-Results_Posted.pdf">Altair Semiconductor Client Results (PDF)</a>
 </td>
     </tr>
     </tbody>
@@ -54,7 +54,7 @@ Follow Altair on Twitter: <a href="https://twitter.com/AltairSemi">@AltairSemi</
     </tr>
     <tr>
       <td>TestFest Results</td>
-      <td><a href= "https://github.com/seanmcilroy29/Public-OMA-Documents/files/1505630/ARM-Warsaw-Results-Posted.pdf">ARM Server Results (PDF)</a>
+      <td><a href= "https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509889/Warsaw-2017-Nov-ARM-Posted_Results.pdf">ARM Server Results (PDF)</a>
 </td>
     </tr>
     </tbody>
@@ -82,8 +82,8 @@ Additionally, AVSystem has presented a LWM2M client library (C language) prepare
     </tr>
     <tr>
       <td>TestFest Results</td>
-      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1506566/AVSystems._Client_Posted_Results.pdf">AVSystem Client Results (PDF)</a><p>
-<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1506568/AVSystem-Server-Posted-Results.pdf">AVSystem Server Results (PDF)</a>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509899/Warsaw-2017-Nov_AVSystems._Client_Posted_Results.pdf">AVSystem Client Results (PDF)</a><p>
+<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509906/Warsaw-2017-Nov_AVSystem-Server-Posted-Results.pdf">AVSystem Server Results (PDF)</a>
 </td>
     </tr>
     </tbody>
@@ -282,7 +282,7 @@ KONA S is now desiring to become "Global NO.1 Hidden Champion" of DM, Smart Home
     </tr>
     <tr>
       <td>More Product Information:</td>
-      <td>The Telit IoT Platform allows you to connect, integrate and manage internet “things” with visibility, control, inter-operability and intelligent insight across the entire IoT value-chain. The IoT Portal uniquely delivers a single-vendor, single-portal management solution. Advanced services, resources and tools enable the application, administration, security, and management resources for data, device, connectivity and data plans.  Leveraging industry standards like TIA’s TR50 and OMA’s LWM2M, the platform enables easy integration with Telit Modules and other devices without the need for customization.
+      <td>The Telit IoT Platform allows you to connect, integrate and manage internet “things” with visibility, control, interoperability and intelligent insight across the entire IoT value-chain. The IoT Portal uniquely delivers a single-vendor, single-portal management solution. Advanced services, resources and tools enable the application, administration, security, and management resources for data, device, connectivity and data plans.  Leveraging industry standards like TIA’s TR50 and OMA’s LWM2M, the platform enables easy integration with Telit Modules and other devices without the need for customization.
 </td>
     </tr>
     <tr>
