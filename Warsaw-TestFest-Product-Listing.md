@@ -139,7 +139,7 @@ Additionally, AVSystem has presented a LWM2M client library (C language) prepare
     </tr>
     <tr>
       <td>TestFest Results</td>
-      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509935/Warsaw-2017-Nov_ETRI_Client_Posted_Results.pdf">ETRI Server Results (PDF)</a>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509935/Warsaw-2017-Nov_ETRI_Client_Posted_Results.pdf">ETRI Client Results (PDF)</a>
 </td>
     </tr>
     </tbody>
