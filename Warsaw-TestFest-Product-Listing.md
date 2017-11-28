@@ -287,8 +287,8 @@ KONA S is now desiring to become "Global NO.1 Hidden Champion" of DM, Smart Home
     </tr>
     <tr>
       <td>TestFest Results</td>
-      <td><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/1048341/Telit-Client-Results-Post.pdf">Telit Client Results (PDF)</a></p>
-<p><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/1048343/Telit-Server-Results-Post.pdf">Telit Server Results (PDF)</a>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509643/Telit.-Client_Posted_Results.pdf">Telit Client Results (PDF)</a></p>
+<p><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509656/Telit-Server-Posted_Results.pdf">Telit Server Results (PDF)</a>
 </td>
     </tr>
     </tbody>
