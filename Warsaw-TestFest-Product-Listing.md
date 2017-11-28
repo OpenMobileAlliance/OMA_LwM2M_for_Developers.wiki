@@ -126,7 +126,7 @@ Additionally, AVSystem has presented a LWM2M client library (C language) prepare
   <tbody>
     <tr>
       <td>ETRI</td>
-      <td><a href="https://etri.re.kr/eng/main/main.etri</a></td>
+      <td><a href="https://www.etri.re.kr/eng/main/main.etri</a></td>
     </tr>
     <tr>
       <td>Dynamic Digital Interaction</td>
