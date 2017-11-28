@@ -111,7 +111,7 @@ Additionally, AVSystem has presented a LWM2M client library (C language) prepare
     </tr>
     <tr>
       <td>TestFest Results</td>
-      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1506706/Ericsson_Server_Posted_Results.pdf">Ericsson Server Results (PDF)</a>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509921/Warsaw-2017-Nov_Ericsson_Server_Posted_Results.pdf">Ericsson Server Results (PDF)</a>
 </td>
     </tr>
     </tbody>
@@ -139,7 +139,7 @@ Additionally, AVSystem has presented a LWM2M client library (C language) prepare
     </tr>
     <tr>
       <td>TestFest Results</td>
-      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1506844/ETRI._Client_Posted_Results.pdf">ETRI Server Results (PDF)</a>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509935/Warsaw-2017-Nov_ETRI_Client_Posted_Results.pdf">ETRI Server Results (PDF)</a>
 </td>
     </tr>
     </tbody>
@@ -167,8 +167,8 @@ Additionally, AVSystem has presented a LWM2M client library (C language) prepare
     </tr>
     <tr>
       <td>TestFest Results</td>
-      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509339/Gemalto_Client_Posted_Results.pdf">Gemalto Client Results (PDF)</a><p>
-<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509384/Gamalto-Server-Results-Posted.pdf">Gemalto Server Results (PDF)</a>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509944/Warsaw-2017-Nov_Gemalto_Client_Posted_Results.pdf">Gemalto Client Results (PDF)</a><p>
+<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509940/Warsaw-2017-Nov_Gamalto-Server-Results-Posted.pdf">Gemalto Server Results (PDF)</a>
 </td>
     </tr>
     </tbody>
