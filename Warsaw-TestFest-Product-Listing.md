@@ -196,8 +196,8 @@ Additionally, AVSystem has presented a LWM2M client library (C language) prepare
     </tr>
     <tr>
       <td>TestFest Results</td>
-      <td><a href=" https://github.com/seanmcilroy29/Public-OMA-Documents/files/1510071/Warsaw_2017_Nov-Friendly_Technologies_Client_Posted_Results.pdf"> Friendly Technologies Client Results (PDF)</a><p>
-<a href=" https://github.com/seanmcilroy29/Public-OMA-Documents/files/1510074/Warsaw_2017_Nov-Friendly_Technologies_Server_Posted_Results.pdf"> Friendly Technologies Server Results (PDF)</a>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1510071/Warsaw_2017_Nov-Friendly_Technologies_Client_Posted_Results.pdf">Friendly Technologies Client Results (PDF)</a><p>
+<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1510074/Warsaw_2017_Nov-Friendly_Technologies_Server_Posted_Results.pdf">Friendly Technologies Server Results (PDF)</a>
 </td>
     </tr>
     </tbody>
