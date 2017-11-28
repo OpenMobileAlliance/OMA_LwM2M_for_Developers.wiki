@@ -194,12 +194,7 @@ Additionally, AVSystem has presented a LWM2M client library (C language) prepare
       <td>Friendly's One-IoT™ Management Platform enables remote management of any type of IoT device, including constrained devices via standard protocols, such as: LWM2M, OMA-DM, MQTT,TR-069 and other proprietary protocols.
 </td>
     </tr>
-    <tr>
-      <td>TestFest Results</td>
-      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509944/Warsaw-2017-Nov_Gemalto_Client_Posted_Results.pdf">Gemalto Client Results (PDF)</a><p>
-<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509940/Warsaw-2017-Nov_Gamalto-Server-Results-Posted.pdf">Gemalto Server Results (PDF)</a>
-</td>
-    </tr>
+
     </tbody>
 </table>
 
