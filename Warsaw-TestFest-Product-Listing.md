@@ -106,7 +106,7 @@ Additionally, AVSystem has presented a LWM2M client library (C language) prepare
     </tr>
     <tr>
       <td>More Product Information:</td>
-      <td>Ericsson Dynamic Digital Interaction(DDI) is a virtualized, horizontal, cross industry and open platform serving various Ericsson Industry & Society verticals for IoT business solutions. The Connected Device Manager (CDM) is a component of DDI, CDM is a device management system that features remote management of and service enablement on end-user devices. CDM implements real-time device detection, connectivity configuration, diagnostics, and software management throughout the lifecycle of any connected device. LWM2M protocol has been integrated with CDM to provide bootstrap, registration, firmware management and configuration management. 
+      <td>Ericsson Dynamic Digital Interaction(DDI) is a virtualized, horizontal, cross-industry and open platform serving various Ericsson Industry & Society verticals for IoT business solutions. The Connected Device Manager (CDM) is a component of DDI, CDM is a device management system that features remote management of and service enablement on end-user devices. CDM implements real-time device detection, connectivity configuration, diagnostics, and software management throughout the lifecycle of any connected device. LWM2M protocol has been integrated with CDM to provide bootstrap, registration, firmware management and configuration management. 
 </td>
     </tr>
     <tr>
@@ -145,3 +145,31 @@ Additionally, AVSystem has presented a LWM2M client library (C language) prepare
     </tbody>
 </table>
 
+<table>
+  <thead>
+    <tr>
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/26734368/93754762-4772-11e7-8ce6-0c24ba4377ab.jpg"></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>GEMALTO</td>
+      <td><a href="http://www.gemalto.com/">http://www.gemalto.com/</a></td>
+    </tr>
+    <tr>
+      <td>LwM2M IoT module</td>
+      <td><a href="http://www.gemalto.com/m2m/">http://www.gemalto.com/m2m/</a></td>
+    </tr>
+    <tr>
+      <td>More Product Information:</td>
+      <td>IoT Module enabling interoperable post-issuance customization and monitoring capabilities thanks to its state-of-the-art Lightweight M2M implementation
+</td>
+    </tr>
+    <tr>
+      <td>TestFest Results</td>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509339/Gemalto_Client_Posted_Results.pdf">Gemalto Client Results (PDF)</a><p>
+<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509384/Gamalto-Server-Results-Posted.pdf">Gemalto Server Results (PDF)</a>
+</td>
+    </tr>
+    </tbody>
+</table>
