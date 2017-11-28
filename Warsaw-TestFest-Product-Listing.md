@@ -236,3 +236,61 @@ KONA S is now desiring to become "Global NO.1 Hidden Champion" of DM, Smart Home
     </tbody>
 </table>
 
+<table>
+  <thead>
+    <tr>
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/26735368/9462a72e-4776-11e7-963b-5b7ca62453ba.png"></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Smith Micro Software</td>
+      <td><a href="http://www.smithmicro.com/">www.smithmicro.com</a></td>
+    </tr>
+    <tr>
+      <td>QuickLink IoT Services Platform</td>
+      <td><a href="http://www.smithmicro.com/iot-oem/products/quicklink-iot-services-platform/overview">http://www.smithmicro.com/iot-oem/products/quicklink-iot-services-platform/overview</a></td>
+    </tr>
+    <tr>
+      <td>More Product Information:</td>
+      <td>Based on the Open Mobile Alliance’s LightweightM2M (LwM2M) and OMA-DM device management standards, the QuickLink® IoT Services Platform delivers an extensible, efficient and full-featured solution that addresses the main challenges associated with IoT device management. QuickLink IoT is a standards-based, client-server solution that provides fault and diagnostics management, device provisioning, device configuration, carrier-certified compliance with DM standards, and robust firmware and software updates.
+</td>
+    </tr>
+    <tr>
+      <td>TestFest Results</td>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509617/Smith_Micro_Client_Posted_Results.pdf">Smith Micro Client Results (PDF)</a></p>
+<p><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509630/Smith_Micro_Server-Posted_Results.pdf">Smith Micro Server Results (PDF)</a>
+</td>
+    </tr>
+    </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/26735539/2d74779e-4777-11e7-851e-8b8223028889.png"></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Telit</td>
+      <td><a href="http://www.telit.com/">http://www.telit.com/</a></td>
+    </tr>
+    <tr>
+      <td>Telit IoT Platform and IoT Modules</td>
+      <td><a href="http://www.telit.com/">http://www.telit.com/</a></td>
+    </tr>
+    <tr>
+      <td>More Product Information:</td>
+      <td>The Telit IoT Platform allows you to connect, integrate and manage internet “things” with visibility, control, inter-operability and intelligent insight across the entire IoT value-chain. The IoT Portal uniquely delivers a single-vendor, single-portal management solution. Advanced services, resources and tools enable the application, administration, security, and management resources for data, device, connectivity and data plans.  Leveraging industry standards like TIA’s TR50 and OMA’s LWM2M, the platform enables easy integration with Telit Modules and other devices without the need for customization.
+</td>
+    </tr>
+    <tr>
+      <td>TestFest Results</td>
+      <td><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/1048341/Telit-Client-Results-Post.pdf">Telit Client Results (PDF)</a></p>
+<p><a href="https://github.com/Megan-OMA/Public-OMA-Documents/files/1048343/Telit-Server-Results-Post.pdf">Telit Server Results (PDF)</a>
+</td>
+    </tr>
+    </tbody>
+</table>
+
