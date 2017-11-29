@@ -279,7 +279,7 @@ Additionally, AVSystem has presented a LWM2M client library (C language) prepare
     <tr>
       <td>More Product Information:</td>
       <td>KONA S is dedicated to develop a specialized DM(Device Management) solution for customers in needs.
-KONA DM has been integrating internationally standardized solutions to most smart phones manufactured by Samsung for more than 10 years.
+KONA DM has been integrating internationally standardized solutions to most smartphones manufactured by Samsung for more than 10 years.
 With a strong background in developing device management and a wide range of experiences,
 KONA S is now desiring to become "Global NO.1 Hidden Champion" of DM, Smart Home, and IoT Solutions
 </td>
@@ -288,6 +288,35 @@ KONA S is now desiring to become "Global NO.1 Hidden Champion" of DM, Smart Home
       <td>TestFest Results</td>
       <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509956/Warsaw-2017-Nov_KONAS-Client-Posted_Results.pdf">Konas Client Results (PDF)</a><p>
 <a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509957/Warsaw-2017-Nov_Konas_Server_Posted_Results.pdf">Konas Server Results (PDF)</a></p>
+</td>
+    </tr>
+
+    </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <td><td rowspan="2"><img src="https://user-images.githubusercontent.com/8318213/33373960-13acd46a-d4fc-11e7-98ca-cd5ca52eac23.JPG""></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Nokia</td>
+      <td><a href="https://www.nokia.com/en_int">https://www.nokia.com/en_int</a></td>
+    </tr>
+    <tr>
+      <td>Nokia - IOT</td>
+      <td><a href="https://networks.nokia.com/innovation/iot">https://networks.nokia.com/innovation/iot</a></td>
+    </tr>
+    <tr>
+      <td>More Product Information:</td>
+      <td>The Internet of Things will lead the next industrial wave. The Nokia IMPACT IoT platform has been designed to seize the opportunities our connected world will bring. With IMPACT, service providers, enterprises and governments can capture more customers, develop new business models, and differentiate their competitive position in the market. IMPACT offers a secure, standards-based, simplified IoT platform on which to build and scale new IoT services.
+</td>
+    </tr>
+    <tr>
+      <td>TestFest Results</td>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1513726/Warsaw_2017_Nov_Nokia._Server_Posted_Results.pdf">Nokia Server Results (PDF)</a><p>
 </td>
     </tr>
 
