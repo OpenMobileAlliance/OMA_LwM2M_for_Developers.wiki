@@ -75,7 +75,8 @@ The LwM2M Community is formed by OMA or non-OMA members that have an interest in
 
 #### OMA LwM2M Events
 
-* Warsaw TestFest, Oct 17
+* Seoul TestFest, Jul 09 2018
+* [[Warsaw TestFest, Nov 17|2017 Nov TestFest Results]]
 * [[Pittsburgh TestFest, May 17|2017 May TestFest Results]]
 * [[Singapore TestFest, Oct 16|2016 October TestFest Results]]
 * [[Edinburgh Workshop, May 16|2016 May IoT Platform Training (Workshop)]]
