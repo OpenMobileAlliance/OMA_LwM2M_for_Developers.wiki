@@ -1,3 +1,6 @@
+**Next TestFest Meeting**
+   * [South Korea – Seoul 09 Jul – 12 Jul 2018](http://openmobilealliance.org/events/testfests)
+
 **OMA LwM2M Developer ToolKit** 
 
   * [[OMA Developer ToolKit|Home]]
