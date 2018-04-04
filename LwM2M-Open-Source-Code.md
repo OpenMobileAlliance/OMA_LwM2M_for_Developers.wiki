@@ -2,12 +2,12 @@
 This page contains references to source code for **OMA LwM2M Client/Server** implementations. 
 
 
-### OMA Code###
+### OMA Code
   * [**`OMA LwM2M DevKit` - Firefox add-on**](https://addons.mozilla.org/en-US/firefox/addon/oma-lwm2m-devkit/)
   * [**`OMA LwM2M DevKit` -GitHub**](https://github.com/OpenMobileAlliance/OMA-LWM2M-DevKit).
  
-###[Eclipse Code](http://www.eclipse.org/)###
-####Leshan - Java####
+### [Eclipse Code](http://www.eclipse.org/)
+#### Leshan - Java
   * [**`Leshan` Project**](http://projects.eclipse.org/projects/iot.leshan)
   * [**`Leshan` Developer Discussions**](https://dev.eclipse.org/mailman/listinfo/leshan-dev).
   * [**`Leshan` Code**](https://github.com/eclipse/leshan)
