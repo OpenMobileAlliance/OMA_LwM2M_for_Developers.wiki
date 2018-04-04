@@ -40,4 +40,4 @@
 * [[Dusseldorf TestFest, Jan 15|TestFest Dusseldorf 26th to 29th Jan 2015]]
 * [[Dusseldorf Workshop, Jan 15|Workshop Dusseldorf 28th Jan 2015]] 
 * [OMA SlideShare Account](http://www.slideshare.net/OpenMobileAlliance/presentations)
-* [Lightweight IoT Blog](http://openmobilealliance.hs-sites.com/blog)
+* [Lightweight IoT Blog](https://www.omaspecworks.org/category/blog/)
