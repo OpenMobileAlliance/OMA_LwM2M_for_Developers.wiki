@@ -53,7 +53,7 @@ The LwM2M Community is formed by OMA or non-OMA members that have an interest in
   * [Wakaama Project](https://github.com/eclipse/wakaama) that contains C source code for LwM2M Client/Server.
 
 * **Eclipse Sandbox - Leshan Server**
-  * [Leshan Server](http://leshan.eclipse.org/#/clients) is a test server used by LwM2M developers  to test their Client implementations.
+  * [Leshan Server](https://github.com/eclipse/leshan#test-server-sandbox) is a test server used by LwM2M developers  to test their Client implementations.
 
 * **LwM2M LabKit**
   * [[LabKit|LwM2M Lab Kit]] contains a list of platforms with sensors, IDE, libraries, that can be used with LwM2M.
