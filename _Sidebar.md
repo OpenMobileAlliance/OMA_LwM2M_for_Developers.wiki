@@ -20,7 +20,7 @@
 
 **LwM2M Tools Developed by the Community:**
   * [[Open Source Code|LwM2M Open Source Code]]
-  * [Sandbox](http://leshan.eclipse.org/#/clients)
+  * [Sandbox](https://github.com/eclipse/leshan#test-server-sandbox)
   * [[LabKit|LwM2M Lab Kit]]
   * [[Demo|LwM2M Demo]]
   * [LwM2M Test Server](http://selftest.iot.nokia.com)
