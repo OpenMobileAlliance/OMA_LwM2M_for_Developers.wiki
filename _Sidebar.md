@@ -41,3 +41,6 @@
 * [[Dusseldorf Workshop, Jan 15|Workshop Dusseldorf 28th Jan 2015]] 
 * [OMA SlideShare Account](http://www.slideshare.net/OpenMobileAlliance/presentations)
 * [Lightweight IoT Blog](https://www.omaspecworks.org/category/blog/)
+
+**LwM2M Support**
+*[Lwm2M Seminars](http://www.iotecc.com)
