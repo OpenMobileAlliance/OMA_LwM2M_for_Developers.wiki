@@ -31,7 +31,7 @@
 
 
 **LwM2M Support**
-* [Lwm2M Seminars](http://www.iotecc.com)
+* [LwM2M Seminars](http://www.iotecc.com)
 
 **OMA LwM2M Events**
 * [[Warsaw TestFest, Nov 17|2017 Nov TestFest Results]]
