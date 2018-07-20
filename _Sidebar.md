@@ -43,4 +43,4 @@
 * [Lightweight IoT Blog](https://www.omaspecworks.org/category/blog/)
 
 **LwM2M Support**
-*[Lwm2M Seminars](http://www.iotecc.com)
+* [Lwm2M Seminars](http://www.iotecc.com)
