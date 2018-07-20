@@ -29,6 +29,10 @@
   * Azure IoT Hub 
   * ARM mbed IDE 
 
+
+**LwM2M Support**
+* [Lwm2M Seminars](http://www.iotecc.com)
+
 **OMA LwM2M Events**
 * [[Warsaw TestFest, Nov 17|2017 Nov TestFest Results]]
 * [[Pittsburgh TestFest, May 17|2017 May TestFest Results]]
@@ -41,6 +45,3 @@
 * [[Dusseldorf Workshop, Jan 15|Workshop Dusseldorf 28th Jan 2015]] 
 * [OMA SlideShare Account](http://www.slideshare.net/OpenMobileAlliance/presentations)
 * [Lightweight IoT Blog](https://www.omaspecworks.org/category/blog/)
-
-**LwM2M Support**
-* [Lwm2M Seminars](http://www.iotecc.com)
