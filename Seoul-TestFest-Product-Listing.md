@@ -189,8 +189,8 @@ In many IoT projects, sensors and devices are often deployed remotely or have li
     </tr>
     <tr>
       <td>TestFest Results</td>
-      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/2267168/Seoul-2018-Jul-Hancom-Client_Results_Posted.pdf">Hancom Client Results (PDF)</a><p>
-<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/2267169/Seoul-2018-Jul-Hancom-Server_Results_Posted.pdf">Hancom Server Results (PDF)</a>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/2267300/Seoul-2018-Jul-III-Client_Results_Posted.pdf">Institute for Information IndustryClient Results (PDF)</a><p>
+<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/2267301/Seoul-2018-Jul-III-Server_Results_Posted.pdf">Institute for Information Industry Server Results (PDF)</a>
 </td>
     </tr>
     </tbody>
