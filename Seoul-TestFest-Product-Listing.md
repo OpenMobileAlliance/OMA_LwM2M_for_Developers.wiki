@@ -273,3 +273,32 @@ KONA S is now desiring to become "Global NO.1 Hidden Champion" of DM, Smart Home
     </tr>
     </tbody>
 </table>
+
+<table>
+  <thead>
+    <tr>
+      <td><td rowspan="2"><img src="https://user-images.githubusercontent.com/8318213/33373960-13acd46a-d4fc-11e7-98ca-cd5ca52eac23.JPG""></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Nokia</td>
+      <td><a href="https://www.nokia.com/en_int">https://www.nokia.com/en_int</a></td>
+    </tr>
+    <tr>
+      <td>Nokia - IOT</td>
+      <td><a href="https://networks.nokia.com/innovation/iot">https://networks.nokia.com/innovation/iot</a></td>
+    </tr>
+    <tr>
+      <td>More Product Information:</td>
+      <td>The Internet of Things will lead the next industrial wave. The Nokia IMPACT IoT platform has been designed to seize the opportunities our connected world will bring. With IMPACT, service providers, enterprises and governments can capture more customers, develop new business models, and differentiate their competitive position in the market. IMPACT offers a secure, standards-based, simplified IoT platform on which to build and scale new IoT services.
+</td>
+    </tr>
+    <tr>
+      <td>TestFest Results</td>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/2267529/Seoul-2018-Jul-Nokia-Servewr_Results_Posted.pdf">Nokia Server Results (PDF)</a><p>
+</td>
+    </tr>
+
+    </tbody>
+</table>
