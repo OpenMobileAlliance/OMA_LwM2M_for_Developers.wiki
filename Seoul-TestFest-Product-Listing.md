@@ -205,7 +205,7 @@ In many IoT projects, sensors and devices are often deployed remotely or have li
   <tbody>
     <tr>
       <td>IoTerop</td>
-      <td><a href="http:// www.ioterop.com"> www.ioterop.com</a></td>
+      <td><a href="http://www.ioterop.com">www.ioterop.com</a></td>
     </tr>
       <td><a href="www.ioterop.com/iowa">Product Web page</a></td>
       <td>IoTerop provides a commercial OMA Lightweight M2M stack including built-in security and IPSO Smart Objects data model, codename IOWA. IOWA is a World Wide Reference and state-of-the-art LwM2M/IPSO implementation, kept up-to-date with standard evolutions. IOWA is adaptable to any operating system and particularly well designed for IoT resource constrained devices. IOWA is perfectly operable over any network topologies including LPWA (LTE-M, NB-IoT, LoRaWAN).
@@ -214,6 +214,38 @@ In many IoT projects, sensors and devices are often deployed remotely or have li
     <tr>
       <td>TestFest Results</td>
       <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/2267346/Seoul-2018-Jul-IOTerop-Client_Results_Posted.pdf">IOTEROP Client Results (PDF)</a><p>
+</td>
+    </tr>
+    </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <td><td rowspan="2"><img src="https://user-images.githubusercontent.com/8318213/33316125-bbca0118-d42a-11e7-9ad2-19b242728c2d.JPG""></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Kona S</td>
+      <td><a href="https://www.konas.co.kr/">https://www.konas.co.kr/</a></td>
+    </tr>
+    <tr>
+      <td>Kona S DM</td>
+      <td><a href="https://www.konas.co.kr/smart_dm/about">https://www.konas.co.kr/smart_dm/about</a></td>
+    </tr>
+    <tr>
+      <td>More Product Information:</td>
+      <td>KONA S is dedicated to develop a specialized DM(Device Management) solution for customers in needs.
+KONA DM has been integrating internationally standardized solutions to most smartphones manufactured by Samsung for more than 10 years.
+With a strong background in developing device management and a wide range of experiences,
+KONA S is now desiring to become "Global NO.1 Hidden Champion" of DM, Smart Home, and IoT Solutions
+</td>
+    </tr>
+    <tr>
+      <td>TestFest Results</td>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/2267400/Seoul-2018-Jul-Konas-Client_Results_Posted.pdf">Konas Client Results (PDF)</a><p>
+<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/2267399/Seoul-2018-Jul-Konas-Server_Results_Posted.pdf">Konas Server Results (PDF)</a>
 </td>
     </tr>
     </tbody>
