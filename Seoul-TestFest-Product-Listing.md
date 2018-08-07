@@ -111,3 +111,32 @@ AVSystem’s Coiote IoT portfolio is complemented by Anjay LwM2M SDK, an open-so
     </tr>
     </tbody>
 </table>
+
+<table>
+  <thead>
+    <tr>
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/26734368/93754762-4772-11e7-8ce6-0c24ba4377ab.jpg"></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>GEMALTO</td>
+      <td><a href="http://www.gemalto.com/">http://www.gemalto.com/</a></td>
+    </tr>
+    <tr>
+      <td>LwM2M IoT module</td>
+      <td><a href="http://www.gemalto.com/m2m/">http://www.gemalto.com/m2m/</a></td>
+    </tr>
+    <tr>
+      <td>More Product Information:</td>
+      <td>IoT Module enabling interoperable post-issuance customization and monitoring capabilities thanks to its state-of-the-art Lightweight M2M implementation
+</td>
+    </tr>
+    <tr>
+      <td>TestFest Results</td>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509944/Warsaw-2017-Nov_Gemalto_Client_Posted_Results.pdf">Gemalto Client Results (PDF)</a><p>
+<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/2267087/Seoul-2018-Jul-Gemalto-Client_Results_Posted.pdf">Gemalto Server Results (PDF)</a>
+</td>
+    </tr>
+    </tbody>
+</table>
