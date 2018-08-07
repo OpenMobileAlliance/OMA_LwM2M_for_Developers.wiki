@@ -131,12 +131,7 @@ Additionally, AVSystem has presented a LWM2M client library (C language) prepare
     </tr>
     <tr>
       <td>Dynamic Digital Interaction</td>
-      <td><a href="https://www.ericsson.com/ourportfolio/products/dynamic-digital-interaction?nav=fgb_101_148">www.ericsson.com/ourportfolio/products/dynamic-digital-interaction</a></td>
-    </tr>
-    <tr>
-      <td>More Product Information:</td>
-      <td>Ericsson Dynamic Digital Interaction(DDI) is a virtualized, horizontal, cross-industry and open platform serving various Ericsson Industry & Society verticals for IoT business solutions. The Connected Device Manager (CDM) is a component of DDI, CDM is a device management system that features remote management of and service enablement on end-user devices. CDM implements real-time device detection, connectivity configuration, diagnostics, and software management throughout the lifecycle of any connected device. LWM2M protocol has been integrated with CDM to provide bootstrap, registration, firmware management and configuration management. 
-</td>
+      <td><a href="https://www.ericsson.com/en/internet-of-things">www.ericsson.com/en/internet-of-things</a></td>
     </tr>
     <tr>
       <td>TestFest Results</td>
