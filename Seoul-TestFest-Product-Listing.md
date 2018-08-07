@@ -268,7 +268,7 @@ KONA S is now desiring to become "Global NO.1 Hidden Champion" of DM, Smart Home
     </tr>
     <tr>
       <td>TestFest Results</td>
-      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/2267400/Seoul-2018-Jul-Konas-Client_Results_Posted.pdf">Kookmin University Server Results (PDF)</a><p>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/2267515/Seoul-2018-Jul-Kookmin.University-Server_Results_Posted.pdf">Kookmin University Server Results (PDF)</a><p>
 </td>
     </tr>
     </tbody>
