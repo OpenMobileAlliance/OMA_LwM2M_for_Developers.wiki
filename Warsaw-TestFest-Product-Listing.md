@@ -8,7 +8,7 @@
 <table>
   <thead>
     <tr>
-      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/21239189/a44917a4-c2ba-11e6-837c-8fdf455c9c48.png"></td>
+      <td><td rowspan="2"><img src="https://github.com/seanmcilroy29/Public-OMA-Documents/blob/master/Ahnlab.PNG"></td>
     </tr>
   </thead>
   <tbody>
