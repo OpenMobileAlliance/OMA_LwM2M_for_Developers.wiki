@@ -213,8 +213,7 @@ In many IoT projects, sensors and devices are often deployed remotely or have li
     </tr>
     <tr>
       <td>TestFest Results</td>
-      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509950/Warsaw-2017-Nov_INTEROP-Client-Posted-Results.pdf">IOTEROP Client Results (PDF)</a><p>
-<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509952/Warsaw-2017-Nov_IoTerop-Server-Posted-Results.pdf">IOTEROP Server Results (PDF)</a></p>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/2267346/Seoul-2018-Jul-IOTerop-Client_Results_Posted.pdf">IOTEROP Client Results (PDF)</a><p>
 </td>
     </tr>
     </tbody>
