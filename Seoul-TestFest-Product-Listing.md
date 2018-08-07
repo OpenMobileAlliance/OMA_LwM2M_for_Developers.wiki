@@ -92,3 +92,31 @@ AVSystem’s Coiote IoT portfolio is complemented by Anjay LwM2M SDK, an open-so
     </tr>
     </tbody>
 </table>
+
+<table>
+  <thead>
+    <tr>
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/20732802/33196d58-b645-11e6-84d2-8331a3273915.png"></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Ericsson</td>
+      <td><a href="https://www.ericsson.com/">www.ericsson.com</a></td>
+    </tr>
+    <tr>
+      <td>Dynamic Digital Interaction</td>
+      <td><a href="https://www.ericsson.com/ourportfolio/products/dynamic-digital-interaction?nav=fgb_101_148">www.ericsson.com/ourportfolio/products/dynamic-digital-interaction</a></td>
+    </tr>
+    <tr>
+      <td>More Product Information:</td>
+      <td>Ericsson Dynamic Digital Interaction(DDI) is a virtualized, horizontal, cross-industry and open platform serving various Ericsson Industry & Society verticals for IoT business solutions. The Connected Device Manager (CDM) is a component of DDI, CDM is a device management system that features remote management of and service enablement on end-user devices. CDM implements real-time device detection, connectivity configuration, diagnostics, and software management throughout the lifecycle of any connected device. LWM2M protocol has been integrated with CDM to provide bootstrap, registration, firmware management and configuration management. 
+</td>
+    </tr>
+    <tr>
+      <td>TestFest Results</td>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509921/Warsaw-2017-Nov_Ericsson_Server_Posted_Results.pdf">Ericsson Server Results (PDF)</a>
+</td>
+    </tr>
+    </tbody>
+</table>
