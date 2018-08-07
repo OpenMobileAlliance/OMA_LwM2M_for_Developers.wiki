@@ -29,7 +29,7 @@ AhnLab has firmly established its market position and manages sales partners in 
     </tr>
     <tr>
       <td>TestFest Results</td>
-      <td><a href= "https://github.com/seanmcilroy29/Public-OMA-Documents/blob/master/Seoul-2018-Jul-Ahnlab-Results_Posted.pdf">Ahnlab Client Results (PDF)</a>
+      <td><a href= "https://github.com/seanmcilroy29/Public-OMA-Documents/raw/master/Seoul-2018-Jul-Ahnlab-Results_Posted.pdf">Ahnlab Client Results (PDF)</a>
 </td>
     </tr>
     </tbody>
