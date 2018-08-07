@@ -228,15 +228,15 @@ In many IoT projects, sensors and devices are often deployed remotely or have li
   <tbody>
     <tr>
       <td>Kona S</td>
-      <td><a href="https://www.konas.co.kr/">https://www.konas.co.kr/</a></td>
+      <td><a href="https://www.konas.co.kr/">www.konas.co.kr</a></td>
     </tr>
     <tr>
-      <td>Kona S DM</td>
+      <td>KonaS DM</td>
       <td><a href="https://www.konas.co.kr/smart_dm/about">https://www.konas.co.kr/smart_dm/about</a></td>
     </tr>
     <tr>
-      <td>More Product Information:</td>
-      <td>KONA S is dedicated to develop a specialized DM(Device Management) solution for customers in needs.
+      <td>Product Information:</td>
+      <td>KONAS is dedicated to develop a specialized DM(Device Management) solution for customers in needs.
 KONA DM has been integrating internationally standardized solutions to most smartphones manufactured by Samsung for more than 10 years.
 With a strong background in developing device management and a wide range of experiences,
 KONA S is now desiring to become "Global NO.1 Hidden Champion" of DM, Smart Home, and IoT Solutions
@@ -246,6 +246,29 @@ KONA S is now desiring to become "Global NO.1 Hidden Champion" of DM, Smart Home
       <td>TestFest Results</td>
       <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/2267400/Seoul-2018-Jul-Konas-Client_Results_Posted.pdf">Konas Client Results (PDF)</a><p>
 <a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/2267399/Seoul-2018-Jul-Konas-Server_Results_Posted.pdf">Konas Server Results (PDF)</a>
+</td>
+    </tr>
+    </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <td><td rowspan="2"><img src="https://user-images.githubusercontent.com/8318213/43793373-470fb5ec-9a73-11e8-9cd9-745130a49aba.PNG""></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Kookmin University</td>
+      <td><a href="http://scrc.kookmin.ac.kr/">http://scrc.kookmin.ac.kr/</a></td>
+    </tr>
+    <tr>
+      <td>Members of Research Center:</td>
+      <td><a href="http://scrc.kookmin.ac.kr/?page_id=34">Research Centre Details</a></td>
+    </tr>
+    <tr>
+      <td>TestFest Results</td>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/2267400/Seoul-2018-Jul-Konas-Client_Results_Posted.pdf">Kookmin University Server Results (PDF)</a><p>
 </td>
     </tr>
     </tbody>
