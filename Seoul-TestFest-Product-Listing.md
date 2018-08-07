@@ -160,7 +160,7 @@ We provide customers with global cutting-edge embedded solutions and aim to help
     <tr>
       <td>More Product Information:</td>
       <td>NeoIDM is based on the International Standard, LwM2M, which is designed to be easily applied to heterogeneous, low-end sensors, gateways and servers, so it can be applied to a range of IoT scenarios.
-In many IoT projects, sensors and devices are often deployed remotely or have limited power and resource processing. In addition, it is often the case that only certain protocols are connected or there is a limit to scalability. NeoIDM meets the requirement of these IoT projects. www.neoidm.com
+In many IoT projects, sensors and devices are often deployed remotely or have limited power and resource processing. In addition, it is often the case that only certain protocols are connected or there is a limit to scalability. NeoIDM meets the requirement of these IoT projects. <a href="https://www.neoidm.com">www.neoidm.com</a>
 </td>
     </tr>
     <tr>
