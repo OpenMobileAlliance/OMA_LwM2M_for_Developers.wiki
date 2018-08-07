@@ -144,30 +144,6 @@ AVSystem’s Coiote IoT portfolio is complemented by Anjay LwM2M SDK, an open-so
 <table>
   <thead>
     <tr>
-      <td><td rowspan="2"><img src="https://user-images.githubusercontent.com/8318213/43789104-11eeed26-9a67-11e8-83e6-b307f68196d4.PNG"></td>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Institute for Information Industry (III)</td>
-      <td><a href="https://www.iii.org.tw">www.iii.org.tw</a></td>
-    </tr>
-    <tr>
-      <td>Company Information</td>
-      <td>Founded in 1979, the Institute for Information Industry (III) conducts leading-edge technology research and development in 5G, AI, IoT, Cloud and Information Security. The Edge Intelligence PaaS (EI-PaaS), an Industrial IoT cloud platform being developed by III, provides operational insight from edge to cloud. EI-PaaS facilitates easy and secure connections, massive IoT data collection, real-time visualization, and analytic capabilities with machine learning.  Device Management, a key function provided by EI PaaS, supports various protocols including OMA DM, TR69, and LwM2M.</td>
-    </tr>
-    <tr>
-      <td>TestFest Results</td>
-      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/2267168/Seoul-2018-Jul-Hancom-Client_Results_Posted.pdf">Hancom Client Results (PDF)</a><p>
-<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/2267169/Seoul-2018-Jul-Hancom-Server_Results_Posted.pdf">Hancom Server Results (PDF)</a>
-</td>
-    </tr>
-    </tbody>
-</table>
-
-<table>
-  <thead>
-    <tr>
       <td><td rowspan="2"><img src="https://user-images.githubusercontent.com/8318213/43787318-9cfd0c90-9a62-11e8-95b3-557deb795dd4.PNG"></td>
     </tr>
   </thead>
@@ -186,6 +162,30 @@ We provide customers with global cutting-edge embedded solutions and aim to help
       <td>NeoIDM is based on the International Standard, LwM2M, which is designed to be easily applied to heterogeneous, low-end sensors, gateways and servers, so it can be applied to a range of IoT scenarios.
 In many IoT projects, sensors and devices are often deployed remotely or have limited power and resource processing. In addition, it is often the case that only certain protocols are connected or there is a limit to scalability. NeoIDM meets the requirement of these IoT projects. <a href="https://www.neoidm.com">www.neoidm.com</a>
 </td>
+    </tr>
+    <tr>
+      <td>TestFest Results</td>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/2267168/Seoul-2018-Jul-Hancom-Client_Results_Posted.pdf">Hancom Client Results (PDF)</a><p>
+<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/2267169/Seoul-2018-Jul-Hancom-Server_Results_Posted.pdf">Hancom Server Results (PDF)</a>
+</td>
+    </tr>
+    </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <td><td rowspan="2"><img src="https://user-images.githubusercontent.com/8318213/43789104-11eeed26-9a67-11e8-83e6-b307f68196d4.PNG"></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Institute for Information Industry (III)</td>
+      <td><a href="https://www.iii.org.tw">www.iii.org.tw</a></td>
+    </tr>
+    <tr>
+      <td>Company Information</td>
+      <td>Founded in 1979, the Institute for Information Industry (III) conducts leading-edge technology research and development in 5G, AI, IoT, Cloud and Information Security. The Edge Intelligence PaaS (EI-PaaS), an Industrial IoT cloud platform being developed by III, provides operational insight from edge to cloud. EI-PaaS facilitates easy and secure connections, massive IoT data collection, real-time visualization, and analytic capabilities with machine learning.  Device Management, a key function provided by EI PaaS, supports various protocols including OMA DM, TR69, and LwM2M.</td>
     </tr>
     <tr>
       <td>TestFest Results</td>
