@@ -195,3 +195,27 @@ In many IoT projects, sensors and devices are often deployed remotely or have li
     </tr>
     </tbody>
 </table>
+
+<table>
+  <thead>
+    <tr>
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/20733021/5373426c-b646-11e6-9225-ffeee9470585.jpg"></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>IoTerop</td>
+      <td><a href="http:// www.ioterop.com"> www.ioterop.com</a></td>
+    </tr>
+      <td><a href="www.ioterop.com/iowa">Product Web page</a></td>
+      <td>IoTerop provides a commercial OMA Lightweight M2M stack including built-in security and IPSO Smart Objects data model, codename IOWA. IOWA is a World Wide Reference and state-of-the-art LwM2M/IPSO implementation, kept up-to-date with standard evolutions. IOWA is adaptable to any operating system and particularly well designed for IoT resource constrained devices. IOWA is perfectly operable over any network topologies including LPWA (LTE-M, NB-IoT, LoRaWAN).
+</td>
+    </tr>
+    <tr>
+      <td>TestFest Results</td>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509950/Warsaw-2017-Nov_INTEROP-Client-Posted-Results.pdf">IOTEROP Client Results (PDF)</a><p>
+<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/1509952/Warsaw-2017-Nov_IoTerop-Server-Posted-Results.pdf">IOTEROP Server Results (PDF)</a></p>
+</td>
+    </tr>
+    </tbody>
+</table>
