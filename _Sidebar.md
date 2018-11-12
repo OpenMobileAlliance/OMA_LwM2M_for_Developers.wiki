@@ -1,5 +1,5 @@
 **Next TestFest Meeting**
-   * [USA – Austin (Texas) 08 Oct – 12 Oct 2018](http://openmobilealliance.org/events/testfests)
+   * [Portugal – Porto 01 - 05 Apr 2019](http://openmobilealliance.org/events/testfests)
 
 **OMA LwM2M Developer ToolKit** 
 
