@@ -8,6 +8,7 @@
   * [Chat on Slack](https://lwm2m.slack.com/)
 
 **LwM2M Tools Developed by OMA:**
+  * [OMNA LwM2M Registry (GitHub)](https://github.com/OpenMobileAlliance/lwm2m-registry)
   * [LwM2M Whitepaper](http://cdn2.hubspot.net/hub/183757/file-610591431-pdf/docs/OMA_Whitepaper_Lightweight_M2M_3-14%5b5%5d.pdf)
   * [LwM2M Specifications](http://www.openmobilealliance.org/release/LightweightM2M/)
   * [Technical Summary](#tools-created-by-oma)
