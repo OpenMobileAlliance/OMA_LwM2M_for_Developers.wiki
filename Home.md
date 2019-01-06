@@ -29,6 +29,9 @@ The ToolKit defines a set of developers' tools. Some of these tools are created 
 * **OMA LwM2M Issues in GitHub**
   * The [[Bugs/Issues|Issues in GitHub]] tab in this repository is used by the industry to submit bugs against OMA LwM2M specifications.
 
+* **OMNA LwM2M Registry in GitHub**
+  * The registration of OMA LwM2M Objects and Resources now is in GitHub, [OMNA LwM2M Registry](https://github.com/OpenMobileAlliance/lwm2m-registry). You can use the LwM2M Editor to start the registration process by submitting an [Issue](https://github.com/OpenMobileAlliance/lwm2m-registry/issues) with your registration.
+
 * **Data Model**
   * OMA owns a register called OMNA, which is used to [register LwM2M Objects & Resources](http://www.openmobilealliance.org/wp/OMNA/LwM2M/LwM2MRegistry.html) created by OMA, other Standards Development Organizations (SDO), e.g. IPSO Alliance or private companies and individuals. OMNA provides an unique identifier for each of these Objects and Resources.
 
