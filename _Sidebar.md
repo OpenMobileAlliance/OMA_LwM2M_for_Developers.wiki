@@ -1,5 +1,5 @@
 **Next TestFest Meeting**
-   * [Portugal – Porto 01 - 05 Apr 2019](http://openmobilealliance.org/events/testfests)
+   * [Portugal – Porto 01 - 05 Apr 2019](https://www.omaspecworks.org/events/testfests/event/porto/)
 
 **OMA LwM2M Developer ToolKit** 
 
