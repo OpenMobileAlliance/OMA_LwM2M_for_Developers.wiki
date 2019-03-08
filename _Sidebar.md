@@ -1,5 +1,5 @@
 **Next TestFest Meeting**
-   * [Portugal – Porto 01 - 05 Apr 2019](https://www.omaspecworks.org/events/testfests/event/porto/)
+   * [Seoul, South Korea – 2019](https://www.omaspecworks.org/events/testfests/)
 
 **OMA LwM2M Developer ToolKit** 
 
