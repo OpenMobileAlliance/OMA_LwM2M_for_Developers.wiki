@@ -5,7 +5,7 @@
 
   * [[OMA Developer ToolKit|Home]]
 
-  * [Chat on Slack](https://lwm2m.slack.com/)
+  * [[Chat on Slack | (Slack_Channel]]
 
 **LwM2M Tools Developed by OMA:**
   * [OMNA LwM2M Registry (GitHub)](https://github.com/OpenMobileAlliance/lwm2m-registry)
