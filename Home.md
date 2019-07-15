@@ -13,13 +13,13 @@ The ToolKit defines a set of developers' tools. Some of these tools are created 
 #### Tools created by OMA
 
 * **OMA LWM2M Protocol**
-  * [OMA LightweightM2M Whitepaper](http://cdn2.hubspot.net/hub/183757/file-610591431-pdf/docs/OMA_Whitepaper_Lightweight_M2M_3-14%5b5%5d.pdf) is an introduction to OMA LightweightM2M protocol.  
+  * [OMA LightweightM2M Introduction v1.1](http://openmobilealliance.org/release/LightweightM2M/Lightweight_Machine_to_Machine-v1_1-OMASpecworks.pdf) is an introduction to OMA LightweightM2M protocol.  
   * [OMA LwM2M v1.0 Specifications](http://www.openmobilealliance.org/release/LightweightM2M/), list of technical documents describing the LwM2M protocol.
 
 * **LwM2M Technical Summary**
   * OMA LwM2M Technical Summary allows end-users to quickly gain a technical overview of LwM2M. 
     * [PNG](http://www.openmobilealliance.org/wp/Images/Technical_Summary_lwm2m.png)
-      * 3 MB, zoom in to see details e.g. by clicking on diagram (if display issues try clearing browser cache)
+      * 3 MB, zoom in to see details e.g. by clicking on the diagram (if display issues try clearing browser cache)
     * [Interactive PDF](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/blob/master/images/admin/Technical_Summary_lwm2m.pdf) 
       * 2.4 MB, save PDF file (e.g. to local disk) and open with PDF viewer that supports interactive PDF files e.g. latest Adobe Acrobat Reader. Uses Flash file format.
 
