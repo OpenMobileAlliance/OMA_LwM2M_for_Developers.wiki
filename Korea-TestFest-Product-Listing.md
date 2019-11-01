@@ -99,7 +99,6 @@ AVSystem’s Coiote IoT portfolio is complemented by Anjay LwM2M SDK, an open-so
     </tbody>
 </table>
 
-
 <table>
   <thead>
     <tr>
@@ -125,6 +124,5 @@ AVSystem’s Coiote IoT portfolio is complemented by Anjay LwM2M SDK, an open-so
       <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/2267529/Seoul-2018-Jul-Nokia-Servewr_Results_Posted.pdf">Nokia Server Results (PDF)</a><p>
 </td>
     </tr>
-
     </tbody>
 </table>
