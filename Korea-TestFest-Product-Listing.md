@@ -65,7 +65,7 @@ AVSystem’s Coiote IoT portfolio is complemented by Anjay LwM2M SDK, an open-so
     </tr>
     <tr>
       <td>Company Information</td>
-      <td>Founded in 1979, the Institute for Information Industry (III) conducts leading-edge technology research and development in 5G, AI, IoT, Cloud and Information Security. The Edge Intelligence PaaS (EI-PaaS), an Industrial IoT cloud platform being developed by III, provides operational insight from edge to cloud. EI-PaaS facilitates easy and secure connections, massive IoT data collection, real-time visualization, and analytic capabilities with machine learning.  Device Management, a key function provided by EI PaaS, supports various protocols including OMA DM, TR69, and LwM2M.</td>
+      <td>Founded in 1979, the Institute for Information Industry (III) conducts leading-edge technology research and development in 5G, AI, IoT, Cloud and Information Security. The Edge Intelligence PaaS (EI-PaaS), an Industrial IoT cloud platform being developed by III, provides operational insight from edge to cloud. EI-PaaS facilitates easy and secure connections, massive IoT data collection, real-time visualization, and analytic capabilities with machine learning.  Device Management, a key function provided by EI PaaS, supports various protocols including OMA-DM, TR69, and LwM2M.</td>
     </tr>
     <tr>
       <td>TestFest Results</td>
