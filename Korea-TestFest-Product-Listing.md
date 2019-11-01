@@ -99,6 +99,7 @@ AVSystem’s Coiote IoT portfolio is complemented by Anjay LwM2M SDK, an open-so
     </tbody>
 </table>
 
+
 <table>
   <thead>
     <tr>
