@@ -7,6 +7,8 @@ The last LwM2M TestFest took place in Seoul, Korea from 07th - 11th Oct  2019. T
 
 [Download Korea TestFest - V1.0 Results (PDF)](https://github.com/seanmcilroy29/Public-OMA-Documents/files/3804580/Korea_Oct_2019_v1_0_All_Test_Results.pdf)
 
+[Download Korea TestFest - V1.1 Results (PDF)](https://github.com/seanmcilroy29/Public-OMA-Documents/files/3804584/Korea_Oct_2019_v1_1_All_Test_Results.pdf)
+
 [Problem Reports](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/issues)
 
 [Korea TestFest Product Listing Page](to be uploaded)
