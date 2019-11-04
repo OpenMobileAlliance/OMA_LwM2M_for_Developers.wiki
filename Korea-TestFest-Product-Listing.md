@@ -44,6 +44,18 @@ AVSystem’s Coiote IoT portfolio is complemented by Anjay LwM2M SDK, an open-so
       <td>Ericsson</td>
       <td><a href="https://www.ericsson.com/en/internet-of-things">www.ericsson.com/en/internet-of-things</a></td>
     </tr>
+     <tr>
+      <td><a "www.ericsson.com/en/portfolio/digital-services/cloud-core/cloud-unified-data-management-and-policy/core-network-exposure/composition-engine">Product Web Page</td>
+      <td>Composition Engine
+Grow and evolve your Value Added Services business
+
+Create innovative new services and share key assets to open new revenue streams with Ericsson Composition Engine, part of the Ericsson Service Enablement suite.
+
+The Ericsson Composition Engine is an open, versatile and future proof service exposure and application platform enabling service providers to expose network and business assets enabling totally new revenue streams and business models as well as easily create and combine new and existing Value Added Services.
+
+The Composition Engine can be used for various use cases in the same deployment.
+</td>
+    </tr>
     <tr>
       <td>TestFest Results</td>
       <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/2267037/Seoul-2018-Jul-Ericsson-Server_Results_Posted.pdf">Ericsson Server Results (PDF)</a>
@@ -61,11 +73,11 @@ AVSystem’s Coiote IoT portfolio is complemented by Anjay LwM2M SDK, an open-so
   <tbody>
     <tr>
       <td>Institute for Information Industry (III)</td>
-      <td><a href="https://www.iii.org.tw">www.iii.org.tw</a></td>
+      <td><a href="https://www.iii.org.tw">Product Web page</a></td>
     </tr>
     <tr>
-      <td>Company Information</td>
-      <td>Founded in 1979, the Institute for Information Industry (III) conducts leading-edge technology research and development in 5G, AI, IoT, Cloud and Information Security. The Edge Intelligence PaaS (EI-PaaS), an Industrial IoT cloud platform being developed by III, provides operational insight from edge to cloud. EI-PaaS facilitates easy and secure connections, massive IoT data collection, real-time visualization, and analytic capabilities with machine learning.  Device Management, a key function provided by EI PaaS, supports various protocols including OMA-DM, TR69, and LwM2M.</td>
+      <td><a href="https://www.iii.org.tw">Product Web page</a></td>
+      <td>Founded in 1979, Institute for Information Industry (III) conducts leading-edge technology research and development in 5G, AI, IoT, Cloud and Information Security. The Edge Intelligence PaaS (EI-PaaS), an Industrial IoT cloud platform being developed by III, provides operational insight from edge to cloud. EI-PaaS facilitates easy and secure connections, massive IoT data collection, real-time visualization, and analytic capabilities with machine learning.  Device Management, a key function provided by EI PaaS, supports various protocols including OMA-DM, TR69, and LwM2M.</td>
     </tr>
     <tr>
       <td>TestFest Results</td>
