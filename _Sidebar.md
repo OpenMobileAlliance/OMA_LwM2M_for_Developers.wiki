@@ -1,5 +1,5 @@
 **Next TestFest Meeting**
-   * [Seoul, South Korea – 2019](https://www.omaspecworks.org/events/testfests/)
+   * [Registration will open soon , Montpellier - France Apr 20](https://www.omaspecworks.org/events/testfests/)
 
 **OMA LwM2M Developer ToolKit** 
 
