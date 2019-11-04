@@ -42,7 +42,7 @@ AVSystem’s Coiote IoT portfolio is complemented by Anjay LwM2M SDK, an open-so
   <tbody>
     <tr>
       <td>Ericsson</td>
-      <td><a href="https://www.ericsson.com/en/internet-of-things">www.ericsson.com/en/internet-of-things</a></td>
+      <td><a href="https://www.ericsson.com">www.ericsson.com/en/internet-of-things</a></td>
     </tr>
      <tr>
       <td><a "www.ericsson.com/en/portfolio/digital-services/cloud-core/cloud-unified-data-management-and-policy/core-network-exposure/composition-engine">Product Web Page</td>
