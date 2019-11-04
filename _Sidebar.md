@@ -1,5 +1,5 @@
 **Next TestFest Meeting**
-   * [Registration will open soon , Montpellier - France Apr 20](https://www.omaspecworks.org/events/testfests/)
+   * [Montpellier - France Apr 20](https://www.omaspecworks.org/events/testfests/)
 
 **OMA LwM2M Developer ToolKit** 
 
