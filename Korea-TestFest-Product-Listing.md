@@ -27,7 +27,12 @@ AVSystem’s Coiote IoT portfolio is complemented by Anjay LwM2M SDK, an open-so
     </tr>
     <tr>
       <td>TestFest Results</td>
-      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/2266933/Seoul-2018-Jul-AVSystems-Server_Results_Posted.pdf">AVSystem Server Results (PDF)</a>
+      <td>
+<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/3819457/AVSystem.-.1.0.Server.Results.pdf">TF Seoul, Korea Oct 19 - AVSystem 1.0 Server Results(PDF)</a><p>
+<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/3819462/AVSystem.1.1.Server.ALL.Results.pdf">TF Seoul, Korea Oct 19 - AVSystem - 1.1 Server Results(PDF)</a><p>
+<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/3819602/AVSystem.v1.0.Client.pdf">TF Seoul, Korea Oct 19 - AVSystem - 1.0 Client Results</a><p>
+<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/3819623/AVSystem.v1.1.Client.pdf">TF Seoul, Korea Oct 19 - AVSystem - 1.1 Client Results</a>
+
 </td>
     </tr>
     </tbody>
@@ -58,7 +63,7 @@ The Composition Engine can be used for various use cases in the same deployment.
     </tr>
     <tr>
       <td>TestFest Results</td>
-      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/2267037/Seoul-2018-Jul-Ericsson-Server_Results_Posted.pdf">Ericsson Server Results (PDF)</a>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/3819463/Ericsson.v1.1.Server.Results.pdf">TF Seoul Korea Oct 19 - Ericsson v1.1 Server Results (PDF)</a>
 </td>
     </tr>
     </tbody>
@@ -81,8 +86,10 @@ The Composition Engine can be used for various use cases in the same deployment.
     </tr>
     <tr>
       <td>TestFest Results</td>
-      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/2267300/Seoul-2018-Jul-III-Client_Results_Posted.pdf">Institute for Information IndustryClient Results (PDF)</a><p>
-<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/2267301/Seoul-2018-Jul-III-Server_Results_Posted.pdf">Institute for Information Industry Server Results (PDF)</a>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/3819248/iii.-.1.0.Client.pdf">TF Seoul Korea 19 - Institute for Information Industry v1.0 Client Results (PDF)</a><p>
+<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/3819252/iii.-.1.1.Client.pdf">TF Seoul Korea 19 - Institute for Information Industry v1.1 Client Results (PDF)</a><p>
+<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/3819464/III.v1.1.Server.Results.pdf">TF Seoul Korea 19 - Institute for Information Industry v1.1 Server Results (PDF)</a>
+
 </td>
     </tr>
     </tbody>
@@ -105,7 +112,8 @@ The Composition Engine can be used for various use cases in the same deployment.
     </tr>
     <tr>
       <td>TestFest Results</td>
-      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/2267346/Seoul-2018-Jul-IOTerop-Client_Results_Posted.pdf">IOTEROP Client Results (PDF)</a><p>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/3819260/IoTerop.v1.1.Client.pdf">TF Seoul Korea Oct 19 - IOTEROP Client v1.1 Results (PDF)</a><p>
+      <a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/3819466/IoTerop.v1.1.Server.Results.pdf">TF Seoul Korea Oct 19 - IOTEROP Server v1.1 Results (PDF)</a>
 </td>
     </tr>
     </tbody>
@@ -133,7 +141,7 @@ The Composition Engine can be used for various use cases in the same deployment.
     </tr>
     <tr>
       <td>TestFest Results</td>
-      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/2267529/Seoul-2018-Jul-Nokia-Servewr_Results_Posted.pdf">Nokia Server Results (PDF)</a><p>
+      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/3819467/Nokia.v1.1.Server.Results.pdf">TF Seoul Korea Oct 19 - Nokia Server v1.1 Results (PDF)</a><p>
 </td>
     </tr>
     </tbody>
