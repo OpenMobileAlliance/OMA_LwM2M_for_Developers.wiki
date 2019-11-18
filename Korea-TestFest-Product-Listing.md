@@ -64,7 +64,7 @@ AVSystem’s Coiote IoT portfolio is complemented by Anjay LwM2M SDK, an open-so
     <tr>
       <td>TestFest Results</td>
       <td>
-<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/3819457/AVSystem.-.1.0.Server.Results.pdf">TF Seoul, Korea Oct 19 - AVSystem 1.0 Server Results</a>
+<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/3819457/AVSystem.-.1.0.Server.Results.pdf">TF Seoul, Korea Oct 19 - AVSystem 1.0 Server Results</a><p>
 
 <a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/3819462/AVSystem.1.1.Server.ALL.Results.pdf">TF Seoul, Korea Oct 19 - AVSystem - 1.1 Server Results</a>
 
