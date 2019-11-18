@@ -12,7 +12,7 @@
   <tbody>
     <tr>
       <td>Altair Semiconductor</td>
-      <td><a href="http://www.avsystem.com/">www.avsystem.com</a></td>
+      <td><a href="https://altair-semi.com/">www.altair-semi.com</a></td>
     </tr>
     <tr>
       <td>Coiote IoT Device Management</td>
