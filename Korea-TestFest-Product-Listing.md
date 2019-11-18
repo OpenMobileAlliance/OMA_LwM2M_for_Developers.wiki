@@ -6,7 +6,7 @@
 <table>
   <thead>
     <tr>
-      <td><td rowspan="2"><img src="https://user-images.githubusercontent.com/8318213/69044613-1ad09d80-09ed-11ea-85fd-86ddab1cfab2.jpg"></td>
+      <td><td rowspan="2"><img src="https://user-images.githubusercontent.com/8318213/69052679-8885c500-09ff-11ea-9331-2345b95bddc2.jpg"></td>
     </tr>
   </thead>
   <tbody>
