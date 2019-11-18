@@ -20,7 +20,7 @@
     </tr>
     <tr>
       <td>LinkedIn</td>
-      <td>[LinkedIn](https://www.linkedin.com/company/altair-semiconductor)</td>
+      <td><a href="https://www.linkedin.com/company/altair-semiconductor">www.linkedin.com</a></td>
     </tr>
     <tr>
       <td>More Product Information:</td>
