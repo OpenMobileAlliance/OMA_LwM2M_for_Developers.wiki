@@ -6,14 +6,10 @@
 <table>
   <thead>
     <tr>
-      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/20930801/ae10d594-bb83-11e6-969d-34dbe69887fe.jpg"></td>
+      <td><td rowspan="2"><img src="https://user-images.githubusercontent.com/8318213/68391269-1db2cf00-015f-11ea-9688-5b2a827bd3ca.PNG"></td>
     </tr>
   </thead>
   <tbody>
-    <tr>
-      <td>AVSystem</td>
-      <td><a href="http://www.avsystem.com/">www.avsystem.com</a></td>
-    </tr>
     <tr>
       <td>Altair Semiconductor</td>
       <td><a href=" https://altair-semi.com/</a>
