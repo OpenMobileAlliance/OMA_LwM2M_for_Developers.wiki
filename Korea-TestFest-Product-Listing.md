@@ -6,37 +6,6 @@
 <table>
   <thead>
     <tr>
-      <td><td rowspan="2"><img src="hhttps://user-images.githubusercontent.com/8318213/68391269-1db2cf00-015f-11ea-9688-5b2a827bd3ca.PNG"></td>
-    </tr>
-</thead>
-  <tbody>
-    <tr>
-      <td>Altair Semiconductor</td>
-      <td><a href="hhttps://altair-semi.com/">https://altair-semi.com/</a></td>
-    </tr>
-    <tr>
-      <td>Altair Semiconductor</td>
-      <td><a href="https://altair-semi.com/products/alt1250/</a></td>
-    </tr>
-    <tr>
-      <td>More Product Information:</td>
-      <td>ALT1250: CAT-M & NB-IoT - Lowest Power, Smallest, Most Secured and Highly Integrated Chipset
-We’ve all had a time when we wish we had a remote connection. Businesses profit with global shipment tracking, utility providers streamline with remote meters, retailers predict trends with secure inventory management, and families reunite with their pet who took an independent stroll.
-Instant connectivity to a low-power NB-IoT or CAT-M network without the headache of continuous charging, is something we all need.
-Designed for cellular IoT applications from the ground up, the ALT1250 is engineered for devices which prioritize battery life and small size. This full solution, 5G ready, dual-mode CAT-M & NB-IoT chipset is built to evolve along with the IoT service and cellular network. Built-in security features ensure a reliable IoT service throughout your device’s lifetime. 
-</td>
-    <tr>
-      <td>TestFest Results</td>
-      <td>
-<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/3819708/Altair.Semiconductors.V1.1.-.Client.pdf">TF Seoul Korea Oct 19 - Altair Semiconductors - 1.1 Client Results</a>
-</td>
-    </tr>
-    </tbody>
-</table>
-
-<table>
-  <thead>
-    <tr>
       <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/20930801/ae10d594-bb83-11e6-969d-34dbe69887fe.jpg"></td>
     </tr>
   </thead>
