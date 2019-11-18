@@ -6,19 +6,23 @@
 <table>
   <thead>
     <tr>
-      <td><td rowspan="2"><img src="https://user-images.githubusercontent.com/8318213/68391269-1db2cf00-015f-11ea-9688-5b2a827bd3ca.PNG"></td>
+      <td><td rowspan="2"><img src="https://cloud.githubusercontent.com/assets/10964397/20930801/ae10d594-bb83-11e6-969d-34dbe69887fe.jpg"></td>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>Altair Semiconductor</td>
-      <td><a href=" https://altair-semi.com/</a>
+      <td>AVSystem</td>
+      <td><a href="http://www.avsystem.com/">www.avsystem.com</a></td>
+    </tr>
+    <tr>
+      <td>Coiote IoT Device Management</td>
+      <td><a href=" https://www.avsystem.com/products/coiote-iot-dm">avsystem.com/products/coiote-iot-dm</a>
     </tr>
     <tr>
       <td>More Product Information:</td>
-      <td>Altair Semiconductor, a Sony Group Company, is a leading provider of Cellular IoT chipsets. The company's flagship ALT1250 is the smallest and most highly integrated LTE CAT-M & NB-IoT chipset, featuring ultra-low power consumption, hardware-based security, and a carrier-grade integrated SIM (iUICC), all 5G ready.
-Altair partners with leading global vendors, including G+D (Giesecke+Devrient), HERE Technologies, Murata, Sierra Wireless and WNC, to provide low-power and cost-efficient modules for a range of industrial and consumer IoT applications such as trackers, smart meters, wearables, and vehicle telematics. Altair's chipsets have been commercially deployed on the world's most advanced LTE networks, including AT&T, China Mobile, KDDI, Softbank, Verizon, and Vodafone.
-For more information, visit www.altair-semi.com. Follow Altair on Twitter: @AltairSemi and LinkedIn: [Altair-Semiconductor](https://www.linkedin.com/company/altair-semiconductor)
+      <td>Coiote IoT Device Management offers complex device management features and telemetry data handling using the LwM2M device management protocol. The product allows for automatic detection of new devices and enables, among others: remote configuration, monitoring, user management, FOTA/SOTA upgrades, provisioning devices (with the option to group them to enable easy mass task execution).
+Apart from flexible workflow mechanisms, user-friendly GUI and REST API, Coiote IoT Device Management offers the ability to be integrated with other platforms and systems, such as the Coiote IoT Data Orchestration platform. 
+AVSystem’s Coiote IoT portfolio is complemented by Anjay LwM2M SDK, an open-source solution for enabling Lightweight M2M on any kind of device. Find out more at www.anjay.io.  
 </td>
     </tr>
     <tr>
@@ -26,6 +30,11 @@ For more information, visit www.altair-semi.com. Follow Altair on Twitter: @Alta
       <td>
 <a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/3819457/AVSystem.-.1.0.Server.Results.pdf">TF Seoul, Korea Oct 19 - AVSystem 1.0 Server Results</a>
 
+<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/3819462/AVSystem.1.1.Server.ALL.Results.pdf">TF Seoul, Korea Oct 19 - AVSystem - 1.1 Server Results</a>
+
+<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/3819602/AVSystem.v1.0.Client.pdf">TF Seoul, Korea Oct 19 - AVSystem - 1.0 Client Results</a><p>
+
+<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/3819623/AVSystem.v1.1.Client.pdf">TF Seoul, Korea Oct 19 - AVSystem - 1.1 Client Results</a>
 </td>
     </tr>
     </tbody>
