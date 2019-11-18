@@ -11,7 +11,7 @@
   </thead>
   <tbody>
     <tr>
-      <td>AVSystem</td>
+      <td>Altair Semiconductor</td>
       <td><a href="http://www.avsystem.com/">www.avsystem.com</a></td>
     </tr>
     <tr>
