@@ -15,8 +15,8 @@
       <td><a href="https://altair-semi.com/">www.altair-semi.com</a></td>
     </tr>
     <tr>
-      <td>Coiote IoT Device Management</td>
-      <td><a href=" https://www.avsystem.com/products/coiote-iot-dm">avsystem.com/products/coiote-iot-dm</a>
+      <td>Follow Altair Twitter:</td>
+      <td><a @AltairSemi</a>
     </tr>
     <tr>
       <td>More Product Information:</td>
