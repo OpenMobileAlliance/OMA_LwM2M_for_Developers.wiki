@@ -16,7 +16,11 @@
     </tr>
     <tr>
       <td>Follow Altair Twitter:</td>
-      <td><a @AltairSemi</a>
+      <td>@AltairSemi</td>
+    </tr>
+    <tr>
+      <td>LinkedIn</td>
+      <td>[LinkedIn](https://www.linkedin.com/company/altair-semiconductor)</td>
     </tr>
     <tr>
       <td>More Product Information:</td>
