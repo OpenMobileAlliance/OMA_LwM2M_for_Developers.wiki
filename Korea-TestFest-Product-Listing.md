@@ -25,6 +25,7 @@
     <tr>
       <td>More Product Information:</td>
       <td>Altair Semiconductor, a Sony Group Company, is a leading provider of Cellular IoT chipsets. The company's flagship ALT1250 is the smallest and most highly integrated LTE CAT-M & NB-IoT chipset, featuring ultra-low power consumption, hardware-based security, and a carrier-grade integrated SIM (iUICC), all 5G ready.
+
 Altair partners with leading global vendors, including G+D (Giesecke+Devrient), HERE Technologies, Murata, Sierra Wireless and WNC, to provide low-power and cost-efficient modules for a range of industrial and consumer IoT applications such as trackers, smart meters, wearables, and vehicle telematics. Altair's chipsets have been commercially deployed on the world's most advanced LTE networks, including AT&T, China Mobile, KDDI, Softbank, Verizon, and Vodafone.
  
 </td>
@@ -32,7 +33,7 @@ Altair partners with leading global vendors, including G+D (Giesecke+Devrient), 
     <tr>
       <td>TestFest Results</td>
       <td>
-<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/3819623/AVSystem.v1.1.Client.pdf">TF Seoul, Korea Oct 19 - AVSystem - 1.1 Client Results</a>
+<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/3819708/Altair.Semiconductors.V1.1.-.Client.pdf">TF Seoul, Korea Oct 19 - AVSystem - 1.1 Client Results</a>
 </td>
     </tr>
     </tbody>
