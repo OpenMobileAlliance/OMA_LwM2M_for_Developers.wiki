@@ -156,6 +156,7 @@ The Composition Engine can be used for various use cases in the same deployment.
     <tr>
       <td>TestFest Results</td>
       <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/3819260/IoTerop.v1.1.Client.pdf">TF Seoul Korea Oct 19 - IOTEROP Client v1.1 Results (PDF)</a><p>
+
       <a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/3819466/IoTerop.v1.1.Server.Results.pdf">TF Seoul Korea Oct 19 - IOTEROP Server v1.1 Results (PDF)</a>
 </td>
     </tr>
