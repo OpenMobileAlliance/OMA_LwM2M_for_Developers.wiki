@@ -116,10 +116,10 @@ The Composition Engine can be used for various use cases in the same deployment.
   <tbody>
     <tr>
       <td>Institute for Information Industry (III)</td>
-      <td><a href="https://www.iii.org.tw">Product Web page</a></td>
+      <td><a href="http://web-lwm2m.iii-cflab.com/">Product Web page</a></td>
     </tr>
     <tr>
-      <td><a href="https://www.iii.org.tw">Product Web page</a></td>
+      <td><a href="https://www.iii.org.tw">III Device Management Solution</a></td>
       <td>Founded in 1979, Institute for Information Industry (III) conducts leading-edge technology research and development in 5G, AI, IoT, Cloud and Information Security. The Edge Intelligence PaaS (EI-PaaS), an Industrial IoT cloud platform being developed by III, provides operational insight from edge to cloud. EI-PaaS facilitates easy and secure connections, massive IoT data collection, real-time visualization, and analytic capabilities with machine learning.  Device Management, a key function provided by EI PaaS, supports various protocols including OMA-DM, TR69, and LwM2M.</td>
     </tr>
     <tr>
