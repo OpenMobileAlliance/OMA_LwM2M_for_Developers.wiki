@@ -124,7 +124,8 @@ The Composition Engine can be used for various use cases in the same deployment.
     </tr>
     <tr>
       <td>TestFest Results</td>
-      <td><a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/3819248/iii.-.1.0.Client.pdf">TF Seoul Korea 19 - Institute for Information Industry v1.0 Client Results (PDF)</a>
+      <td>
+<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/3819248/iii.-.1.0.Client.pdf">TF Seoul Korea 19 - Institute for Information Industry v1.0 Client Results (PDF)</a>
 
 <a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/3868775/iii.v1.0.Server.Results.pdf">TF Seoul Korea 19 - Institute for Information Industry v1.0 Server Results (PDF)</a>
 
