@@ -2,6 +2,8 @@
 
 ![OMA LwM2M Logo](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/blob/master/images/OMA-129%20Lightweight%20M2M%20Logo_RGB_short%20small.jpg)
 
+* [Korea TestFest Product Listing - Oct 2019](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/wiki/Korea-TestFest-Product-Listing)
+
 * [Korea TestFest Product Listing - Jul 2018](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/wiki/Seoul-TestFest-Product-Listing)
 
 * [Warsaw TestFest Product Listing - Nov 2017](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/wiki/Warsaw-TestFest-Product-Listing)
