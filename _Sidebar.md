@@ -1,5 +1,5 @@
 **Next TestFest Meeting**
-   * [Virtual TestFest Apr 20 - 24](https://www.omaspecworks.org/events/testfests/)
+   * [[Virtual TestFest Apr 20 - 24 | 2020-Apr-Virtual-TestFest]]
 
 **OMA LwM2M Developer ToolKit** 
 
