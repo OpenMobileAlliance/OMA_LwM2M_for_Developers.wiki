@@ -1,7 +1,7 @@
 ## Virtual TestFest (VTF)
  * It replaces Montpelier TestFest in April from 20th - 24th.
  * Each team will test remotely from the comfort of their office/lab or home.
- * Virtual TestFest will take place same week as before: April 20 - 24.
+ * Virtual TestFest will take place the same week as before: April 20 - 24.
 
 ### Virtual Test Environment
  
@@ -19,11 +19,11 @@ Your Client or Server needs to be assigned a Public IP Address:
 
 ![image](https://user-images.githubusercontent.com/3258579/76352531-6bd20d80-62cc-11ea-9754-d78057cfd84a.png)
 
-* See it for your self:https://www.worldtimebuddy.com/
+* See it for yourself:https://www.worldtimebuddy.com/
 
 ### TestFest Flow
-* OMA staff will agree the Test Sessions (date/time) in advance with each team.
-* All the necessary tools to collaborate during the Test Session will be provided and tested a week prior the event.
+* OMA staff will agree on the Test Sessions (date/time) in advance with each team.
+* All the necessary tools to collaborate during the Test Session will be provided and tested a week prior to the event.
 
 
 ![image](https://user-images.githubusercontent.com/3258579/76353952-d97f3900-62ce-11ea-9238-7bc9ee6e52c7.png)
