@@ -1,5 +1,5 @@
 ## Virtual TestFest (VTF)
- * This VTF replaces the Montpelier TestFest in April from 20th - 24th.
+ * This VTF replaces the planned Montpelier TestFest: April 20th - 24th.
  * Each participating team will test remotely from the comfort of their office/lab or home.
  * The VFT will take place during the same week as the Montpelier TestFest: April 20 - 24.
 
