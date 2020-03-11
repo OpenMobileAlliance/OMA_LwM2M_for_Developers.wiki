@@ -14,17 +14,16 @@ Your Client or Server needs to be assigned a Public IP Address:
 ## What you need to know
 
 ### Possible Testing Times
-* The schedule of the test sessions will depend on the geographical location of the participating teams
-* See below for possible time-slots during testing:
+* The schedule of the test sessions will depend on the geographical location of each participating team.
+* See below for the suggested time-slots during testing:
 
 ![image](https://user-images.githubusercontent.com/3258579/76352531-6bd20d80-62cc-11ea-9754-d78057cfd84a.png)
 
 * See it for yourself: https://www.worldtimebuddy.com/
 
 ### TestFest Flow
-* OMA staff will agree on the Test Sessions (date/time) in advance with each team.
-* The collaborating tools for the VTF  Sessions will be tested and made available a week before the VTF commencing.
-
+* OMA staff will agree on the VTF Sessions (date/time) in advance with each participating team.
+* The collaborating tools for the VTF Sessions will be tested and made available a week before the VTF commencing.
 
 ![image](https://user-images.githubusercontent.com/3258579/76353952-d97f3900-62ce-11ea-9238-7bc9ee6e52c7.png)
 
