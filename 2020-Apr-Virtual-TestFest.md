@@ -8,8 +8,7 @@
 ![image](https://user-images.githubusercontent.com/3258579/76355632-e05b7b00-62d1-11ea-960c-6201d93cf619.png)
 
 Your Client or Server needs to be assigned a Public IP Address:
-* Every participating team will need to provide their own SIM card or public IP address.
-  * A SIM card from your local Operator will provide a public IP address for your LwM2M Client Device
+* Client Participants - A SIM card from your local Operator will provide a public IP address for your LwM2M Client.
 
 ## What you need to know
 
