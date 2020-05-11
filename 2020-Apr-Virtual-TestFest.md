@@ -27,5 +27,4 @@ Your Client or Server needs to be assigned a Public IP Address:
 
 ![image](https://user-images.githubusercontent.com/3258579/76353952-d97f3900-62ce-11ea-9238-7bc9ee6e52c7.png)
 
-## Just Register here!!
-* [Virtual TestFest Registration](https://www.eventbrite.com/e/oma-testfest-montpellier-registration-88692310087)
+
