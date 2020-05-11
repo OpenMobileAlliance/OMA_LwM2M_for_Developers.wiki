@@ -35,6 +35,7 @@
 * [LwM2M Seminars](http://www.iotecc.com)
 
 **OMA LwM2M Events**
+* [[Virtual TestFest, Apr 20|2020 Apr Virtual TestFest Results]]
 * [[Korea TestFest, Oct 19|2019 Oct TestFest Results]]
 * [[Korea TestFest, Jul 18|2018 Jul TestFest Results]]
 * [[Warsaw TestFest, Nov 17|2017 Nov TestFest Results]]
