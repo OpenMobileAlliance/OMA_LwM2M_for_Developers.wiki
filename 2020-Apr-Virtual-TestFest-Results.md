@@ -8,4 +8,4 @@ The last LwM2M TestFest was conducted virtually between, 20th - 24th Apr 2020.
 
 [Problem Reports](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/issues)
 
-[Korea TestFest Product Listing Page](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/wiki/Virtual-TestFest-Product-Listing)
+[Vitual TestFest Product Listing Page](https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/wiki/Virtual-TestFest-Product-Listing)
