@@ -1,4 +1,4 @@
-This page contains references to open source code for **LwM2M Client, LwM2M Server, and LwM2M Bootstrap-Server** implementations. 
+This page contains references to **LwM2M Client**, **LwM2M Server**, and **LwM2M Bootstrap-Server** implementations. 
 
 ### Eclipse Leshan
 
@@ -20,17 +20,19 @@ An example of how to run a **Wakaama** on the **Mbed OS** can be found at [**Wak
 
 ### AVSystem Anjay
 
-The library offers a C-based implementation of the LwM2M Client. 
+The Anjay library offers a C-based implementation of the LwM2M Client. 
 
   * [**Anjay LwM2M Library Code**](https://anjay.io)
   * [**Anjay Documentation**](https://AVSystem.github.io/Anjay-doc)
 
-### Arm Mbed Cloud Client
+### Arm Mbed
 
-The Arm Mbed Cloud Client library offers an implementation of the LwM2M Client in C. 
+The Arm Mbed Cloud Client library offers an open source implementation of the LwM2M Client in C. 
 
   * [**Mbed Cloud Client**](https://github.com/ARMmbed/mbed-cloud-client/tree/master/mbed-client/mbed-client-c)
   * [**Mbed Cloud Client Example**](https://github.com/ARMmbed/mbed-cloud-client-example)
+
+The server-side software, [**Pelion**](https://www.pelion.com/), is commerical software. 
 
 ### Zephyr LwM2M Client
 
@@ -38,3 +40,8 @@ Zephyr project contains a C-based implementation of the LwM2M Client.
 
   * [**Zephyr LwM2M Client**](https://docs.zephyrproject.org/latest/samples/net/lwm2m_client/README.html)
 
+### [IoTerop IOWA]
+
+IOWA offers a C-based SDK for a LwM2M Client. Please note: Neither the SDK nor the samples are open source software but commercial software.
+
+  * [**SDK**](https://github.com/IOTEROP/IOWA)
