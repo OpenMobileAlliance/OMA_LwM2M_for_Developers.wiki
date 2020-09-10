@@ -16,7 +16,7 @@ The Eclipse Wakaama project offers an open source LwM2M Client in C.
   * [**Wakaama Developer Discussions**](https://dev.eclipse.org/mailman/listinfo/wakaama-dev)
   * [**Wakaama Code**](https://github.com/eclipse/wakaama)
 
-An example of how to run a **Wakaama** on the **Mbed OS** can be found at [**Wakaama-MBED - GitHub**](https://github.com/jvermillard/Wakaama-mbed). For guidance on how to run **Wakaama** on the **RIOT OS** see [**Wakaama-RIOT**]](https://www.riot-os.org/api/group__pkg__wakaama.html).
+An example of how to run a **Wakaama** on the **Mbed OS** can be found at [**Wakaama-MBED - GitHub**](https://github.com/jvermillard/Wakaama-mbed). For guidance on how to run **Wakaama** on the **RIOT OS** see [**Wakaama-RIOT**](https://www.riot-os.org/api/group__pkg__wakaama.html).
 
 ### [AVSystem Anjay]
 
