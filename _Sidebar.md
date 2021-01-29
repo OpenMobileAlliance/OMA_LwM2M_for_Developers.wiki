@@ -1,5 +1,5 @@
 **Next TestFest Meeting**
-   * [[Virtual TestFest 22 March | 02 Apr-Virtual-TestFest]]
+   * [[2021 March Virtual TestFest]]
 
 **OMA LwM2M Developer ToolKit** 
 
