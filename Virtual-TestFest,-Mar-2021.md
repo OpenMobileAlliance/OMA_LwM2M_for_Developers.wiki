@@ -15,5 +15,5 @@ OMA will host it's 2nd LwM2M Virtual TestFest between, 22nd Mar - 02nd Apr 2021.
 Click [_here_](https://www.eventbrite.com/e/2nd-oma-virtual-testfest-registration-138810934241) to register for the Virtual TestFest (VTF)
 
 ## TestFest Results
-- Virtual TestFest will be posted here after the VTF closes
+- Virtual TestFest results will be posted here 09th Apr 2021.
 - VTF Product listing pages will be listed here on the completion of the VTF.
