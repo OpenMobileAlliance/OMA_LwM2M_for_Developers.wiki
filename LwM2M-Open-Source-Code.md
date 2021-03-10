@@ -40,7 +40,13 @@ Zephyr project contains a C-based implementation of the LwM2M Client.
 
   * [**Zephyr LwM2M Client**](https://docs.zephyrproject.org/latest/samples/net/lwm2m_client/README.html)
 
-### [IoTerop IOWA]
+### RIOT OS Wakaama LwM2M Client Support
+
+The RIOT OS integrates the Wakaama based C-based implementation of the LwM2M Client.
+
+  * [**RIOT OS Wakaama LwM2M Client Support**](https://github.com/RIOT-OS/RIOT/tree/master/examples/wakaama)
+
+### IoTerop IOWA
 
 IOWA offers a C-based SDK for a LwM2M Client. Please note: Neither the SDK nor the samples are open source software but commercial software.
 
