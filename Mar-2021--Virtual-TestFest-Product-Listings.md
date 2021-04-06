@@ -45,7 +45,7 @@ Anjay is a free and open-source software development kit (SDK) that can be used 
   <tbody>
     <tr>
       <td>IoTerop</td>
-      <td>IoTerop</a></td>
+      <td>https://ioterop.com/</a></td>
     </tr>
     <tr>
       <td><a href="www.ioterop.com/iowa">Product Web page</a></td>
