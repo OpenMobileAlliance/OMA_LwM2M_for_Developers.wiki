@@ -22,7 +22,7 @@ Coiote IoT Device Management is a platform that helps OEMs, enterprises and serv
     </tr>
     <tr>
       <td>Anjay LwM2M SDK</td>
-      <td><a href="https://www.avsystem.com/products/anjay/">www.avsystem.com/products/anjay/</a> <br> 
+      <td><a href="https://www.avsystem.com/products/anjay/">www.avsystem.com/products/anjay</a> <br> 
 Anjay is a free and open-source software development kit (SDK) that can be used to create an LwM2M client to help vendors of Internet of Things equipment implement support for OMA SpecWorks’ Lightweight M2M on their devices and enable remote management over LwM2M. Anjay fully supports the protocol along with the majority of its newest 1.2 version. In addition to supporting common LwM2M operations, Anjay also has support for Non IP Data Delivery (NIDD) and TCP bindings, Enrollment over Secure Transport (EST), OSCORE, Hardware Security Modules and much more.  
 </td>
     </tr>
@@ -85,7 +85,7 @@ IoTerop provides a commercial OMA Lightweight M2M stack including built-in secur
     </tr>
     <tr>
       <td>Paradox Engineering IoT</td>
-      <td><a href="https://www.pdxeng.ch/internet-of-things/">pdxeng.ch/internet-of-things/</a> <br>
+      <td><a href="https://www.pdxeng.ch/internet-of-things/">pdxeng.ch/internet-of-things</a> <br>
 We are a technology company specializing in Internet of Things solutions for Open Cities and other smart environments, with a full blend of competences to enable innovative applications and disruptive business models. Established in 2005 in Switzerland, we are part of MinebeaMitsumi Group.<td>
     </tr>
     <tr>
@@ -104,7 +104,7 @@ We are a technology company specializing in Internet of Things solutions for Ope
   <tbody>
     <tr>
       <td>Pelion</td>
-      <td><a href="https://pelion.com">Pelion/</a></td>
+      <td><a href="https://pelion.com">Pelion</a></td>
     </tr>
     <tr>
       <td>Pelion Device Management</td>
