@@ -86,17 +86,15 @@ IoTerop provides a commercial OMA Lightweight M2M stack including built-in secur
     <tr>
       <td>Paradox Engineering IoT</td>
       <td><a href="https://www.pdxeng.ch/internet-of-things/">pdxeng.ch/internet-of-things/</a> <br>
-We are a technology company specializing in Internet of Things solutions for Open Cities and other smart environments, with a full blend of competences to enable innovative applications and disruptive business models. Established in 2005 in Switzerland, we are part of MinebeaMitsumi Group.
+We are a technology company specializing in Internet of Things solutions for Open Cities and other smart environments, with a full blend of competences to enable innovative applications and disruptive business models. Established in 2005 in Switzerland, we are part of MinebeaMitsumi Group.<td>
     </tr>
     <tr>
       <td>TestFest Results</td>
       <td>
-<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/6264250/Paradox.Engineering.consolidated.Client.Results.pdf">Virtual TestFest, Mar 2021 - Paradox Engineering Client v1.1 
-</td>
+<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/6264250/Paradox.Engineering.consolidated.Client.Results.pdf">Virtual TestFest, Mar 2021 - Paradox Engineering Client v1.1 </td>
     </tr>
     </tbody>
 </table>
-
 <table>
   <thead>
     <tr>
@@ -105,18 +103,43 @@ We are a technology company specializing in Internet of Things solutions for Ope
   </thead>
   <tbody>
     <tr>
-      <td>Pelion Device Management</td>
-      <td><a href="https://pelion.com/product/iot-device-management/</a></td>
+      <td>Pelion</td>
+      <td><a href="https://pelion.com">Pelion/</a></td>
     </tr>
     <tr>
-      <td>Pelion Device Management IoT</td>
-      <td><a href="https://www.pdxeng.ch/internet-of-things/">pdxeng.ch/internet-of-things/</a> <br>
+      <td>Pelion Device Management</td>
+      <td><a href=" https://pelion.com/product/iot-device-management/">internet_of_things.html</a> <br>
 The question that more IoT stakeholders should be asking themselves is whether they trust the data coming from their devices. Given that companies invest in IoT because they believe additional real-time data will lead to greater efficiency or increased profits, any business decisions taken using flawed data may result in losses rather than gains.
     </tr>
     <tr>
       <td>TestFest Results</td>
       <td>
-<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/6264470/Pelion_v1.0.-.Client.consolidated.Results.pdf">Virtual TestFest, Mar 2021 - Pelion Client v1.0
+<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/6264470/Pelion_v1.0.-.Client.consolidated.Results.pdf">Virtual TestFest, Mar 2021 - Pelion 1.0 Client Results</a><p>
+</td>
+    </tr>
+    </tbody>
+</table>
+<table>
+  <thead>
+    <tr>
+      <td><td rowspan="2"><img src="https://user-images.githubusercontent.com/8318213/113710313-729f9f80-96db-11eb-983e-28df5a5884f7.PNG"></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>6D Technologies</td>
+      <td><a href="https://www.6dtech.co.in>Company Information/</a></td>
+    </tr>
+    <tr>
+      <td>6D Technologies Network Solutions</td>
+      <td><a href=" https://www.6dtech.co.in/networksolutions.html">internet_of_things.html</a> <br>
+The Telecom technology is changing rapidly all across Access, Transport, Signaling and Payloads. With the fast advent of LTE and 5G technologies, not only the payload but also the core networks signalling protocols are moving to pure IP. This automatically warrants a lot of investment from the telco to rapidly upgrade their legacy systems to catch up with this technology change. Our network solutions suite brings to the table carrier grade solutions to bridge this gap in the most cost effective and scalable manner.
+    </tr>
+    <tr>
+      <td>TestFest Results</td>
+      <td>
+<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/6264965/6D.Technologies.Server.results.pdf">Virtual TestFest, Mar 2021 - 6d Technologies 1.1 Server Results</a><p>
+
 </td>
     </tr>
     </tbody>
