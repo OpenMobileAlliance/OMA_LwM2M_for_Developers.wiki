@@ -128,7 +128,7 @@ The question that more IoT stakeholders should be asking themselves is whether t
   <tbody>
     <tr>
       <td>6D Technologies</td>
-      <td><a href="https://6dtech.co.in>Company Information</a></td>
+      <td><a href=" https://www.6dtech.co.in/">Company Information</a></td>
     </tr>
     <tr>
       <td>6D Technologies Network Solutions</td>
