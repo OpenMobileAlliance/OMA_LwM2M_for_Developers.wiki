@@ -1,5 +1,5 @@
 **Next TestFest Meeting**
-   * [[2021 March Virtual TestFest]]
+   * tbc
 
 **OMA LwM2M Developer ToolKit** 
 
