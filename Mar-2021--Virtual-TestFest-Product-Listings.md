@@ -132,7 +132,7 @@ The question that more IoT stakeholders should be asking themselves is whether t
     </tr>
     <tr>
       <td>6D Technologies Network Solutions</td>
-      <td><a href=" https://www.6dtech.co.in/networksolutions.html">internet_of_things.html</a> <br>
+      <td><a href="https://www.6dtech.co.in/networksolutions.html">internet_of_things.html</a> <br>
 The Telecom technology is changing rapidly all across Access, Transport, Signaling and Payloads. With the fast advent of LTE and 5G technologies, not only the payload but also the core networks signalling protocols are moving to pure IP. This automatically warrants a lot of investment from the telco to rapidly upgrade their legacy systems to catch up with this technology change. Our network solutions suite brings to the table carrier grade solutions to bridge this gap in the most cost effective and scalable manner.
     </tr>
     <tr>
