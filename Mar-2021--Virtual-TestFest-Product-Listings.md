@@ -54,12 +54,12 @@ IoTerop provides a commercial OMA Lightweight M2M stack including built-in secur
     </tr>
     <tr>
       <td>IoTerop Client</td>
-      <td><a href="https://ioterop.com/iowa/">ioterop.com/iowa/</a> <br>  
+      <td><a href="https://ioterop.com/iowa/">ioterop.com/iowa</a> <br>  
 </td>
     </tr>
     <tr>
       <td>IoTerop Server</td>
-      <td><a href="https://ioterop.com/alaska/">ioterop.com/alaska/</a> <br>  
+      <td><a href="https://ioterop.com/alaska/">ioterop.com/alaska</a> <br>  
 </td>
     </tr>
     <tr>
@@ -81,7 +81,7 @@ IoTerop provides a commercial OMA Lightweight M2M stack including built-in secur
   <tbody>
     <tr>
       <td>Paradox Engineering</td>
-      <td><a href="https://www.pdxeng.ch/">pdxeng.ch/</a></td>
+      <td><a href="https://www.pdxeng.ch/">pdxeng.ch</a></td>
     </tr>
     <tr>
       <td>Paradox Engineering IoT</td>
@@ -128,7 +128,7 @@ The question that more IoT stakeholders should be asking themselves is whether t
   <tbody>
     <tr>
       <td>6D Technologies</td>
-      <td><a href="https://www.6dtech.co.in>Company Information/</a></td>
+      <td><a href="https://www.6dtech.co.in>Company Information</a></td>
     </tr>
     <tr>
       <td>6D Technologies Network Solutions</td>
