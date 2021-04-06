@@ -17,7 +17,7 @@
     </tr>
     <tr>
       <td>Coiote IoT Device Management</td>
-      <td><a href=" https://www.avsystem.com/products/coiote-iot-dm">avsystem.com/products/coiote-iot-dm</a> <br>
+      <td><a href="https://www.avsystem.com/products/coiote-iot-dm">avsystem.com/products/coiote-iot-dm</a> <br>
 Coiote IoT Device Management is a platform that helps OEMs, enterprises and service providers from any industry vertical manage their devices’ lifecycle as well as provide them with insightful data to ensure service reliability, security and scalability. The Coiote IoT Device Management platform uses the industry standard developed by the Open Mobile Alliance called Lightweight M2M. The platform is very well suited for IoT device management, telemetry and service enablement for all IoT devices – from small and simple sensors to powerful M2M gateways. 
     </tr>
     <tr>
@@ -128,11 +128,11 @@ The question that more IoT stakeholders should be asking themselves is whether t
   <tbody>
     <tr>
       <td>6D Technologies</td>
-      <td><a href="https://www.6dtech.co.in>Company Information</a></td>
+      <td><a href="https://6dtech.co.in>Company Information</a></td>
     </tr>
     <tr>
       <td>6D Technologies Network Solutions</td>
-      <td><a href="https://www.6dtech.co.in/networksolutions.html">internet_of_things.html</a> <br>
+      <td><a href="https://6dtech.co.in/networksolutions.html">internet_of_things.html</a> <br>
 The Telecom technology is changing rapidly all across Access, Transport, Signaling and Payloads. With the fast advent of LTE and 5G technologies, not only the payload but also the core networks signalling protocols are moving to pure IP. This automatically warrants a lot of investment from the telco to rapidly upgrade their legacy systems to catch up with this technology change. Our network solutions suite brings to the table carrier grade solutions to bridge this gap in the most cost effective and scalable manner.
     </tr>
     <tr>
