@@ -17,13 +17,13 @@
     </tr>
     <tr>
       <td>Coiote IoT Device Management</td>
-      <td><a href="https://www.avsystem.com/products/coiote-iot-dm">avsystem.com/products/coiote-iot-dm</a> <br>
+      <td><a href="https://www.avsystem.com/products/coiote-iot-dm">coiote-iot-dm</a> <br>
 Coiote IoT Device Management is a platform that helps OEMs, enterprises and service providers from any industry vertical manage their devices’ lifecycle as well as provide them with insightful data to ensure service reliability, security and scalability. The Coiote IoT Device Management platform uses the industry standard developed by the Open Mobile Alliance called Lightweight M2M. The platform is very well suited for IoT device management, telemetry and service enablement for all IoT devices – from small and simple sensors to powerful M2M gateways. 
     </tr>
     <tr>
       <td>Anjay LwM2M SDK</td>
-      <td><a href="https://www.avsystem.com/products/anjay/">www.avsystem.com/products/anjay</a> <br> 
-Anjay is a free and open-source software development kit (SDK) that can be used to create an LwM2M client to help vendors of Internet of Things equipment implement support for OMA SpecWorks’ Lightweight M2M on their devices and enable remote management over LwM2M. Anjay fully supports the protocol along with the majority of its newest 1.2 version. In addition to supporting common LwM2M operations, Anjay also has support for Non IP Data Delivery (NIDD) and TCP bindings, Enrollment over Secure Transport (EST), OSCORE, Hardware Security Modules and much more.  
+      <td><a href="https://www.avsystem.com/products/anjay/">anjay</a> <br> 
+Anjay is a free and open-source software development kit (SDK) that can be used to create an LwM2M client to help vendors of Internet of Things equipment implement support for OMA SpecWorks’ Lightweight M2M on their devices and enable remote management over LwM2M. Anjay fully supports the protocol along with the majority of its newest 1.2 version. In addition to supporting common LwM2M operations, Anjay also has support for Non-IP Data Delivery (NIDD) and TCP bindings, Enrollment over Secure Transport (EST), OSCORE, Hardware Security Modules and much more.  
 </td>
     </tr>
     <tr>
@@ -49,8 +49,8 @@ Anjay is a free and open-source software development kit (SDK) that can be used 
     </tr>
     <tr>
       <td><a href="www.ioterop.com/iowa">Product Web page</a></td>
-      <td><a href=" https://www.avsystem.com/products/coiote-iot-dm">avsystem.com/products/coiote-iot-dm</a> <br>
-IoTerop provides a commercial OMA Lightweight M2M stack including built-in security and IPSO Smart Objects data model, codename IOWA. IOWA is a World Wide Reference and state-of-the-art LwM2M/IPSO implementation, kept up-to-date with standard evolutions. IOWA is adaptable to any operating system and particularly well designed for IoT resource constrained devices. IOWA is perfectly operable over any network topologies including LPWA (LTE-M, NB-IoT, LoRaWAN).
+      <td><a href=" https://www.avsystem.com/products/coiote-iot-dm">coiote-iot-dm</a> <br>
+IoTerop provides a commercial OMA Lightweight M2M stack including built-in security and IPSO Smart Objects data model, codename IOWA. IOWA is a World Wide Reference and state-of-the-art LwM2M/IPSO implementation, kept up-to-date with standard evolutions. IOWA is adaptable to any operating system and particularly well designed for IoT resource-constrained devices. IOWA is perfectly operable over any network topologies including LPWA (LTE-M, NB-IoT, LoRaWAN).
     </tr>
     <tr>
       <td>IoTerop Client</td>
@@ -85,7 +85,7 @@ IoTerop provides a commercial OMA Lightweight M2M stack including built-in secur
     </tr>
     <tr>
       <td>Paradox Engineering IoT</td>
-      <td><a href="https://www.pdxeng.ch/internet-of-things/">pdxeng.ch/internet-of-things</a> <br>
+      <td><a href="https://www.pdxeng.ch/internet-of-things/">internet-of-things</a> <br>
 We are a technology company specializing in Internet of Things solutions for Open Cities and other smart environments, with a full blend of competences to enable innovative applications and disruptive business models. Established in 2005 in Switzerland, we are part of MinebeaMitsumi Group.<td>
     </tr>
     <tr>
@@ -108,7 +108,7 @@ We are a technology company specializing in Internet of Things solutions for Ope
     </tr>
     <tr>
       <td>Pelion Device Management</td>
-      <td><a href=" https://pelion.com/product/iot-device-management/">internet_of_things.html</a> <br>
+      <td><a href=" https://pelion.com/product/iot-device-management/">iot-device-management</a> <br>
 The question that more IoT stakeholders should be asking themselves is whether they trust the data coming from their devices. Given that companies invest in IoT because they believe additional real-time data will lead to greater efficiency or increased profits, any business decisions taken using flawed data may result in losses rather than gains.
     </tr>
     <tr>
@@ -132,8 +132,8 @@ The question that more IoT stakeholders should be asking themselves is whether t
     </tr>
     <tr>
       <td>6D Technologies Network Solutions</td>
-      <td><a href="https://6dtech.co.in/networksolutions.html">internet_of_things.html</a> <br>
-The Telecom technology is changing rapidly all across Access, Transport, Signaling and Payloads. With the fast advent of LTE and 5G technologies, not only the payload but also the core networks signalling protocols are moving to pure IP. This automatically warrants a lot of investment from the telco to rapidly upgrade their legacy systems to catch up with this technology change. Our network solutions suite brings to the table carrier grade solutions to bridge this gap in the most cost effective and scalable manner.
+      <td><a href="https://6dtech.co.in/networksolutions.html">Networksolutions</a> <br>
+Telecom technology is changing rapidly all across Access, Transport, Signaling and Payloads. With the fast advent of LTE and 5G technologies, not only the payload but also the core networks signalling protocols are moving to pure IP. This automatically warrants a lot of investment from the telco to rapidly upgrade their legacy systems to catch up with this technology change. Our network solutions suite brings to the table carrier-grade solutions to bridge this gap in the most cost-effective and scalable manner.
     </tr>
     <tr>
       <td>TestFest Results</td>
