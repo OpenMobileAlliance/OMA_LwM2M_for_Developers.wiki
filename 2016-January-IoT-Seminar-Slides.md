@@ -1,6 +1,6 @@
-##OMA IoT Seminar jointly presented by oneM2M##
-##TITLE: Bridging the Gap between Standards and Developers in the IoT Space##
-##January 21, 2016##
+##OMA IoT Seminar jointly presented by oneM2M
+##TITLE: Bridging the Gap between Standards and Developers in the IoT Space
+##January 21, 2016
 
 The material presented during the Workshop can be found below:
 
