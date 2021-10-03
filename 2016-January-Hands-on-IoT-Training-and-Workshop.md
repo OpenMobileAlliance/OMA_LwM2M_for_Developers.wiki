@@ -1,16 +1,16 @@
-##TITLE: OMA LwM2M Workshop##
-##January 22, 2016 - San Diego, CA, USA##
+## TITLE: OMA LwM2M Workshop
+## January 22, 2016 - San Diego, CA, USA
 
-####OMA has partnered with the following platform vendors:####
+#### OMA has partnered with the following platform vendors:####
 * Arduino
 * Sierra Wireless 
 
-Who will hand-out free hardware platforms at workshop. This is a one day-free event where these companies will guide the attendees step by step on how:
+Who will hand out free hardware platforms at workshop? This is one day-free event where these companies will guide the attendees step by step on how:
 * to install an OMA LwM2M Client in one of their platforms, 
 * open a connection with the OMA LwM2M Server 
 * And read and manipulate the sensor values exposed by the OMA LwM2M Client
 
-####Who Should Attend:####
+#### Who Should Attend:
 **Makers**
 <p>In the market there are several platforms that can host and support OMA LwM2M protocol. At the workshop you will learn how to install the software in one of these platforms, expose sensor information to a Server running in a sandbox and create your own set of sensors and values.</p>
 
@@ -24,7 +24,7 @@ You can contribute and enhance these projects or construct your own applications
 **Robotic Enthusiasts**
 <p>OMA LwM2M protocol can be used in a wide range of situations, where you need to expose sensor values to a cloud server. The protocol will allow you to establish the communication to read, write and execute functions in the Client.</p>
 
-####Agenda:####
+#### Agenda:
 <table>
 <tbody>
     <tr>
