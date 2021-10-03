@@ -14,6 +14,6 @@ The material presented during the Workshop can be found below:
 * [IPSO Alliance Object](http://www.slideshare.net/OpenMobileAlliance/oma-lwm2m-workshop-michael-koster-ipso-alliance-objects) by **Michael Koster**, ARM
 * [OMA LwM2M Objects & Resources Editor](http://www.slideshare.net/OpenMobileAlliance/oma-lwm2m-workshop) by **Svante Alnas**, Sony Mobile
 
-####Videos#####
+#### Videos
 * A video for each speaker can be found in the [OMA Event](http://www.omaevents.org/?page_id=1377) pages.
 
