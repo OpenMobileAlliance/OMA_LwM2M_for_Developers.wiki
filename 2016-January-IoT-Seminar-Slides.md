@@ -8,7 +8,7 @@ The material presented during the Workshop can be found below:
 * [Download the event agenda and speaker bio's](http://openmobilealliance.org/wp-content/uploads/2015/10/IoT-Seminar-Speakers-January-2016.pdf)
 * [All speaker presentations are available on the OMA SlideShare account](http://www.slideshare.net/OpenMobileAlliance/presentations)
 
-####Presentations####
+#### Presentations
 1. **Dr. Omar Elloumi** Alcatel-Lucent Bell Labs (ATIS), Technical Plenary Chair
 <p>Presentation Title: “oneM2M interworking and semantics framework”</p>
 <p>[Click here to download the slides](http://www.slideshare.net/OpenMobileAlliance/iot-seminar-jan-2016-1-dr-omar-elloumi-onem2m-interworking-and-semanitcs-framework)</p>
@@ -37,5 +37,5 @@ The material presented during the Workshop can be found below:
 <p>Presentation title: “Fast track your LWM2M development with Gemalto tools”</p>
 <p>[Click here to download the slides](http://www.slideshare.net/OpenMobileAlliance/iot-seminar-jan-2016-9-kenneth-lowe-fast-track-your-lwm2m-development-with-gemalto-tools)</p>
 
-####Videos#####
+#### Videos
 * The recorded webinar of this event event can be found in the [OMA Event](http://openmobilealliance.org/event/oma-iot-seminar/) pages.
