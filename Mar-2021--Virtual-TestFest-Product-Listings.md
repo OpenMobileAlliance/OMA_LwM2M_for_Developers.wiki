@@ -49,7 +49,7 @@ Anjay is a free and open-source software development kit (SDK) that can be used 
     </tr>
     <tr>
       <td><a href="www.ioterop.com/iowa">Product Web page</a></td>
-      <td><a href=" https://www.avsystem.com/products/coiote-iot-dm">coiote-iot-dm</a> <br>
+      <td>
 IoTerop provides a commercial OMA Lightweight M2M stack including built-in security and IPSO Smart Objects data model, codename IOWA. IOWA is a World Wide Reference and state-of-the-art LwM2M/IPSO implementation, kept up-to-date with standard evolutions. IOWA is adaptable to any operating system and particularly well designed for IoT resource-constrained devices. IOWA is perfectly operable over any network topologies including LPWA (LTE-M, NB-IoT, LoRaWAN).
     </tr>
     <tr>
