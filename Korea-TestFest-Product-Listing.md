@@ -33,7 +33,7 @@ Altair partners with leading global vendors, including G+D (Giesecke+Devrient), 
     <tr>
       <td>TestFest Results</td>
       <td>
-<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/3819708/Altair.Semiconductors.V1.1.-.Client.pdf">TF Seoul, Korea Oct 19 - AVSystem - 1.1 Client Results</a>
+<a href="https://github.com/seanmcilroy29/Public-OMA-Documents/files/3819708/Altair.Semiconductors.V1.1.-.Client.pdf">TF Seoul, Korea Oct 19 - Altair - 1.1 Client Results</a>
 </td>
     </tr>
     </tbody>
