@@ -42,7 +42,7 @@ The ToolKit defines a set of developers' tools. Some of these tools are created 
   * OMA organizes [TestFests](http://www.openmobilealliance.org/wp/testfest.html) to test LwM2M Client/Server implementations as well as [Hands-on Workshops](http://www.openmobilealliance.org/wp/testfest.html) to demo the installation of a LwM2M Client in specific hardware boards. 
 
 * **Product Listing**
-  * [[Product Listing | Product Listing]] is a list of companies and products that participated in previous OMA TestFest Events.
+  * [Product Listing](https://guidelines.openmobilealliance.org/listing) is a list of companies and products that participated in previous OMA TestFest Events.
 
 #### Tools created by the LwM2M Community:
 The LwM2M Community is formed by OMA or non-OMA members that have an interest in LwM2M and are prepared to contribute to support the adoption of the LWM2M protocol. The current initiatives are:
@@ -76,17 +76,8 @@ The LwM2M Community is formed by OMA or non-OMA members that have an interest in
 
 [[https://github.com/OpenMobileAlliance/OMA_LwM2M_for_Developers/blob/master/images/lwm2m_community.png]]
 
-#### OMA LwM2M Events
+#### OMA SpecWorks LwM2M Events
 
-* Seoul TestFest, Jul 09 2018
-* [[Warsaw TestFest, Nov 17|2017 Nov TestFest Results]]
-* [[Pittsburgh TestFest, May 17|2017 May TestFest Results]]
-* [[Singapore TestFest, Oct 16|2016 October TestFest Results]]
-* [[Edinburgh Workshop, May 16|2016 May IoT Platform Training (Workshop)]]
-* [[San Diego TestFest, Jan 16|2016 January TestFest Results]]
-* [[San Diego IoT Seminar, Jan 16|2016 January IoT Seminar Slides]]
-* [[San Diego Workshop, Jan 16|2016 January Hands on IoT Training and Workshop]]
-* [[Dusseldorf TestFest, Jan 15|TestFest Dusseldorf 26th to 29th Jan 2015]]
-* [[Dusseldorf Workshop, Jan 15|Workshop Dusseldorf 28th Jan 2015]] 
+* [TestFests - Workshops](https://guidelines.openmobilealliance.org/testfests)
 * [OMA SlideShare Account](http://www.slideshare.net/OpenMobileAlliance/presentations)
 * [Lightweight IoT Blog](https://www.omaspecworks.org/category/blog/)
