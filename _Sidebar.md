@@ -17,7 +17,7 @@
   * [Data Model](http://www.openmobilealliance.org/wp/OMNA/LwM2M/LwM2MRegistry.html)
   * [LwM2M Editor](http://devtoolkit.openmobilealliance.org/OEditor/default.aspx)
   * [TestFests/Workshops](http://openmobilealliance.org/oma_events/testfests/)
-  * [[Product Listing | Product Listing]]
+  * [Product Listing](https://guidelines.openmobilealliance.org/listing)
 
 **LwM2M Tools Developed by the Community:**
   * [[Open Source Code|LwM2M Open Source Code]]
@@ -37,6 +37,3 @@
 * [TestFests - Workshops](https://guidelines.openmobilealliance.org/testfests)
 * [OMA SlideShare Account](http://www.slideshare.net/OpenMobileAlliance/presentations)
 * [Lightweight IoT Blog](https://www.omaspecworks.org/category/blog/)
-
-**OMA SpecWorks LwM2M Product Listing**
-* [Product Listing](https://guidelines.openmobilealliance.org/listing)
