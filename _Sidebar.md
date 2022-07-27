@@ -24,7 +24,6 @@
   * [Sandbox](https://github.com/eclipse/leshan#test-server-sandbox)
   * [[LabKit|LwM2M Lab Kit]]
   * [[Demo|LwM2M Demo]]
-  * [LwM2M Test Server](http://selftest.iot.nokia.com)
   * [[Vorto|Vorto]]
   * [[LwM2M Community|LwM2M Community]]
   * Azure IoT Hub 
