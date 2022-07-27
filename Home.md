@@ -65,7 +65,7 @@ The LwM2M Community is formed by OMA or non-OMA members that have an interest in
   * [[Demo|LwM2M Demo]] pages are guidelines that describe step by step how to connect install a LwM2M Client in a hardware board and connect some sensors.
 
 * **LwM2M Test Server**
-  * LwM2M Test Server Nokia Device Certification Program based on OMA LwM2M. To access the LwM2M Test Server copy the following URL into a new browser window:<br/>`https://selftest.iot.nokia.com/`
+  * LwM2M Test Server Nokia Device Certification Program based on OMA LwM2M.
 
 * **Vorto**
   * The [OMA LwM2M Object and Resource Registry](http://www.openmobilealliance.org/wp/OMNA/LwM2M/LwM2MRegistry.html) and the [OMA online LwM2M Editor](http://devtoolkit.openmobilealliance.org/OEditor/default.aspx) include links to open objects as Function Block Models as described by the [Eclipse Vorto](http://www.eclipse.org/vorto/index.html) project.
