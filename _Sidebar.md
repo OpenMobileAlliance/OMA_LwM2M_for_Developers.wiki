@@ -21,7 +21,7 @@
 
 **LwM2M Tools Developed by the Community:**
   * [[Open Source Code|LwM2M Open Source Code]]
-  * [Sandbox](https://github.com/eclipse/leshan#test-server-sandbox)
+  * [Eclipse Leshan Sandbox](https://github.com/eclipse/leshan#test-server-sandbox)
   * [[LabKit|LwM2M Lab Kit]]
   * [[Demo|LwM2M Demo]]
   * [[Vorto|Vorto]]
