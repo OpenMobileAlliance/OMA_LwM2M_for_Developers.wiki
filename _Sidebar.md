@@ -1,5 +1,5 @@
-**Next TestFest Meeting**
-   * tbc
+**Next Test Event**
+   * [Next Test Event](https://www.openmobilealliance.org/oma-events/test-events)
 
 **OMA LwM2M Developer ToolKit** 
 
