@@ -16,7 +16,7 @@
   * [[Bugs/Issues|Issues in GitHub]]
   * [Data Model](http://www.openmobilealliance.org/wp/OMNA/LwM2M/LwM2MRegistry.html)
   * [LwM2M Editor](http://devtoolkit.openmobilealliance.org/OEditor/default.aspx)
-  * [TestFests/Workshops](http://openmobilealliance.org/oma_events/testfests/)
+  * [TestFests/Workshops](https://www.openmobilealliance.org/oma-events/test-events)
   * [Product Listing](https://guidelines.openmobilealliance.org/listing)
 
 **LwM2M Tools Developed by the Community:**
@@ -28,9 +28,6 @@
   * [[LwM2M Community|LwM2M Community]]
   * Azure IoT Hub 
   * ARM mbed IDE 
-
-**LwM2M Support**
-* [LwM2M Seminars](http://www.iotecc.com)
 
 **OMA SpecWorks LwM2M Events**
 * [TestFests - Workshops](https://guidelines.openmobilealliance.org/testfests)
