@@ -78,6 +78,6 @@ The LwM2M Community is formed by OMA or non-OMA members that have an interest in
 
 #### OMA SpecWorks LwM2M Events
 
-* [TestFests - Workshops](https://guidelines.openmobilealliance.org/testfests)
+* [TestFests - Workshops](https://www.openmobilealliance.org/oma-events/test-events)
 * [OMA SlideShare Account](http://www.slideshare.net/OpenMobileAlliance/presentations)
 * [Lightweight IoT Blog](https://www.omaspecworks.org/category/blog/)
